@@ -1,0 +1,123 @@
+
+===== Branch A · DW rule =====
+{'village_code': 628379, 'village': 'Sooranad South', 'patches': 71, 's1_base_lt_030': 85749, 's2_rise': 5366, 's3_feb': 2138, 's4_persist': 2089, 's5_trees_fall': 2072, 's6_patch_ge4': 2053, 'drift_1': 0.021, 'drift_2': -0.049, 'drift_3': 0.072, 'drift_all': 0.002, 'drift_tree': -0.012}
+{'village_code': 628448, 'village': 'town 628448', 'patches': 7, 's1_base_lt_030': 11230, 's2_rise': 184, 's3_feb': 152, 's4_persist': 127, 's5_trees_fall': 122, 's6_patch_ge4': 118, 'drift_1': 0.018, 'drift_2': -0.01, 'drift_3': 0.006, 'drift_all': 0.006, 'drift_tree': -0.002}
+{'village_code': 628450, 'village': 'town 628450', 'patches': 51, 's1_base_lt_030': 45714, 's2_rise': 1768, 's3_feb': 1424, 's4_persist': 1201, 's5_trees_fall': 1151, 's6_patch_ge4': 1143, 'drift_1': 0.012, 'drift_2': -0.002, 'drift_3': 0.006, 'drift_all': 0.002, 'drift_tree': -0.002}
+{'village_code': 628375, 'village': 'Sooranad North', 'patches': 91, 's1_base_lt_030': 134462, 's2_rise': 6748, 's3_feb': 2481, 's4_persist': 2452, 's5_trees_fall': 2451, 's6_patch_ge4': 2442, 'drift_1': 0.002, 'drift_2': -0.029, 'drift_3': 0.088, 'drift_all': 0.002, 'drift_tree': -0.019}
+{'village_code': 628451, 'village': 'town 628451', 'patches': 25, 's1_base_lt_030': 39069, 's2_rise': 666, 's3_feb': 478, 's4_persist': 412, 's5_trees_fall': 404, 's6_patch_ge4': 386, 'drift_1': 0.025, 'drift_2': -0.006, 'drift_3': 0.006, 'drift_all': 0.001, 'drift_tree': 0.001}
+{'village_code': 628380, 'village': 'Mynagappally', 'patches': 61, 's1_base_lt_030': 66162, 's2_rise': 3528, 's3_feb': 2003, 's4_persist': 1907, 's5_trees_fall': 1892, 's6_patch_ge4': 1870, 'drift_1': 0.029, 'drift_2': -0.037, 'drift_3': 0.072, 'drift_all': 0.01, 'drift_tree': -0.01}
+{'village_code': 628449, 'village': 'town 628449', 'patches': 15, 's1_base_lt_030': 29375, 's2_rise': 348, 's3_feb': 212, 's4_persist': 204, 's5_trees_fall': 192, 's6_patch_ge4': 190, 'drift_1': 0.018, 'drift_2': -0.018, 'drift_3': 0.006, 'drift_all': -0.001, 'drift_tree': 0.002}
+{'village_code': 628378, 'village': 'Sasthamkotta', 'patches': 61, 's1_base_lt_030': 113459, 's2_rise': 3469, 's3_feb': 2104, 's4_persist': 1981, 's5_trees_fall': 1911, 's6_patch_ge4': 1881, 'drift_1': 0.01, 'drift_2': -0.021, 'drift_3': 0.033, 'drift_all': 0.001, 'drift_tree': -0.001}
+{'village_code': 628447, 'village': 'town 628447', 'patches': 43, 's1_base_lt_030': 74014, 's2_rise': 1688, 's3_feb': 1200, 's4_persist': 1168, 's5_trees_fall': 1070, 's6_patch_ge4': 1053, 'drift_1': 0.002, 'drift_2': -0.001, 'drift_3': 0.01, 'drift_all': 0.006, 'drift_tree': -0.002}
+{'village_code': 628376, 'village': 'Poruvazhy', 'patches': 68, 's1_base_lt_030': 107875, 's2_rise': 5103, 's3_feb': 2470, 's4_persist': 2400, 's5_trees_fall': 2352, 's6_patch_ge4': 2319, 'drift_1': 0.014, 'drift_2': -0.033, 'drift_3': 0.064, 'drift_all': 0.002, 'drift_tree': -0.014}
+{'village_code': 628446, 'village': 'town 628446', 'patches': 31, 's1_base_lt_030': 22823, 's2_rise': 1422, 's3_feb': 978, 's4_persist': 815, 's5_trees_fall': 793, 's6_patch_ge4': 776, 'drift_1': 0.021, 'drift_2': -0.006, 'drift_3': 0.018, 'drift_all': 0.01, 'drift_tree': -0.003}
+{'village_code': 803308, 'village': 'town 803308', 'patches': 12, 's1_base_lt_030': 66653, 's2_rise': 588, 's3_feb': 483, 's4_persist': 474, 's5_trees_fall': 471, 's6_patch_ge4': 467, 'drift_1': 0.014, 'drift_2': -0.012, 'drift_3': 0.001, 'drift_all': -0.001, 'drift_tree': 0.001}
+Branch A patches: 536
+
+===== Branch B · infill rule =====
+{'village_code': 628379, 'village': 'Sooranad South', 'candidates': 875, 'selected': 52}
+{'village_code': 628448, 'village': 'town 628448', 'candidates': 514, 'selected': 95}
+{'village_code': 628450, 'village': 'town 628450', 'candidates': 850, 'selected': 69}
+{'village_code': 628375, 'village': 'Sooranad North', 'candidates': 1032, 'selected': 68}
+{'village_code': 628451, 'village': 'town 628451', 'candidates': 779, 'selected': 57}
+{'village_code': 628380, 'village': 'Mynagappally', 'candidates': 1022, 'selected': 71}
+{'village_code': 628449, 'village': 'town 628449', 'candidates': 1062, 'selected': 189}
+{'village_code': 628378, 'village': 'Sasthamkotta', 'candidates': 1139, 'selected': 75}
+{'village_code': 628447, 'village': 'town 628447', 'candidates': 754, 'selected': 60}
+{'village_code': 628376, 'village': 'Poruvazhy', 'candidates': 972, 'selected': 59}
+{'village_code': 628446, 'village': 'town 628446', 'candidates': 763, 'selected': 83}
+{'village_code': 803308, 'village': 'town 803308', 'candidates': 934, 'selected': 82}
+Branch B candidates 10696 selected 960
+
+===== Branch C · bare → building (test) =====
+{'village_code': 628379, 'village': 'Sooranad South', 'candidates': 56, 'selected': 8}
+{'village_code': 628448, 'village': 'town 628448', 'candidates': 74, 'selected': 29}
+{'village_code': 628450, 'village': 'town 628450', 'candidates': 99, 'selected': 23}
+{'village_code': 628375, 'village': 'Sooranad North', 'candidates': 60, 'selected': 10}
+{'village_code': 628451, 'village': 'town 628451', 'candidates': 40, 'selected': 15}
+{'village_code': 628380, 'village': 'Mynagappally', 'candidates': 52, 'selected': 6}
+{'village_code': 628449, 'village': 'town 628449', 'candidates': 158, 'selected': 44}
+{'village_code': 628378, 'village': 'Sasthamkotta', 'candidates': 72, 'selected': 13}
+{'village_code': 628447, 'village': 'town 628447', 'candidates': 126, 'selected': 26}
+{'village_code': 628376, 'village': 'Poruvazhy', 'candidates': 30, 'selected': 10}
+{'village_code': 628446, 'village': 'town 628446', 'candidates': 65, 'selected': 15}
+{'village_code': 803308, 'village': 'town 803308', 'candidates': 60, 'selected': 10}
+Branch C candidates 892 selected 719
+
+===== Branch A · features =====
+features 0 / 536
+features 120 / 536
+features 60 / 536
+features 180 / 536
+features 360 / 536
+features 300 / 536
+features 240 / 536
+features 420 / 536
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+features 480 / 536
+dw patches 536 feature rows 536
+
+===== Branch B · features =====
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+features 60 / 960
+features 120 / 960
+features 300 / 960
+features 360 / 960
+features 420 / 960
+features 480 / 960
+features 540 / 960
+features 600 / 960
+features 0 / 960
+features 660 / 960
+features 720 / 960
+features 780 / 960
+features 840 / 960
+features 900 / 960
+features 240 / 960
+
+===== resume p3b =====
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+features 180 / 960
+features 0 / 960
+
+===== resume p3b =====
+features 0 / 960
+features 180 / 960
+features 60 / 960
+features 120 / 960
+features 240 / 960
+features 300 / 960
+features 420 / 960
+features 360 / 960
+features 600 / 960
+features 540 / 960
+features 480 / 960
+features 720 / 960
+features 660 / 960
+features 780 / 960
+features 900 / 960
+features 840 / 960
+infill patches 960 feature rows 960
+
+===== resume p4 =====
+open buildings 0 / 960
+open buildings 200 / 960
+open buildings 400 / 960
+open buildings 600 / 960
+open buildings 800 / 960
+existing-building flags: 211 of 960
+
+===== resume p5 =====
+final_class
+NEW_INFILL    749
+DROPPED       287
+NEW_OPEN      249
+REPAINT       211
+cut-off 0.48 | villages 12 | new total 998

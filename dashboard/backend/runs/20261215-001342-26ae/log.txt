@@ -1,0 +1,70 @@
+
+===== Branch A · DW rule =====
+{'village_code': 628237, 'village': 'Kainakary South', 'patches': 12, 's1_base_lt_030': 190692, 's2_rise': 824, 's3_feb': 472, 's4_persist': 470, 's5_trees_fall': 332, 's6_patch_ge4': 325, 'drift_1': -0.006, 'drift_2': -0.002, 'drift_3': 0.002, 'drift_all': -0.002, 'drift_tree': 0.01}
+{'village_code': 628239, 'village': 'Kunnumma', 'patches': 3, 's1_base_lt_030': 122662, 's2_rise': 312, 's3_feb': 32, 's4_persist': 32, 's5_trees_fall': 27, 's6_patch_ge4': 23, 'drift_1': -0.002, 'drift_2': -0.002, 'drift_3': 0.002, 'drift_all': -0.002, 'drift_tree': 0.018}
+{'village_code': 628246, 'village': 'Thakazhy', 'patches': 7, 's1_base_lt_030': 222167, 's2_rise': 827, 's3_feb': 130, 's4_persist': 130, 's5_trees_fall': 125, 's6_patch_ge4': 125, 'drift_1': -0.002, 'drift_2': -0.002, 'drift_3': 0.006, 'drift_all': -0.002, 'drift_tree': 0.033}
+{'village_code': 628240, 'village': 'Kavalam', 'patches': 5, 's1_base_lt_030': 417022, 's2_rise': 136, 's3_feb': 83, 's4_persist': 81, 's5_trees_fall': 64, 's6_patch_ge4': 62, 'drift_1': -0.002, 'drift_2': -0.002, 'drift_3': -0.002, 'drift_all': -0.002, 'drift_tree': 0.014}
+{'village_code': 628238, 'village': 'Pulinkunnu', 'patches': 1, 's1_base_lt_030': 278368, 's2_rise': 177, 's3_feb': 10, 's4_persist': 10, 's5_trees_fall': 10, 's6_patch_ge4': 8, 'drift_1': -0.002, 'drift_2': -0.002, 'drift_3': -0.002, 'drift_all': -0.002, 'drift_tree': 0.033}
+{'village_code': 628245, 'village': 'Nedumudi', 'patches': 3, 's1_base_lt_030': 182269, 's2_rise': 400, 's3_feb': 42, 's4_persist': 41, 's5_trees_fall': 15, 's6_patch_ge4': 11, 'drift_1': -0.006, 'drift_2': -0.018, 'drift_3': 0.002, 'drift_all': -0.01, 'drift_tree': -0.006}
+{'village_code': 628236, 'village': 'Kainakary North', 'patches': 0, 's1_base_lt_030': 111844, 's2_rise': 68, 's3_feb': 34, 's4_persist': 0, 's5_trees_fall': 0, 's6_patch_ge4': 0, 'drift_1': 0.002, 'drift_2': 0.002, 'drift_3': 0.002, 'drift_all': 0.001, 'drift_tree': -0.002}
+{'village_code': 628243, 'village': 'Ramankary', 'patches': 5, 's1_base_lt_030': 112018, 's2_rise': 521, 's3_feb': 46, 's4_persist': 46, 's5_trees_fall': 41, 's6_patch_ge4': 41, 'drift_1': -0.002, 'drift_2': -0.006, 'drift_3': 0.002, 'drift_all': -0.002, 'drift_tree': 0.021}
+{'village_code': 628241, 'village': 'Neelamperoor', 'patches': 8, 's1_base_lt_030': 88178, 's2_rise': 477, 's3_feb': 240, 's4_persist': 228, 's5_trees_fall': 146, 's6_patch_ge4': 140, 'drift_1': -0.002, 'drift_2': -0.002, 'drift_3': 0.002, 'drift_all': -0.002, 'drift_tree': 0.021}
+{'village_code': 628248, 'village': 'Muttar', 'patches': 4, 's1_base_lt_030': 82949, 's2_rise': 539, 's3_feb': 151, 's4_persist': 148, 's5_trees_fall': 147, 's6_patch_ge4': 145, 'drift_1': -0.002, 'drift_2': -0.006, 'drift_3': 0.006, 'drift_all': -0.002, 'drift_tree': 0.022}
+{'village_code': 628242, 'village': 'Veliyanad', 'patches': 5, 's1_base_lt_030': 152688, 's2_rise': 499, 's3_feb': 74, 's4_persist': 74, 's5_trees_fall': 74, 's6_patch_ge4': 73, 'drift_1': -0.002, 'drift_2': -0.002, 'drift_3': -0.002, 'drift_all': -0.002, 'drift_tree': 0.01}
+{'village_code': 628249, 'village': 'Thalavady', 'patches': 15, 's1_base_lt_030': 90486, 's2_rise': 925, 's3_feb': 447, 's4_persist': 433, 's5_trees_fall': 410, 's6_patch_ge4': 405, 'drift_1': 0.002, 'drift_2': -0.014, 'drift_3': 0.018, 'drift_all': -0.002, 'drift_tree': 0.006}
+Branch A patches: 68
+
+===== Branch B · infill rule =====
+{'village_code': 628237, 'village': 'Kainakary South', 'candidates': 174, 'selected': 18}
+{'village_code': 628239, 'village': 'Kunnumma', 'candidates': 297, 'selected': 21}
+{'village_code': 628246, 'village': 'Thakazhy', 'candidates': 183, 'selected': 30}
+{'village_code': 628240, 'village': 'Kavalam', 'candidates': 280, 'selected': 7}
+{'village_code': 628238, 'village': 'Pulinkunnu', 'candidates': 261, 'selected': 19}
+{'village_code': 628245, 'village': 'Nedumudi', 'candidates': 131, 'selected': 13}
+{'village_code': 628236, 'village': 'Kainakary North', 'candidates': 74, 'selected': 7}
+{'village_code': 628243, 'village': 'Ramankary', 'candidates': 214, 'selected': 11}
+{'village_code': 628241, 'village': 'Neelamperoor', 'candidates': 73, 'selected': 9}
+{'village_code': 628248, 'village': 'Muttar', 'candidates': 175, 'selected': 20}
+{'village_code': 628242, 'village': 'Veliyanad', 'candidates': 169, 'selected': 20}
+{'village_code': 628249, 'village': 'Thalavady', 'candidates': 432, 'selected': 53}
+Branch B candidates 2463 selected 228
+
+===== Branch C · bare → building (test) =====
+{'village_code': 628237, 'village': 'Kainakary South', 'candidates': 56, 'selected': 1}
+{'village_code': 628239, 'village': 'Kunnumma', 'candidates': 7, 'selected': 0}
+{'village_code': 628246, 'village': 'Thakazhy', 'candidates': 129, 'selected': 3}
+{'village_code': 628240, 'village': 'Kavalam', 'candidates': 30, 'selected': 0}
+{'village_code': 628238, 'village': 'Pulinkunnu', 'candidates': 53, 'selected': 3}
+{'village_code': 628245, 'village': 'Nedumudi', 'candidates': 46, 'selected': 1}
+{'village_code': 628236, 'village': 'Kainakary North', 'candidates': 13, 'selected': 1}
+{'village_code': 628243, 'village': 'Ramankary', 'candidates': 18, 'selected': 1}
+{'village_code': 628241, 'village': 'Neelamperoor', 'candidates': 2, 'selected': 1}
+{'village_code': 628248, 'village': 'Muttar', 'candidates': 4, 'selected': 0}
+{'village_code': 628242, 'village': 'Veliyanad', 'candidates': 4, 'selected': 0}
+{'village_code': 628249, 'village': 'Thalavady', 'candidates': 4, 'selected': 0}
+Branch C candidates 366 selected 52
+
+===== Branch A · features =====
+features 60 / 68
+features 0 / 68
+dw patches 68 feature rows 68
+
+===== Branch B · features =====
+features 180 / 228
+features 0 / 228
+features 60 / 228
+features 120 / 228
+infill patches 228 feature rows 228
+
+===== Branch B · Open Buildings 2023 =====
+open buildings 0 / 228
+open buildings 200 / 228
+existing-building flags: 40 of 228
+
+===== L1 scoring + combine =====
+final_class
+NEW_INFILL    188
+DROPPED        48
+REPAINT        40
+NEW_OPEN       20
+cut-off 0.48 | villages 12 | new total 208

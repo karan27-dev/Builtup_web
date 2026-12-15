@@ -1,0 +1,30 @@
+
+===== Branch A · DW rule =====
+{'village_code': 627964, 'village': 'Parakkadavu', 'patches': 109, 's1_base_lt_030': 127819, 's2_rise': 4072, 's3_feb': 3758, 's4_persist': 3057, 's5_trees_fall': 3038, 's6_patch_ge4': 3001, 'drift_1': -0.014, 'drift_2': 0.002, 'drift_3': 0.006, 'drift_all': -0.002, 'drift_tree': -0.004}
+Branch A patches: 109
+
+===== Branch B · infill rule =====
+{'village_code': 627964, 'village': 'Parakkadavu', 'candidates': 1097, 'selected': 82}
+Branch B candidates 1097 selected 82
+
+===== Branch A · features =====
+features 60 / 109
+features 0 / 109
+dw patches 109 feature rows 109
+
+===== Branch B · features =====
+features 60 / 82
+features 0 / 82
+infill patches 82 feature rows 82
+
+===== Branch B · Open Buildings 2023 =====
+open buildings 0 / 82
+existing-building flags: 22 of 82
+
+===== L1 scoring + combine =====
+final_class
+DROPPED       72
+NEW_INFILL    60
+NEW_OPEN      37
+REPAINT       22
+cut-off 0.5 | villages 1 | new total 97

@@ -1,0 +1,92 @@
+
+===== Branch A · DW rule =====
+{'village_code': 628364, 'village': 'town 628364', 'patches': 17, 's1_base_lt_030': 8869, 's2_rise': 342, 's3_feb': 210, 's4_persist': 195, 's5_trees_fall': 190, 's6_patch_ge4': 183, 'drift_1': 0.018, 'drift_2': -0.111, 'drift_3': 0.111, 'drift_all': 0.006, 'drift_tree': -0.002}
+{'village_code': 628371, 'village': 'town 628371', 'patches': 10, 's1_base_lt_030': 12828, 's2_rise': 1161, 's3_feb': 818, 's4_persist': 782, 's5_trees_fall': 762, 's6_patch_ge4': 758, 'drift_1': 0.045, 'drift_2': -0.053, 'drift_3': 0.082, 'drift_all': 0.021, 'drift_tree': -0.006}
+{'village_code': 628366, 'village': 'town 628366', 'patches': 16, 's1_base_lt_030': 25830, 's2_rise': 524, 's3_feb': 297, 's4_persist': 287, 's5_trees_fall': 282, 's6_patch_ge4': 273, 'drift_1': 0.006, 'drift_2': -0.072, 'drift_3': 0.096, 'drift_all': 0.002, 'drift_tree': -0.002}
+{'village_code': 803306, 'village': 'town 803306', 'patches': 11, 's1_base_lt_030': 24764, 's2_rise': 275, 's3_feb': 243, 's4_persist': 222, 's5_trees_fall': 207, 's6_patch_ge4': 203, 'drift_1': 0.01, 'drift_2': -0.025, 'drift_3': -0.001, 'drift_all': -0.001, 'drift_tree': 0.006}
+{'village_code': 628367, 'village': 'town 628367', 'patches': 16, 's1_base_lt_030': 13184, 's2_rise': 461, 's3_feb': 245, 's4_persist': 227, 's5_trees_fall': 226, 's6_patch_ge4': 219, 'drift_1': 0.018, 'drift_2': -0.068, 'drift_3': 0.119, 'drift_all': 0.014, 'drift_tree': -0.01}
+{'village_code': 628365, 'village': 'town 628365', 'patches': 2, 's1_base_lt_030': 2601, 's2_rise': 142, 's3_feb': 90, 's4_persist': 83, 's5_trees_fall': 83, 's6_patch_ge4': 81, 'drift_1': 0.033, 'drift_2': -0.115, 'drift_3': 0.053, 'drift_all': -0.006, 'drift_tree': 0.006}
+{'village_code': 628372, 'village': 'town 628372', 'patches': 15, 's1_base_lt_030': 9294, 's2_rise': 490, 's3_feb': 362, 's4_persist': 308, 's5_trees_fall': 290, 's6_patch_ge4': 287, 'drift_1': 0.049, 'drift_2': -0.057, 'drift_3': 0.045, 'drift_all': 0.006, 'drift_tree': 0.003}
+{'village_code': 628363, 'village': 'town 628363', 'patches': 18, 's1_base_lt_030': 15631, 's2_rise': 529, 's3_feb': 377, 's4_persist': 353, 's5_trees_fall': 353, 's6_patch_ge4': 337, 'drift_1': 0.006, 'drift_2': -0.107, 'drift_3': 0.139, 'drift_all': -0.002, 'drift_tree': 0.002}
+{'village_code': 628370, 'village': 'town 628370', 'patches': 9, 's1_base_lt_030': 6756, 's2_rise': 485, 's3_feb': 209, 's4_persist': 205, 's5_trees_fall': 205, 's6_patch_ge4': 202, 'drift_1': 0.049, 'drift_2': -0.061, 'drift_3': 0.139, 'drift_all': 0.041, 'drift_tree': -0.021}
+{'village_code': 628361, 'village': 'Thevalakkara', 'patches': 33, 's1_base_lt_030': 31197, 's2_rise': 1235, 's3_feb': 810, 's4_persist': 736, 's5_trees_fall': 736, 's6_patch_ge4': 724, 'drift_1': 0.064, 'drift_2': -0.041, 'drift_3': 0.049, 'drift_all': 0.01, 'drift_tree': -0.002}
+{'village_code': 628368, 'village': 'town 628368', 'patches': 6, 's1_base_lt_030': 5673, 's2_rise': 149, 's3_feb': 128, 's4_persist': 126, 's5_trees_fall': 126, 's6_patch_ge4': 119, 'drift_1': 0.025, 'drift_2': -0.088, 'drift_3': 0.076, 'drift_all': 0.006, 'drift_tree': -0.002}
+{'village_code': 628369, 'village': 'town 628369', 'patches': 13, 's1_base_lt_030': 29908, 's2_rise': 1079, 's3_feb': 383, 's4_persist': 379, 's5_trees_fall': 365, 's6_patch_ge4': 355, 'drift_1': 0.018, 'drift_2': -0.049, 'drift_3': 0.096, 'drift_all': 0.014, 'drift_tree': -0.001}
+Branch A patches: 166
+
+===== Branch B · infill rule =====
+{'village_code': 628364, 'village': 'town 628364', 'candidates': 848, 'selected': 105}
+{'village_code': 628371, 'village': 'town 628371', 'candidates': 504, 'selected': 85}
+{'village_code': 628366, 'village': 'town 628366', 'candidates': 723, 'selected': 77}
+{'village_code': 803306, 'village': 'town 803306', 'candidates': 337, 'selected': 59}
+{'village_code': 628367, 'village': 'town 628367', 'candidates': 500, 'selected': 62}
+{'village_code': 628365, 'village': 'town 628365', 'candidates': 244, 'selected': 30}
+{'village_code': 628372, 'village': 'town 628372', 'candidates': 765, 'selected': 127}
+{'village_code': 628363, 'village': 'town 628363', 'candidates': 691, 'selected': 69}
+{'village_code': 628370, 'village': 'town 628370', 'candidates': 480, 'selected': 65}
+{'village_code': 628361, 'village': 'Thevalakkara', 'candidates': 1004, 'selected': 105}
+{'village_code': 628368, 'village': 'town 628368', 'candidates': 685, 'selected': 107}
+{'village_code': 628369, 'village': 'town 628369', 'candidates': 428, 'selected': 40}
+Branch B candidates 7209 selected 931
+
+===== Branch C · bare → building (test) =====
+{'village_code': 628364, 'village': 'town 628364', 'candidates': 43, 'selected': 13}
+{'village_code': 628371, 'village': 'town 628371', 'candidates': 115, 'selected': 34}
+{'village_code': 628366, 'village': 'town 628366', 'candidates': 32, 'selected': 4}
+{'village_code': 803306, 'village': 'town 803306', 'candidates': 87, 'selected': 34}
+{'village_code': 628367, 'village': 'town 628367', 'candidates': 20, 'selected': 5}
+{'village_code': 628365, 'village': 'town 628365', 'candidates': 12, 'selected': 4}
+{'village_code': 628372, 'village': 'town 628372', 'candidates': 106, 'selected': 36}
+{'village_code': 628363, 'village': 'town 628363', 'candidates': 52, 'selected': 18}
+{'village_code': 628370, 'village': 'town 628370', 'candidates': 36, 'selected': 18}
+{'village_code': 628361, 'village': 'Thevalakkara', 'candidates': 35, 'selected': 7}
+{'village_code': 628368, 'village': 'town 628368', 'candidates': 63, 'selected': 26}
+{'village_code': 628369, 'village': 'town 628369', 'candidates': 44, 'selected': 9}
+Branch C candidates 645 selected 587
+
+===== Branch A · features =====
+features 60 / 166
+features 0 / 166
+features 120 / 166
+dw patches 166 feature rows 166
+
+===== Branch B · features =====
+features 0 / 931
+features 120 / 931
+features 60 / 931
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+features 300 / 931
+features 180 / 931
+features 480 / 931
+features 540 / 931
+features 600 / 931
+features 660 / 931
+features 720 / 931
+features 780 / 931
+features 840 / 931
+features 900 / 931
+features 240 / 931
+features 420 / 931
+features 360 / 931
+infill patches 931 feature rows 931
+
+===== Branch B · Open Buildings 2023 =====
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+open buildings 0 / 931
+open buildings 200 / 931
+open buildings 400 / 931
+open buildings 600 / 931
+open buildings 800 / 931
+existing-building flags: 208 of 931
+
+===== L1 scoring + combine =====
+final_class
+NEW_INFILL    723
+REPAINT       208
+DROPPED       112
+NEW_OPEN       54
+cut-off 0.48 | villages 12 | new total 777

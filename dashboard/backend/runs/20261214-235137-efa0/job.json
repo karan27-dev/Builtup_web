@@ -1,0 +1,59 @@
+{
+ "id": "20261214-235137-efa0",
+ "codes": [
+  627220,
+  627221,
+  627223,
+  627224,
+  627225,
+  627226,
+  627227,
+  627228,
+  627229,
+  627230,
+  627231,
+  627232
+ ],
+ "names": [
+  "Town 627220",
+  "Town 627221",
+  "Town 627223",
+  "Town 627224",
+  "Town 627225",
+  "Town 627226",
+  "Town 627227",
+  "Town 627228",
+  "Town 627229",
+  "Town 627230",
+  "Town 627231",
+  "Town 627232"
+ ],
+ "cutoff": 0.48,
+ "status": "failed",
+ "step": "p1",
+ "created": 1797272497.86191,
+ "steps": {
+  "p1": "failed",
+  "p2": "pending",
+  "p2c": "pending",
+  "p3a": "pending",
+  "p3b": "pending",
+  "p4": "pending",
+  "p5": "pending"
+ },
+ "times": {
+  "p1": 1014.4
+ },
+ "labels": {
+  "p1": "Branch A \u00b7 DW rule",
+  "p2": "Branch B \u00b7 infill rule",
+  "p2c": "Branch C \u00b7 bare \u2192 building (test)",
+  "p3a": "Branch A \u00b7 features",
+  "p3b": "Branch B \u00b7 features",
+  "p4": "Branch B \u00b7 Open Buildings 2023",
+  "p5": "L1 scoring + combine"
+ },
+ "pid": 76732,
+ "error": "Branch A \u00b7 DW rule exited 1",
+ "ended": 1797273512.244184
+}

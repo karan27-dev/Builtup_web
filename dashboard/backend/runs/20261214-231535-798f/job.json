@@ -1,0 +1,61 @@
+{
+ "id": "20261214-231535-798f",
+ "codes": [
+  628223,
+  628224,
+  628225,
+  803298,
+  628255,
+  628251,
+  628250,
+  628253,
+  628254,
+  628252,
+  628256,
+  628257
+ ],
+ "names": [
+  "Town 628223",
+  "Town 628224",
+  "Town 628225",
+  "Town 803298",
+  "Arattupuzha",
+  "Cheruthana",
+  "Karuvatta",
+  "Pallippad",
+  "Thrikkunnapuzha",
+  "Veeyapuram",
+  "Town 628256",
+  "Town 628257"
+ ],
+ "cutoff": 0.48,
+ "status": "failed",
+ "step": "p2c",
+ "created": 1797270335.518584,
+ "steps": {
+  "p1": "done",
+  "p2": "done",
+  "p2c": "failed",
+  "p3a": "pending",
+  "p3b": "pending",
+  "p4": "pending",
+  "p5": "pending"
+ },
+ "times": {
+  "p1": 184.9,
+  "p2": 241.8,
+  "p2c": 1634.2
+ },
+ "labels": {
+  "p1": "Branch A \u00b7 DW rule",
+  "p2": "Branch B \u00b7 infill rule",
+  "p2c": "Branch C \u00b7 bare \u2192 building (test)",
+  "p3a": "Branch A \u00b7 features",
+  "p3b": "Branch B \u00b7 features",
+  "p4": "Branch B \u00b7 Open Buildings 2023",
+  "p5": "L1 scoring + combine"
+ },
+ "pid": 61673,
+ "error": "Branch C \u00b7 bare \u2192 building (test) exited 1",
+ "ended": 1797272396.4379442
+}

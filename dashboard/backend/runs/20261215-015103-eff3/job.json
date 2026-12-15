@@ -1,0 +1,65 @@
+{
+ "id": "20261215-015103-eff3",
+ "codes": [
+  627760,
+  627761,
+  627762,
+  627763,
+  627768,
+  627771,
+  627772,
+  627773,
+  627774,
+  627775,
+  627776,
+  627777
+ ],
+ "names": [
+  "Town 627760",
+  "Town 627761",
+  "Town 627762",
+  "Town 627763",
+  "Town 627768",
+  "Town 627771",
+  "Town 627772",
+  "Town 627773",
+  "Town 627774",
+  "Town 627775",
+  "Town 627776",
+  "Town 627777"
+ ],
+ "cutoff": 0.48,
+ "gee_key": "/Users/karan/Desktop/sylithe/backend/gee-key.json",
+ "status": "done",
+ "step": null,
+ "created": 1797279663.270827,
+ "steps": {
+  "p1": "done",
+  "p2": "done",
+  "p2c": "done",
+  "p3a": "done",
+  "p3b": "done",
+  "p4": "done",
+  "p5": "done"
+ },
+ "times": {
+  "p1": 695.1,
+  "p2": 522.9,
+  "p2c": 394.7,
+  "p3a": 190.7,
+  "p3b": 247.3,
+  "p4": 54.8,
+  "p5": 0.8
+ },
+ "labels": {
+  "p1": "Branch A \u00b7 DW rule",
+  "p2": "Branch B \u00b7 infill rule",
+  "p2c": "Branch C \u00b7 bare \u2192 building (test)",
+  "p3a": "Branch A \u00b7 features",
+  "p3b": "Branch B \u00b7 features",
+  "p4": "Branch B \u00b7 Open Buildings 2023",
+  "p5": "L1 scoring + combine"
+ },
+ "pid": 54389,
+ "ended": 1797281769.580162
+}

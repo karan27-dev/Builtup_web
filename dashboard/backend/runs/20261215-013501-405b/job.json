@@ -1,0 +1,65 @@
+{
+ "id": "20261215-013501-405b",
+ "codes": [
+  628475,
+  628478,
+  803309,
+  628536,
+  628535,
+  628538,
+  628544,
+  628545,
+  628505,
+  628509,
+  628511,
+  628518
+ ],
+ "names": [
+  "Town 628475",
+  "Town 628478",
+  "Town 803309",
+  "Karumkulam",
+  "Thirupuram",
+  "Vizhinjam (Part)",
+  "Town 628544",
+  "Town 628545",
+  "Kadinamkulam",
+  "Menamkulam",
+  "Town 628511",
+  "Town 628518"
+ ],
+ "cutoff": 0.48,
+ "gee_key": "project:project-2485c0af-0bae-45be-b0c",
+ "status": "done",
+ "step": null,
+ "created": 1797278701.902729,
+ "steps": {
+  "p1": "done",
+  "p2": "done",
+  "p2c": "done",
+  "p3a": "done",
+  "p3b": "done",
+  "p4": "done",
+  "p5": "done"
+ },
+ "times": {
+  "p1": 216.3,
+  "p2": 404.3,
+  "p2c": 391.1,
+  "p3a": 88.6,
+  "p3b": 485.4,
+  "p4": 99.4,
+  "p5": 1.1
+ },
+ "labels": {
+  "p1": "Branch A \u00b7 DW rule",
+  "p2": "Branch B \u00b7 infill rule",
+  "p2c": "Branch C \u00b7 bare \u2192 building (test)",
+  "p3a": "Branch A \u00b7 features",
+  "p3b": "Branch B \u00b7 features",
+  "p4": "Branch B \u00b7 Open Buildings 2023",
+  "p5": "L1 scoring + combine"
+ },
+ "pid": 42869,
+ "ended": 1797280388.133208
+}

@@ -1,0 +1,61 @@
+
+===== Branch A · DW rule =====
+{'village_code': 627892, 'village': 'Chengallur', 'patches': 16, 's1_base_lt_030': 50467, 's2_rise': 657, 's3_feb': 420, 's4_persist': 343, 's5_trees_fall': 343, 's6_patch_ge4': 339, 'drift_1': -0.01, 'drift_2': -0.029, 'drift_3': -0.002, 'drift_all': -0.018, 'drift_tree': 0.014}
+{'village_code': 627913, 'village': 'Melur', 'patches': 107, 's1_base_lt_030': 131316, 's2_rise': 3869, 's3_feb': 3449, 's4_persist': 2757, 's5_trees_fall': 2696, 's6_patch_ge4': 2665, 'drift_1': -0.002, 'drift_2': -0.002, 'drift_3': 0.006, 'drift_all': -0.002, 'drift_tree': -0.004}
+{'village_code': 627887, 'village': 'Thottippal', 'patches': 7, 's1_base_lt_030': 47243, 's2_rise': 111, 's3_feb': 91, 's4_persist': 86, 's5_trees_fall': 86, 's6_patch_ge4': 85, 'drift_1': -0.002, 'drift_2': -0.006, 'drift_3': -0.002, 'drift_all': -0.002, 'drift_tree': 0.014}
+{'village_code': 627907, 'village': 'Kottanellur', 'patches': 32, 's1_base_lt_030': 52262, 's2_rise': 1438, 's3_feb': 1119, 's4_persist': 981, 's5_trees_fall': 946, 's6_patch_ge4': 934, 'drift_1': -0.02, 'drift_2': -0.006, 'drift_3': -0.011, 'drift_all': -0.014, 'drift_tree': 0.004}
+{'village_code': 627912, 'village': 'Annallur', 'patches': 14, 's1_base_lt_030': 29349, 's2_rise': 794, 's3_feb': 683, 's4_persist': 604, 's5_trees_fall': 604, 's6_patch_ge4': 595, 'drift_1': -0.01, 'drift_2': -0.014, 'drift_3': -0.002, 'drift_all': -0.01, 'drift_tree': 0.002}
+{'village_code': 627746, 'village': 'Karumathara', 'patches': 3, 's1_base_lt_030': 12453, 's2_rise': 135, 's3_feb': 135, 's4_persist': 132, 's5_trees_fall': 132, 's6_patch_ge4': 132, 'drift_1': -0.002, 'drift_2': -0.01, 'drift_3': 0.002, 'drift_all': -0.006, 'drift_tree': 0.014}
+{'village_code': 627820, 'village': 'Pallippuram', 'patches': 3, 's1_base_lt_030': 32374, 's2_rise': 70, 's3_feb': 70, 's4_persist': 46, 's5_trees_fall': 46, 's6_patch_ge4': 46, 'drift_1': 0.002, 'drift_2': 0.002, 'drift_3': -0.002, 'drift_all': 0.002, 'drift_tree': 0.018}
+{'village_code': 627896, 'village': 'Irinjalakuda (Part)', 'patches': 3, 's1_base_lt_030': 6097, 's2_rise': 150, 's3_feb': 127, 's4_persist': 118, 's5_trees_fall': 118, 's6_patch_ge4': 118, 'drift_1': -0.029, 'drift_2': -0.037, 'drift_3': -0.013, 'drift_all': -0.03, 'drift_tree': 0.006}
+{'village_code': 627740, 'village': 'Vellattanjur', 'patches': 9, 's1_base_lt_030': 36888, 's2_rise': 355, 's3_feb': 341, 's4_persist': 203, 's5_trees_fall': 203, 's6_patch_ge4': 192, 'drift_1': -0.002, 'drift_2': 0.006, 'drift_3': -0.014, 'drift_all': -0.002, 'drift_tree': 0.002}
+Branch A patches: 194
+
+===== Branch B · infill rule =====
+{'village_code': 627892, 'village': 'Chengallur', 'candidates': 391, 'selected': 24}
+{'village_code': 627913, 'village': 'Melur', 'candidates': 970, 'selected': 51}
+{'village_code': 627887, 'village': 'Thottippal', 'candidates': 275, 'selected': 9}
+{'village_code': 627907, 'village': 'Kottanellur', 'candidates': 431, 'selected': 25}
+{'village_code': 627912, 'village': 'Annallur', 'candidates': 277, 'selected': 28}
+{'village_code': 627746, 'village': 'Karumathara', 'candidates': 64, 'selected': 7}
+{'village_code': 627820, 'village': 'Pallippuram', 'candidates': 18, 'selected': 3}
+{'village_code': 627896, 'village': 'Irinjalakuda (Part)', 'candidates': 88, 'selected': 16}
+{'village_code': 627740, 'village': 'Vellattanjur', 'candidates': 170, 'selected': 17}
+Branch B candidates 2684 selected 180
+
+===== Branch C · bare → building (test) =====
+{'village_code': 627892, 'village': 'Chengallur', 'candidates': 25, 'selected': 7}
+{'village_code': 627913, 'village': 'Melur', 'candidates': 33, 'selected': 7}
+{'village_code': 627887, 'village': 'Thottippal', 'candidates': 12, 'selected': 2}
+{'village_code': 627907, 'village': 'Kottanellur', 'candidates': 41, 'selected': 6}
+{'village_code': 627912, 'village': 'Annallur', 'candidates': 14, 'selected': 5}
+{'village_code': 627746, 'village': 'Karumathara', 'candidates': 12, 'selected': 3}
+{'village_code': 627820, 'village': 'Pallippuram', 'candidates': 19, 'selected': 0}
+{'village_code': 627896, 'village': 'Irinjalakuda (Part)', 'candidates': 10, 'selected': 1}
+{'village_code': 627740, 'village': 'Vellattanjur', 'candidates': 49, 'selected': 8}
+Branch C candidates 215 selected 160
+
+===== Branch A · features =====
+features 180 / 194
+features 0 / 194
+features 120 / 194
+features 60 / 194
+dw patches 194 feature rows 194
+
+===== Branch B · features =====
+features 120 / 180
+features 0 / 180
+features 60 / 180
+infill patches 180 feature rows 180
+
+===== Branch B · Open Buildings 2023 =====
+open buildings 0 / 180
+existing-building flags: 40 of 180
+
+===== L1 scoring + combine =====
+final_class
+DROPPED       146
+NEW_INFILL    140
+NEW_OPEN       48
+REPAINT        40
+cut-off 0.5 | villages 9 | new total 188

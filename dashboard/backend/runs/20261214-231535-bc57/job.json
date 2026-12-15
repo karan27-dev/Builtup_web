@@ -1,0 +1,61 @@
+{
+ "id": "20261214-231535-bc57",
+ "codes": [
+  628258,
+  628259,
+  628260,
+  628261,
+  628262,
+  628263,
+  628264,
+  628265,
+  628266,
+  803300,
+  628244,
+  628247
+ ],
+ "names": [
+  "Town 628258",
+  "Town 628259",
+  "Town 628260",
+  "Town 628261",
+  "Town 628262",
+  "Town 628263",
+  "Town 628264",
+  "Town 628265",
+  "Town 628266",
+  "Town 803300",
+  "Champakkulam",
+  "Edathua"
+ ],
+ "cutoff": 0.48,
+ "status": "failed",
+ "step": "p2c",
+ "created": 1797270335.522143,
+ "steps": {
+  "p1": "done",
+  "p2": "done",
+  "p2c": "failed",
+  "p3a": "pending",
+  "p3b": "pending",
+  "p4": "pending",
+  "p5": "pending"
+ },
+ "times": {
+  "p1": 177.2,
+  "p2": 262.7,
+  "p2c": 2019.3
+ },
+ "labels": {
+  "p1": "Branch A \u00b7 DW rule",
+  "p2": "Branch B \u00b7 infill rule",
+  "p2c": "Branch C \u00b7 bare \u2192 building (test)",
+  "p3a": "Branch A \u00b7 features",
+  "p3b": "Branch B \u00b7 features",
+  "p4": "Branch B \u00b7 Open Buildings 2023",
+  "p5": "L1 scoring + combine"
+ },
+ "pid": 61876,
+ "error": "Branch C \u00b7 bare \u2192 building (test) exited 1",
+ "ended": 1797272794.719935
+}

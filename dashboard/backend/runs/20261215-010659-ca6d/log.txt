@@ -1,0 +1,82 @@
+
+===== Branch A · DW rule =====
+{'village_code': 627358, 'village': 'town 627358', 'patches': 50, 's1_base_lt_030': 126983, 's2_rise': 2064, 's3_feb': 1758, 's4_persist': 1202, 's5_trees_fall': 1202, 's6_patch_ge4': 1191, 'drift_1': -0.002, 'drift_2': 0.002, 'drift_3': 0.006, 'drift_all': -0.002, 'drift_tree': -0.006}
+{'village_code': 627392, 'village': 'town 627392', 'patches': 15, 's1_base_lt_030': 83489, 's2_rise': 842, 's3_feb': 824, 's4_persist': 227, 's5_trees_fall': 227, 's6_patch_ge4': 220, 'drift_1': -0.002, 'drift_2': -0.002, 'drift_3': -0.006, 'drift_all': -0.002, 'drift_tree': -0.006}
+{'village_code': 627399, 'village': 'town 627399', 'patches': 55, 's1_base_lt_030': 136095, 's2_rise': 6395, 's3_feb': 5663, 's4_persist': 982, 's5_trees_fall': 981, 's6_patch_ge4': 942, 'drift_1': -0.006, 'drift_2': 0.014, 'drift_3': -0.002, 'drift_all': 0.006, 'drift_tree': -0.029}
+{'village_code': 803266, 'village': 'town 803266', 'patches': 49, 's1_base_lt_030': 225190, 's2_rise': 5812, 's3_feb': 5802, 's4_persist': 762, 's5_trees_fall': 759, 's6_patch_ge4': 747, 'drift_1': -0.01, 'drift_2': 0.002, 'drift_3': -0.01, 'drift_all': 0.002, 'drift_tree': -0.014}
+{'village_code': 627367, 'village': 'Payyoli', 'patches': 45, 's1_base_lt_030': 50668, 's2_rise': 6739, 's3_feb': 6332, 's4_persist': 1705, 's5_trees_fall': 1705, 's6_patch_ge4': 1682, 'drift_1': -0.017, 'drift_2': 0.01, 'drift_3': 0.002, 'drift_all': 0.002, 'drift_tree': -0.025}
+{'village_code': 627386, 'village': 'town 627386', 'patches': 55, 's1_base_lt_030': 92814, 's2_rise': 5819, 's3_feb': 5286, 's4_persist': 2806, 's5_trees_fall': 2703, 's6_patch_ge4': 2678, 'drift_1': -0.006, 'drift_2': 0.01, 'drift_3': 0.003, 'drift_all': 0.002, 'drift_tree': -0.022}
+{'village_code': 627393, 'village': 'town 627393', 'patches': 47, 's1_base_lt_030': 101526, 's2_rise': 6683, 's3_feb': 6669, 's4_persist': 1627, 's5_trees_fall': 1626, 's6_patch_ge4': 1606, 'drift_1': -0.006, 'drift_2': 0.002, 'drift_3': -0.002, 'drift_all': 0.002, 'drift_tree': -0.014}
+{'village_code': 627357, 'village': 'town 627357', 'patches': 107, 's1_base_lt_030': 125376, 's2_rise': 5779, 's3_feb': 5697, 's4_persist': 3498, 's5_trees_fall': 3497, 's6_patch_ge4': 3458, 'drift_1': -0.002, 'drift_2': 0.002, 'drift_3': 0.033, 'drift_all': 0.002, 'drift_tree': -0.014}
+{'village_code': 627341, 'village': 'Onchiam', 'patches': 43, 's1_base_lt_030': 52988, 's2_rise': 1953, 's3_feb': 1864, 's4_persist': 1273, 's5_trees_fall': 1251, 's6_patch_ge4': 1233, 'drift_1': -0.045, 'drift_2': -0.002, 'drift_3': 0.01, 'drift_all': -0.002, 'drift_tree': -0.014}
+{'village_code': 627348, 'village': 'Purameri', 'patches': 106, 's1_base_lt_030': 168756, 's2_rise': 4715, 's3_feb': 4574, 's4_persist': 3034, 's5_trees_fall': 3034, 's6_patch_ge4': 2995, 'drift_1': 0.002, 'drift_2': 0.002, 'drift_3': 0.01, 'drift_all': 0.002, 'drift_tree': -0.014}
+{'village_code': 627355, 'village': 'town 627355', 'patches': 74, 's1_base_lt_030': 113130, 's2_rise': 2582, 's3_feb': 2438, 's4_persist': 1789, 's5_trees_fall': 1789, 's6_patch_ge4': 1769, 'drift_1': -0.002, 'drift_2': 0.002, 'drift_3': 0.029, 'drift_all': 0.002, 'drift_tree': -0.014}
+{'village_code': 627375, 'village': 'Moodadi', 'patches': 62, 's1_base_lt_030': 134093, 's2_rise': 6746, 's3_feb': 6348, 's4_persist': 1931, 's5_trees_fall': 1900, 's6_patch_ge4': 1881, 'drift_1': -0.006, 'drift_2': 0.006, 'drift_3': -0.006, 'drift_all': 0.002, 'drift_tree': -0.018}
+Branch A patches: 708
+
+===== Branch B · infill rule =====
+{'village_code': 627358, 'village': 'town 627358', 'candidates': 495, 'selected': 11}
+{'village_code': 627392, 'village': 'town 627392', 'candidates': 205, 'selected': 14}
+{'village_code': 627399, 'village': 'town 627399', 'candidates': 573, 'selected': 34}
+{'village_code': 803266, 'village': 'town 803266', 'candidates': 924, 'selected': 87}
+{'village_code': 627367, 'village': 'Payyoli', 'candidates': 343, 'selected': 17}
+{'village_code': 627386, 'village': 'town 627386', 'candidates': 297, 'selected': 18}
+{'village_code': 627393, 'village': 'town 627393', 'candidates': 458, 'selected': 22}
+{'village_code': 627357, 'village': 'town 627357', 'candidates': 740, 'selected': 42}
+{'village_code': 627341, 'village': 'Onchiam', 'candidates': 362, 'selected': 34}
+{'village_code': 627348, 'village': 'Purameri', 'candidates': 580, 'selected': 14}
+{'village_code': 627355, 'village': 'town 627355', 'candidates': 484, 'selected': 18}
+{'village_code': 627375, 'village': 'Moodadi', 'candidates': 526, 'selected': 18}
+Branch B candidates 5987 selected 329
+
+===== Branch C · bare → building (test) =====
+{'village_code': 627358, 'village': 'town 627358', 'candidates': 11, 'selected': 0}
+{'village_code': 627392, 'village': 'town 627392', 'candidates': 9, 'selected': 2}
+{'village_code': 627399, 'village': 'town 627399', 'candidates': 64, 'selected': 13}
+{'village_code': 803266, 'village': 'town 803266', 'candidates': 79, 'selected': 15}
+{'village_code': 627367, 'village': 'Payyoli', 'candidates': 32, 'selected': 10}
+{'village_code': 627386, 'village': 'town 627386', 'candidates': 68, 'selected': 13}
+{'village_code': 627393, 'village': 'town 627393', 'candidates': 82, 'selected': 16}
+{'village_code': 627357, 'village': 'town 627357', 'candidates': 44, 'selected': 3}
+{'village_code': 627341, 'village': 'Onchiam', 'candidates': 36, 'selected': 17}
+{'village_code': 627348, 'village': 'Purameri', 'candidates': 16, 'selected': 4}
+{'village_code': 627355, 'village': 'town 627355', 'candidates': 14, 'selected': 3}
+{'village_code': 627375, 'village': 'Moodadi', 'candidates': 57, 'selected': 8}
+Branch C candidates 512 selected 322
+
+===== Branch A · features =====
+features 180 / 708
+features 60 / 708
+features 240 / 708
+features 120 / 708
+features 0 / 708
+features 360 / 708
+features 480 / 708
+features 420 / 708
+features 300 / 708
+features 540 / 708
+features 600 / 708
+features 660 / 708
+dw patches 708 feature rows 708
+
+===== Branch B · features =====
+features 0 / 329
+features 180 / 329
+features 60 / 329
+features 240 / 329
+features 300 / 329
+features 120 / 329
+infill patches 329 feature rows 329
+
+===== Branch B · Open Buildings 2023 =====
+open buildings 0 / 329
+open buildings 200 / 329
+existing-building flags: 74 of 329
+
+===== L1 scoring + combine =====
+final_class
+DROPPED       364
+NEW_OPEN      344
+NEW_INFILL    255
+REPAINT        74
+cut-off 0.48 | villages 12 | new total 599

@@ -1,0 +1,64 @@
+
+===== Branch A · DW rule =====
+{'village_code': 627823, 'village': 'Inchamudi', 'patches': 4, 's1_base_lt_030': 21180, 's2_rise': 198, 's3_feb': 197, 's4_persist': 125, 's5_trees_fall': 124, 's6_patch_ge4': 118, 'drift_1': -0.002, 'drift_2': 0.006, 'drift_3': -0.006, 'drift_all': 0.002, 'drift_tree': 0.01}
+{'village_code': 627899, 'village': 'Mattathur', 'patches': 75, 's1_base_lt_030': 133739, 's2_rise': 2457, 's3_feb': 1963, 's4_persist': 1803, 's5_trees_fall': 1779, 's6_patch_ge4': 1752, 'drift_1': -0.002, 'drift_2': -0.002, 'drift_3': 0.006, 'drift_all': -0.002, 'drift_tree': -0.012}
+{'village_code': 627906, 'village': 'Thazhekkad', 'patches': 49, 's1_base_lt_030': 55984, 's2_rise': 1561, 's3_feb': 1311, 's4_persist': 1042, 's5_trees_fall': 1042, 's6_patch_ge4': 1026, 'drift_1': -0.022, 'drift_2': -0.014, 'drift_3': -0.006, 'drift_all': -0.014, 'drift_tree': 0.006}
+{'village_code': 627894, 'village': 'Anandapuram', 'patches': 9, 's1_base_lt_030': 42859, 's2_rise': 355, 's3_feb': 230, 's4_persist': 220, 's5_trees_fall': 220, 's6_patch_ge4': 215, 'drift_1': -0.002, 'drift_2': -0.006, 'drift_3': -0.002, 'drift_all': -0.002, 'drift_tree': 0.021}
+{'village_code': 627738, 'village': 'Kanipayyur (Part)', 'patches': 11, 's1_base_lt_030': 23640, 's2_rise': 663, 's3_feb': 639, 's4_persist': 414, 's5_trees_fall': 400, 's6_patch_ge4': 390, 'drift_1': -0.006, 'drift_2': 0.006, 'drift_3': -0.01, 'drift_all': 0.002, 'drift_tree': -0.002}
+{'village_code': 627812, 'village': 'Velappaya', 'patches': 8, 's1_base_lt_030': 14974, 's2_rise': 366, 's3_feb': 345, 's4_persist': 253, 's5_trees_fall': 241, 's6_patch_ge4': 233, 'drift_1': -0.01, 'drift_2': 0.014, 'drift_3': -0.033, 'drift_all': -0.006, 'drift_tree': 0.01}
+{'village_code': 627893, 'village': 'Nellayi', 'patches': 13, 's1_base_lt_030': 31250, 's2_rise': 381, 's3_feb': 288, 's4_persist': 215, 's5_trees_fall': 212, 's6_patch_ge4': 206, 'drift_1': -0.017, 'drift_2': -0.013, 'drift_3': -0.002, 'drift_all': -0.01, 'drift_tree': 0.01}
+{'village_code': 627822, 'village': 'Chazhoor', 'patches': 8, 's1_base_lt_030': 20742, 's2_rise': 347, 's3_feb': 322, 's4_persist': 262, 's5_trees_fall': 262, 's6_patch_ge4': 257, 'drift_1': -0.013, 'drift_2': 0.017, 'drift_3': -0.02, 'drift_all': -0.002, 'drift_tree': 0.01}
+{'village_code': 627898, 'village': 'Kodakara', 'patches': 52, 's1_base_lt_030': 93322, 's2_rise': 1569, 's3_feb': 1350, 's4_persist': 1111, 's5_trees_fall': 1098, 's6_patch_ge4': 1075, 'drift_1': -0.014, 'drift_2': -0.006, 'drift_3': -0.002, 'drift_all': -0.006, 'drift_tree': 0.004}
+Branch A patches: 229
+
+===== Branch B · infill rule =====
+{'village_code': 627823, 'village': 'Inchamudi', 'candidates': 96, 'selected': 10}
+{'village_code': 627899, 'village': 'Mattathur', 'candidates': 1019, 'selected': 31}
+{'village_code': 627906, 'village': 'Thazhekkad', 'candidates': 559, 'selected': 33}
+{'village_code': 627894, 'village': 'Anandapuram', 'candidates': 272, 'selected': 18}
+{'village_code': 627738, 'village': 'Kanipayyur (Part)', 'candidates': 143, 'selected': 24}
+{'village_code': 627812, 'village': 'Velappaya', 'candidates': 156, 'selected': 17}
+{'village_code': 627893, 'village': 'Nellayi', 'candidates': 267, 'selected': 21}
+{'village_code': 627822, 'village': 'Chazhoor', 'candidates': 202, 'selected': 15}
+{'village_code': 627898, 'village': 'Kodakara', 'candidates': 926, 'selected': 82}
+Branch B candidates 3640 selected 251
+
+===== Branch C · bare → building (test) =====
+{'village_code': 627823, 'village': 'Inchamudi', 'candidates': 4, 'selected': 0}
+{'village_code': 627899, 'village': 'Mattathur', 'candidates': 27, 'selected': 4}
+{'village_code': 627906, 'village': 'Thazhekkad', 'candidates': 47, 'selected': 5}
+{'village_code': 627894, 'village': 'Anandapuram', 'candidates': 19, 'selected': 4}
+{'village_code': 627738, 'village': 'Kanipayyur (Part)', 'candidates': 54, 'selected': 21}
+{'village_code': 627812, 'village': 'Velappaya', 'candidates': 58, 'selected': 15}
+{'village_code': 627893, 'village': 'Nellayi', 'candidates': 18, 'selected': 1}
+{'village_code': 627822, 'village': 'Chazhoor', 'candidates': 8, 'selected': 1}
+{'village_code': 627898, 'village': 'Kodakara', 'candidates': 78, 'selected': 19}
+Branch C candidates 313 selected 237
+
+===== Branch A · features =====
+features 60 / 229
+features 180 / 229
+features 0 / 229
+features 120 / 229
+dw patches 229 feature rows 229
+
+===== Branch B · features =====
+features 120 / 251
+features 240 / 251
+features 0 / 251
+features 60 / 251
+features 180 / 251
+infill patches 251 feature rows 251
+
+===== Branch B · Open Buildings 2023 =====
+open buildings 0 / 251
+open buildings 200 / 251
+existing-building flags: 73 of 251
+
+===== L1 scoring + combine =====
+final_class
+DROPPED       186
+NEW_INFILL    178
+REPAINT        73
+NEW_OPEN       43
+cut-off 0.5 | villages 9 | new total 221

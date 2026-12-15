@@ -1,0 +1,39 @@
+{
+ "id": "20261214-140612-2e79",
+ "codes": [
+  628227
+ ],
+ "names": [
+  "Aryad South  (Part)"
+ ],
+ "cutoff": 0.4,
+ "status": "done",
+ "step": null,
+ "created": 1797237372.786693,
+ "steps": {
+  "p1": "done",
+  "p2": "done",
+  "p3a": "done",
+  "p3b": "done",
+  "p4": "done",
+  "p5": "done"
+ },
+ "times": {
+  "p1": 18.3,
+  "p2": 22.3,
+  "p3a": 17.8,
+  "p3b": 58.7,
+  "p4": 9.8,
+  "p5": 1.0
+ },
+ "labels": {
+  "p1": "Branch A \u00b7 DW rule",
+  "p2": "Branch B \u00b7 infill rule",
+  "p3a": "Branch A \u00b7 features",
+  "p3b": "Branch B \u00b7 features",
+  "p4": "Branch B \u00b7 Open Buildings 2023",
+  "p5": "L1 scoring + combine"
+ },
+ "pid": 94725,
+ "ended": 1797237500.778084
+}

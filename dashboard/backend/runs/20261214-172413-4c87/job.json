@@ -1,0 +1,58 @@
+{
+ "id": "20261214-172413-4c87",
+ "codes": [
+  627915,
+  627872,
+  627904,
+  627897,
+  627742,
+  627916,
+  627891,
+  627819,
+  627791
+ ],
+ "names": [
+  "Alathur",
+  "Azhikode",
+  "Elanjipra",
+  "Kaduppassery",
+  "Kiralur",
+  "Kuruvilassery",
+  "Nandipulam",
+  "Pullu",
+  "Valappad"
+ ],
+ "cutoff": 0.5,
+ "status": "done",
+ "step": null,
+ "created": 1797249253.101442,
+ "steps": {
+  "p1": "done",
+  "p2": "done",
+  "p2c": "done",
+  "p3a": "done",
+  "p3b": "done",
+  "p4": "done",
+  "p5": "done"
+ },
+ "times": {
+  "p1": 174.6,
+  "p2": 353.4,
+  "p2c": 206.9,
+  "p3a": 123.7,
+  "p3b": 83.9,
+  "p4": 21.5,
+  "p5": 0.9
+ },
+ "labels": {
+  "p1": "Branch A \u00b7 DW rule",
+  "p2": "Branch B \u00b7 infill rule",
+  "p2c": "Branch C \u00b7 bare \u2192 building (test)",
+  "p3a": "Branch A \u00b7 features",
+  "p3b": "Branch B \u00b7 features",
+  "p4": "Branch B \u00b7 Open Buildings 2023",
+  "p5": "L1 scoring + combine"
+ },
+ "pid": 84806,
+ "ended": 1797250218.022418
+}

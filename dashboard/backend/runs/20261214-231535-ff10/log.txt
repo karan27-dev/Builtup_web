@@ -1,0 +1,60 @@
+
+===== Branch A · DW rule =====
+{'village_code': 628291, 'village': 'town 628291', 'patches': 44, 's1_base_lt_030': 52505, 's2_rise': 1492, 's3_feb': 916, 's4_persist': 821, 's5_trees_fall': 820, 's6_patch_ge4': 807, 'drift_1': -0.002, 'drift_2': -0.057, 'drift_3': 0.057, 'drift_all': -0.01, 'drift_tree': 0.01}
+{'village_code': 628279, 'village': 'Vettiyar', 'patches': 48, 's1_base_lt_030': 64757, 's2_rise': 2164, 's3_feb': 1175, 's4_persist': 1122, 's5_trees_fall': 1122, 's6_patch_ge4': 1099, 'drift_1': 0.002, 'drift_2': -0.022, 'drift_3': 0.033, 'drift_all': -0.002, 'drift_tree': 0.002}
+{'village_code': 628286, 'village': 'Vallikunnam', 'patches': 72, 's1_base_lt_030': 82011, 's2_rise': 3797, 's3_feb': 2213, 's4_persist': 2086, 's5_trees_fall': 2070, 's6_patch_ge4': 2059, 'drift_1': -0.002, 'drift_2': -0.064, 'drift_3': 0.1, 'drift_all': -0.002, 'drift_tree': -0.006}
+{'village_code': 628280, 'village': 'Thekkekara (Part)', 'patches': 88, 's1_base_lt_030': 73072, 's2_rise': 3526, 's3_feb': 2174, 's4_persist': 2064, 's5_trees_fall': 2055, 's6_patch_ge4': 2029, 'drift_1': 0.002, 'drift_2': -0.053, 'drift_3': 0.053, 'drift_all': -0.014, 'drift_tree': 0.004}
+{'village_code': 628287, 'village': 'town 628287', 'patches': 18, 's1_base_lt_030': 34625, 's2_rise': 545, 's3_feb': 345, 's4_persist': 342, 's5_trees_fall': 342, 's6_patch_ge4': 337, 'drift_1': -0.002, 'drift_2': -0.084, 'drift_3': 0.061, 'drift_all': -0.025, 'drift_tree': 0.022}
+{'village_code': 628278, 'village': 'Thriperumthura', 'patches': 5, 's1_base_lt_030': 108934, 's2_rise': 251, 's3_feb': 66, 's4_persist': 66, 's5_trees_fall': 57, 's6_patch_ge4': 53, 'drift_1': -0.002, 'drift_2': -0.002, 'drift_3': 0.014, 'drift_all': -0.002, 'drift_tree': 0.014}
+{'village_code': 628285, 'village': 'Thamarakkulam', 'patches': 79, 's1_base_lt_030': 109516, 's2_rise': 4600, 's3_feb': 1773, 's4_persist': 1740, 's5_trees_fall': 1712, 's6_patch_ge4': 1690, 'drift_1': 0.003, 'drift_2': -0.027, 'drift_3': 0.096, 'drift_all': 0.003, 'drift_tree': -0.027}
+{'village_code': 628283, 'village': 'Noornad', 'patches': 75, 's1_base_lt_030': 116559, 's2_rise': 5678, 's3_feb': 2305, 's4_persist': 2252, 's5_trees_fall': 2246, 's6_patch_ge4': 2211, 'drift_1': 0.01, 'drift_2': -0.018, 'drift_3': 0.068, 'drift_all': 0.006, 'drift_tree': -0.021}
+{'village_code': 628290, 'village': 'town 628290', 'patches': 23, 's1_base_lt_030': 23195, 's2_rise': 1053, 's3_feb': 816, 's4_persist': 756, 's5_trees_fall': 756, 's6_patch_ge4': 748, 'drift_1': 0.002, 'drift_2': -0.092, 'drift_3': 0.08, 'drift_all': -0.029, 'drift_tree': 0.021}
+{'village_code': 628281, 'village': 'Perungala', 'patches': 30, 's1_base_lt_030': 19606, 's2_rise': 1415, 's3_feb': 1225, 's4_persist': 1131, 's5_trees_fall': 1126, 's6_patch_ge4': 1113, 'drift_1': -0.002, 'drift_2': -0.08, 'drift_3': 0.092, 'drift_all': -0.033, 'drift_tree': 0.018}
+{'village_code': 628288, 'village': 'town 628288', 'patches': 15, 's1_base_lt_030': 19494, 's2_rise': 334, 's3_feb': 253, 's4_persist': 241, 's5_trees_fall': 233, 's6_patch_ge4': 229, 'drift_1': -0.002, 'drift_2': -0.088, 'drift_3': 0.072, 'drift_all': -0.014, 'drift_tree': 0.018}
+{'village_code': 628289, 'village': 'town 628289', 'patches': 15, 's1_base_lt_030': 44289, 's2_rise': 378, 's3_feb': 228, 's4_persist': 217, 's5_trees_fall': 217, 's6_patch_ge4': 213, 'drift_1': 0.002, 'drift_2': -0.049, 'drift_3': 0.033, 'drift_all': -0.006, 'drift_tree': 0.021}
+Branch A patches: 512
+
+===== Branch B · infill rule =====
+{'village_code': 628291, 'village': 'town 628291', 'candidates': 669, 'selected': 83}
+{'village_code': 628279, 'village': 'Vettiyar', 'candidates': 563, 'selected': 62}
+{'village_code': 628286, 'village': 'Vallikunnam', 'candidates': 1003, 'selected': 83}
+{'village_code': 628280, 'village': 'Thekkekara (Part)', 'candidates': 889, 'selected': 118}
+{'village_code': 628287, 'village': 'town 628287', 'candidates': 665, 'selected': 52}
+{'village_code': 628278, 'village': 'Thriperumthura', 'candidates': 478, 'selected': 39}
+{'village_code': 628285, 'village': 'Thamarakkulam', 'candidates': 898, 'selected': 69}
+{'village_code': 628283, 'village': 'Noornad', 'candidates': 886, 'selected': 59}
+{'village_code': 628290, 'village': 'town 628290', 'candidates': 532, 'selected': 53}
+{'village_code': 628281, 'village': 'Perungala', 'candidates': 415, 'selected': 37}
+{'village_code': 628288, 'village': 'town 628288', 'candidates': 347, 'selected': 31}
+{'village_code': 628289, 'village': 'town 628289', 'candidates': 466, 'selected': 47}
+Branch B candidates 7811 selected 733
+
+===== Branch C · bare → building (test) =====
+{'village_code': 628291, 'village': 'town 628291', 'candidates': 41, 'selected': 9}
+{'village_code': 628279, 'village': 'Vettiyar', 'candidates': 59, 'selected': 11}
+{'village_code': 628286, 'village': 'Vallikunnam', 'candidates': 43, 'selected': 5}
+{'village_code': 628280, 'village': 'Thekkekara (Part)', 'candidates': 29, 'selected': 8}
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+{'village_code': 628287, 'village': 'town 628287', 'candidates': 29, 'selected': 9}
+{'village_code': 628278, 'village': 'Thriperumthura', 'candidates': 15, 'selected': 2}
+{'village_code': 628285, 'village': 'Thamarakkulam', 'candidates': 48, 'selected': 6}
+{'village_code': 628283, 'village': 'Noornad', 'candidates': 61, 'selected': 11}
+{'village_code': 628290, 'village': 'town 628290', 'candidates': 27, 'selected': 7}
+{'village_code': 628281, 'village': 'Perungala', 'candidates': 8, 'selected': 3}
+{'village_code': 628288, 'village': 'town 628288', 'candidates': 14, 'selected': 4}
+{'village_code': 628289, 'village': 'town 628289', 'candidates': 39, 'selected': 10}
+Branch C candidates 413 selected 323
+
+===== Branch A · features =====
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+features 120 / 512
+features 180 / 512
+features 60 / 512
+features 360 / 512
+features 300 / 512
+features 420 / 512
+features 480 / 512

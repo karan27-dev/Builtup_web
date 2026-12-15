@@ -1,0 +1,64 @@
+
+===== Branch A · DW rule =====
+{'village_code': 627742, 'village': 'Kiralur', 'patches': 13, 's1_base_lt_030': 21987, 's2_rise': 675, 's3_feb': 623, 's4_persist': 420, 's5_trees_fall': 382, 's6_patch_ge4': 380, 'drift_1': 0.006, 'drift_2': 0.021, 'drift_3': -0.045, 'drift_all': -0.002, 'drift_tree': -0.002}
+{'village_code': 627915, 'village': 'Alathur', 'patches': 34, 's1_base_lt_030': 69709, 's2_rise': 1133, 's3_feb': 1095, 's4_persist': 897, 's5_trees_fall': 887, 's6_patch_ge4': 874, 'drift_1': -0.006, 'drift_2': -0.002, 'drift_3': -0.006, 'drift_all': -0.002, 'drift_tree': 0.004}
+{'village_code': 627819, 'village': 'Pullu', 'patches': 2, 's1_base_lt_030': 33859, 's2_rise': 27, 's3_feb': 27, 's4_persist': 27, 's5_trees_fall': 27, 's6_patch_ge4': 27, 'drift_1': -0.002, 'drift_2': 0.003, 'drift_3': -0.002, 'drift_all': 0.001, 'drift_tree': 0.057}
+{'village_code': 627916, 'village': 'Kuruvilassery', 'patches': 28, 's1_base_lt_030': 24458, 's2_rise': 763, 's3_feb': 617, 's4_persist': 528, 's5_trees_fall': 522, 's6_patch_ge4': 509, 'drift_1': -0.014, 'drift_2': -0.002, 'drift_3': -0.002, 'drift_all': -0.006, 'drift_tree': -0.002}
+{'village_code': 627791, 'village': 'Valappad', 'patches': 90, 's1_base_lt_030': 52419, 's2_rise': 4167, 's3_feb': 3368, 's4_persist': 2797, 's5_trees_fall': 2776, 's6_patch_ge4': 2749, 'drift_1': -0.107, 'drift_2': 0.041, 'drift_3': -0.004, 'drift_all': 0.002, 'drift_tree': -0.002}
+{'village_code': 627872, 'village': 'Azhikode', 'patches': 37, 's1_base_lt_030': 24727, 's2_rise': 3229, 's3_feb': 2724, 's4_persist': 1747, 's5_trees_fall': 1740, 's6_patch_ge4': 1722, 'drift_1': -0.092, 'drift_2': 0.01, 'drift_3': 0.069, 'drift_all': 0.002, 'drift_tree': -0.001}
+{'village_code': 627891, 'village': 'Nandipulam', 'patches': 6, 's1_base_lt_030': 23238, 's2_rise': 113, 's3_feb': 81, 's4_persist': 57, 's5_trees_fall': 57, 's6_patch_ge4': 57, 'drift_1': -0.003, 'drift_2': -0.017, 'drift_3': -0.002, 'drift_all': -0.009, 'drift_tree': 0.01}
+{'village_code': 627897, 'village': 'Kaduppassery', 'patches': 17, 's1_base_lt_030': 33290, 's2_rise': 722, 's3_feb': 668, 's4_persist': 568, 's5_trees_fall': 568, 's6_patch_ge4': 561, 'drift_1': -0.014, 'drift_2': -0.002, 'drift_3': -0.025, 'drift_all': -0.014, 'drift_tree': 0.004}
+{'village_code': 627904, 'village': 'Elanjipra', 'patches': 7, 's1_base_lt_030': 6327, 's2_rise': 235, 's3_feb': 180, 's4_persist': 144, 's5_trees_fall': 144, 's6_patch_ge4': 143, 'drift_1': -0.02, 'drift_2': -0.026, 'drift_3': -0.025, 'drift_all': -0.024, 'drift_tree': 0.005}
+Branch A patches: 234
+
+===== Branch B · infill rule =====
+{'village_code': 627742, 'village': 'Kiralur', 'candidates': 101, 'selected': 5}
+{'village_code': 627915, 'village': 'Alathur', 'candidates': 527, 'selected': 23}
+{'village_code': 627819, 'village': 'Pullu', 'candidates': 18, 'selected': 1}
+{'village_code': 627916, 'village': 'Kuruvilassery', 'candidates': 328, 'selected': 33}
+{'village_code': 627791, 'village': 'Valappad', 'candidates': 894, 'selected': 72}
+{'village_code': 627872, 'village': 'Azhikode', 'candidates': 312, 'selected': 61}
+{'village_code': 627891, 'village': 'Nandipulam', 'candidates': 185, 'selected': 11}
+{'village_code': 627897, 'village': 'Kaduppassery', 'candidates': 343, 'selected': 23}
+{'village_code': 627904, 'village': 'Elanjipra', 'candidates': 172, 'selected': 14}
+Branch B candidates 2880 selected 243
+
+===== Branch C · bare → building (test) =====
+{'village_code': 627742, 'village': 'Kiralur', 'candidates': 16, 'selected': 5}
+{'village_code': 627915, 'village': 'Alathur', 'candidates': 19, 'selected': 2}
+{'village_code': 627819, 'village': 'Pullu', 'candidates': 0, 'selected': 0}
+{'village_code': 627916, 'village': 'Kuruvilassery', 'candidates': 29, 'selected': 5}
+{'village_code': 627791, 'village': 'Valappad', 'candidates': 123, 'selected': 26}
+{'village_code': 627872, 'village': 'Azhikode', 'candidates': 42, 'selected': 9}
+{'village_code': 627891, 'village': 'Nandipulam', 'candidates': 1, 'selected': 0}
+{'village_code': 627897, 'village': 'Kaduppassery', 'candidates': 22, 'selected': 5}
+{'village_code': 627904, 'village': 'Elanjipra', 'candidates': 8, 'selected': 2}
+Branch C candidates 260 selected 198
+
+===== Branch A · features =====
+features 180 / 234
+features 0 / 234
+features 120 / 234
+features 60 / 234
+dw patches 234 feature rows 234
+
+===== Branch B · features =====
+features 120 / 243
+features 240 / 243
+features 180 / 243
+features 60 / 243
+features 0 / 243
+infill patches 243 feature rows 243
+
+===== Branch B · Open Buildings 2023 =====
+open buildings 0 / 243
+open buildings 200 / 243
+existing-building flags: 53 of 243
+
+===== L1 scoring + combine =====
+final_class
+NEW_INFILL    190
+DROPPED       181
+NEW_OPEN       53
+REPAINT        53
+cut-off 0.5 | villages 9 | new total 243

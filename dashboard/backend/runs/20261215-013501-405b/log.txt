@@ -1,0 +1,84 @@
+
+===== Branch A · DW rule =====
+{'village_code': 628536, 'village': 'Karumkulam', 'patches': 15, 's1_base_lt_030': 80934, 's2_rise': 8192, 's3_feb': 453, 's4_persist': 400, 's5_trees_fall': 274, 's6_patch_ge4': 269, 'drift_1': 0.082, 'drift_2': -0.076, 'drift_3': 0.006, 'drift_all': 0.025, 'drift_tree': -0.025}
+{'village_code': 628509, 'village': 'Menamkulam', 'patches': 23, 's1_base_lt_030': 15157, 's2_rise': 1277, 's3_feb': 945, 's4_persist': 903, 's5_trees_fall': 892, 's6_patch_ge4': 886, 'drift_1': 0.006, 'drift_2': -0.041, 'drift_3': 0.01, 'drift_all': -0.014, 'drift_tree': 0.002}
+{'village_code': 628544, 'village': 'town 628544', 'patches': 0, 's1_base_lt_030': 71815, 's2_rise': 8318, 's3_feb': 0, 's4_persist': 0, 's5_trees_fall': 0, 's6_patch_ge4': 0, 'drift_1': 0.051, 'drift_2': -0.267, 'drift_3': 0.002, 'drift_all': 0.037, 'drift_tree': -0.057}
+{'village_code': 628475, 'village': 'town 628475', 'patches': 4, 's1_base_lt_030': 10493, 's2_rise': 190, 's3_feb': 130, 's4_persist': 70, 's5_trees_fall': 70, 's6_patch_ge4': 66, 'drift_1': 0.025, 'drift_2': -0.033, 'drift_3': 0.018, 'drift_all': -0.001, 'drift_tree': 0.002}
+{'village_code': 628535, 'village': 'Thirupuram', 'patches': 6, 's1_base_lt_030': 125435, 's2_rise': 8041, 's3_feb': 141, 's4_persist': 121, 's5_trees_fall': 121, 's6_patch_ge4': 120, 'drift_1': -0.003, 'drift_2': -0.027, 'drift_3': 0.002, 'drift_all': 0.003, 'drift_tree': -0.019}
+{'village_code': 628505, 'village': 'Kadinamkulam', 'patches': 15, 's1_base_lt_030': 62503, 's2_rise': 1018, 's3_feb': 787, 's4_persist': 758, 's5_trees_fall': 329, 's6_patch_ge4': 327, 'drift_1': -0.001, 'drift_2': -0.012, 'drift_3': 0.002, 'drift_all': -0.001, 'drift_tree': -0.002}
+{'village_code': 628478, 'village': 'town 628478', 'patches': 31, 's1_base_lt_030': 20834, 's2_rise': 2348, 's3_feb': 1622, 's4_persist': 1446, 's5_trees_fall': 1445, 's6_patch_ge4': 1423, 'drift_1': 0.033, 'drift_2': -0.018, 'drift_3': 0.045, 'drift_all': 0.006, 'drift_tree': -0.004}
+{'village_code': 628538, 'village': 'Vizhinjam (Part)', 'patches': 2, 's1_base_lt_030': 35695, 's2_rise': 3066, 's3_feb': 88, 's4_persist': 78, 's5_trees_fall': 74, 's6_patch_ge4': 71, 'drift_1': 0.1, 'drift_2': -0.115, 'drift_3': 0.018, 'drift_all': 0.025, 'drift_tree': -0.029}
+{'village_code': 628545, 'village': 'town 628545', 'patches': 3, 's1_base_lt_030': 59030, 's2_rise': 8292, 's3_feb': 35, 's4_persist': 35, 's5_trees_fall': 35, 's6_patch_ge4': 35, 'drift_1': 0.072, 'drift_2': -0.049, 'drift_3': 0.017, 'drift_all': 0.045, 'drift_tree': -0.053}
+{'village_code': 803309, 'village': 'town 803309', 'patches': 20, 's1_base_lt_030': 19742, 's2_rise': 777, 's3_feb': 548, 's4_persist': 501, 's5_trees_fall': 491, 's6_patch_ge4': 479, 'drift_1': 0.029, 'drift_2': -0.014, 'drift_3': 0.018, 'drift_all': 0.006, 'drift_tree': -0.003}
+{'village_code': 628511, 'village': 'town 628511', 'patches': 41, 's1_base_lt_030': 28241, 's2_rise': 1679, 's3_feb': 1365, 's4_persist': 1130, 's5_trees_fall': 1092, 's6_patch_ge4': 1066, 'drift_1': 0.014, 'drift_2': -0.006, 'drift_3': 0.025, 'drift_all': 0.006, 'drift_tree': -0.004}
+{'village_code': 628518, 'village': 'town 628518', 'patches': 8, 's1_base_lt_030': 65770, 's2_rise': 6198, 's3_feb': 249, 's4_persist': 220, 's5_trees_fall': 220, 's6_patch_ge4': 219, 'drift_1': 0.123, 'drift_2': -0.17, 'drift_3': 0.018, 'drift_all': 0.049, 'drift_tree': -0.057}
+Branch A patches: 168
+
+===== Branch B · infill rule =====
+{'village_code': 628536, 'village': 'Karumkulam', 'candidates': 597, 'selected': 86}
+{'village_code': 628509, 'village': 'Menamkulam', 'candidates': 498, 'selected': 102}
+{'village_code': 628544, 'village': 'town 628544', 'candidates': 464, 'selected': 50}
+{'village_code': 628475, 'village': 'town 628475', 'candidates': 256, 'selected': 29}
+{'village_code': 628535, 'village': 'Thirupuram', 'candidates': 649, 'selected': 67}
+{'village_code': 628505, 'village': 'Kadinamkulam', 'candidates': 636, 'selected': 40}
+{'village_code': 628478, 'village': 'town 628478', 'candidates': 286, 'selected': 31}
+{'village_code': 628538, 'village': 'Vizhinjam (Part)', 'candidates': 431, 'selected': 73}
+{'village_code': 628545, 'village': 'town 628545', 'candidates': 362, 'selected': 37}
+{'village_code': 803309, 'village': 'town 803309', 'candidates': 854, 'selected': 149}
+{'village_code': 628511, 'village': 'town 628511', 'candidates': 399, 'selected': 64}
+{'village_code': 628518, 'village': 'town 628518', 'candidates': 703, 'selected': 78}
+Branch B candidates 6135 selected 806
+
+===== Branch C · bare → building (test) =====
+{'village_code': 628536, 'village': 'Karumkulam', 'candidates': 119, 'selected': 32}
+{'village_code': 628509, 'village': 'Menamkulam', 'candidates': 100, 'selected': 37}
+{'village_code': 628544, 'village': 'town 628544', 'candidates': 15, 'selected': 6}
+{'village_code': 628475, 'village': 'town 628475', 'candidates': 6, 'selected': 3}
+{'village_code': 628535, 'village': 'Thirupuram', 'candidates': 34, 'selected': 3}
+{'village_code': 628505, 'village': 'Kadinamkulam', 'candidates': 85, 'selected': 21}
+{'village_code': 628478, 'village': 'town 628478', 'candidates': 15, 'selected': 2}
+{'village_code': 628538, 'village': 'Vizhinjam (Part)', 'candidates': 68, 'selected': 27}
+{'village_code': 628545, 'village': 'town 628545', 'candidates': 17, 'selected': 4}
+{'village_code': 803309, 'village': 'town 803309', 'candidates': 90, 'selected': 35}
+{'village_code': 628511, 'village': 'town 628511', 'candidates': 72, 'selected': 34}
+{'village_code': 628518, 'village': 'town 628518', 'candidates': 21, 'selected': 7}
+Branch C candidates 642 selected 599
+
+===== Branch A · features =====
+features 0 / 168
+features 60 / 168
+features 120 / 168
+dw patches 168 feature rows 168
+
+===== Branch B · features =====
+features 120 / 806
+features 60 / 806
+features 180 / 806
+features 0 / 806
+features 300 / 806
+features 360 / 806
+features 420 / 806
+features 240 / 806
+features 600 / 806
+features 660 / 806
+features 540 / 806
+features 480 / 806
+features 720 / 806
+features 780 / 806
+infill patches 806 feature rows 806
+
+===== Branch B · Open Buildings 2023 =====
+open buildings 0 / 806
+open buildings 200 / 806
+open buildings 400 / 806
+open buildings 600 / 806
+open buildings 800 / 806
+existing-building flags: 120 of 806
+
+===== L1 scoring + combine =====
+final_class
+NEW_INFILL    686
+REPAINT       120
+NEW_OPEN       90
+DROPPED        78
+cut-off 0.48 | villages 12 | new total 776

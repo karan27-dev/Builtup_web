@@ -1,0 +1,92 @@
+
+===== Branch A · DW rule =====
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+{'village_code': 803280, 'village': 'town 803280', 'patches': 100, 's1_base_lt_030': 320966, 's2_rise': 3504, 's3_feb': 3137, 's4_persist': 2369, 's5_trees_fall': 2262, 's6_patch_ge4': 2223, 'drift_1': -0.019, 'drift_2': -0.003, 'drift_3': 0.004, 'drift_all': -0.003, 'drift_tree': 0.003}
+Branch A patches: 100
+
+===== Branch B · infill rule =====
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+{'village_code': 803280, 'village': 'town 803280', 'candidates': 4484, 'selected': 787}
+Branch B candidates 4484 selected 787
+
+===== Branch C · bare → building (test) =====
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+{'village_code': 803280, 'village': 'town 803280', 'candidates': 780, 'selected': 157}
+Branch C candidates 780 selected 541
+
+===== Branch A · features =====
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+features 0 / 100
+features 60 / 100
+dw patches 100 feature rows 100
+
+===== Branch B · features =====
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+features 60 / 787
+features 120 / 787
+features 180 / 787
+features 360 / 787
+features 240 / 787
+features 480 / 787
+features 420 / 787
+features 300 / 787
+features 600 / 787
+features 720 / 787
+features 660 / 787
+features 780 / 787
+features 0 / 787
+
+===== resume p3b =====
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+features 60 / 787
+features 120 / 787
+
+===== resume p3b =====
+features 60 / 787
+features 120 / 787
+features 240 / 787
+features 180 / 787
+features 300 / 787
+features 0 / 787
+features 360 / 787
+features 420 / 787
+features 480 / 787
+features 600 / 787
+features 540 / 787
+features 780 / 787
+features 660 / 787
+features 720 / 787
+infill patches 787 feature rows 787
+
+===== resume p4 =====
+open buildings 0 / 787
+open buildings 200 / 787
+open buildings 400 / 787
+open buildings 600 / 787
+existing-building flags: 389 of 787
+
+===== resume p5 =====
+final_class
+NEW_INFILL    398
+REPAINT       389
+DROPPED        67
+NEW_OPEN       33
+cut-off 0.48 | villages 1 | new total 431

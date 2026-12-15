@@ -1,0 +1,62 @@
+{
+ "id": "20261214-231535-a6dd",
+ "codes": [
+  628209,
+  628206,
+  628208,
+  628214,
+  628215,
+  628216,
+  628217,
+  628218,
+  628219,
+  628220,
+  628221,
+  628222
+ ],
+ "names": [
+  "Pattanakkad",
+  "Perumbalam",
+  "Thuravoor Thekku",
+  "Town 628214",
+  "Town 628215",
+  "Town 628216",
+  "Town 628217",
+  "Town 628218",
+  "Town 628219",
+  "Town 628220",
+  "Town 628221",
+  "Town 628222"
+ ],
+ "cutoff": 0.48,
+ "status": "failed",
+ "step": "p3a",
+ "created": 1797270335.5149639,
+ "steps": {
+  "p1": "done",
+  "p2": "done",
+  "p2c": "done",
+  "p3a": "failed",
+  "p3b": "pending",
+  "p4": "pending",
+  "p5": "pending"
+ },
+ "times": {
+  "p1": 237.4,
+  "p2": 317.8,
+  "p2c": 641.9,
+  "p3a": 43.5
+ },
+ "labels": {
+  "p1": "Branch A \u00b7 DW rule",
+  "p2": "Branch B \u00b7 infill rule",
+  "p2c": "Branch C \u00b7 bare \u2192 building (test)",
+  "p3a": "Branch A \u00b7 features",
+  "p3b": "Branch B \u00b7 features",
+  "p4": "Branch B \u00b7 Open Buildings 2023",
+  "p5": "L1 scoring + combine"
+ },
+ "pid": 68287,
+ "error": "Branch A \u00b7 features exited 1",
+ "ended": 1797271576.139785
+}

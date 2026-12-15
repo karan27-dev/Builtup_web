@@ -1,0 +1,65 @@
+{
+ "id": "20261215-003543-9542",
+ "codes": [
+  627286,
+  627288,
+  627289,
+  627290,
+  627291,
+  627292,
+  803263,
+  627138,
+  627162,
+  627163,
+  627136,
+  627137
+ ],
+ "names": [
+  "Town 627286",
+  "Town 627288",
+  "Town 627289",
+  "Town 627290",
+  "Town 627291",
+  "Town 627292",
+  "Town 803263",
+  "Chithari",
+  "Kodakkad",
+  "Padne",
+  "Pallikkara II",
+  "Panayal"
+ ],
+ "cutoff": 0.48,
+ "gee_key": "/Users/karan/Desktop/sylithe/backend/syltihe-842dde9b2636.json",
+ "status": "done",
+ "step": null,
+ "created": 1797275143.794959,
+ "steps": {
+  "p1": "done",
+  "p2": "done",
+  "p2c": "done",
+  "p3a": "done",
+  "p3b": "done",
+  "p4": "done",
+  "p5": "done"
+ },
+ "times": {
+  "p1": 231.2,
+  "p2": 299.1,
+  "p2c": 356.0,
+  "p3a": 310.6,
+  "p3b": 207.8,
+  "p4": 45.1,
+  "p5": 1.6
+ },
+ "labels": {
+  "p1": "Branch A \u00b7 DW rule",
+  "p2": "Branch B \u00b7 infill rule",
+  "p2c": "Branch C \u00b7 bare \u2192 building (test)",
+  "p3a": "Branch A \u00b7 features",
+  "p3b": "Branch B \u00b7 features",
+  "p4": "Branch B \u00b7 Open Buildings 2023",
+  "p5": "L1 scoring + combine"
+ },
+ "pid": 11184,
+ "ended": 1797276595.2698162
+}

@@ -1,0 +1,6 @@
+
+===== Branch A · DW rule =====
+{'village_code': 627960, 'village': 'town 627960', 'patches': 57, 's1_base_lt_030': 60118, 's2_rise': 2525, 's3_feb': 1960, 's4_persist': 1927, 's5_trees_fall': 1822, 's6_patch_ge4': 1801, 'drift_1': -0.006, 'drift_2': -0.049, 'drift_3': -0.006, 'drift_all': -0.018, 'drift_tree': 0.006}
+{'village_code': 627999, 'village': 'town 627999', 'patches': 16, 's1_base_lt_030': 87185, 's2_rise': 743, 's3_feb': 673, 's4_persist': 546, 's5_trees_fall': 460, 's6_patch_ge4': 454, 'drift_1': -0.029, 'drift_2': -0.001, 'drift_3': -0.018, 'drift_all': -0.013, 'drift_tree': 0.006}
+{'village_code': 627956, 'village': 'town 627956', 'patches': 41, 's1_base_lt_030': 91952, 's2_rise': 1711, 's3_feb': 1196, 's4_persist': 1118, 's5_trees_fall': 1115, 's6_patch_ge4': 1102, 'drift_1': -0.006, 'drift_2': -0.029, 'drift_3': 0.002, 'drift_all': -0.014, 'drift_tree': 0.004}
+{'village_code': 627981, 'village': 'Kunnukara', 'patches': 29, 's1_base_lt_030': 76660, 's2_rise': 868, 's3_feb': 810, 's4_persist': 583, 's5_trees_fall': 575, 's6_patch_ge4': 561, 'drift_1': -0.014, 'drift_2': 0.002, 'drift_3': -0.002, 'drift_all': -0.006, 'drift_tree': 0.012}

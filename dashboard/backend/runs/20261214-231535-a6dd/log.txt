@@ -1,0 +1,90 @@
+
+===== Branch A · DW rule =====
+{'village_code': 628217, 'village': 'town 628217', 'patches': 6, 's1_base_lt_030': 82423, 's2_rise': 209, 's3_feb': 153, 's4_persist': 152, 's5_trees_fall': 152, 's6_patch_ge4': 152, 'drift_1': -0.005, 'drift_2': -0.005, 'drift_3': 0.002, 'drift_all': -0.005, 'drift_tree': -0.002}
+{'village_code': 628219, 'village': 'town 628219', 'patches': 10, 's1_base_lt_030': 42994, 's2_rise': 303, 's3_feb': 182, 's4_persist': 154, 's5_trees_fall': 154, 's6_patch_ge4': 146, 'drift_1': -0.06, 'drift_2': -0.111, 'drift_3': -0.01, 'drift_all': -0.049, 'drift_tree': 0.018}
+{'village_code': 628206, 'village': 'Perumbalam', 'patches': 2, 's1_base_lt_030': 137969, 's2_rise': 120, 's3_feb': 53, 's4_persist': 52, 's5_trees_fall': 52, 's6_patch_ge4': 48, 'drift_1': -0.001, 'drift_2': -0.001, 'drift_3': 0.001, 'drift_all': -0.001, 'drift_tree': -0.001}
+{'village_code': 628220, 'village': 'town 628220', 'patches': 29, 's1_base_lt_030': 55535, 's2_rise': 3611, 's3_feb': 2692, 's4_persist': 728, 's5_trees_fall': 727, 's6_patch_ge4': 717, 'drift_1': -0.057, 'drift_2': -0.236, 'drift_3': -0.002, 'drift_all': -0.131, 'drift_tree': 0.08}
+{'village_code': 628218, 'village': 'town 628218', 'patches': 13, 's1_base_lt_030': 61798, 's2_rise': 1241, 's3_feb': 432, 's4_persist': 290, 's5_trees_fall': 280, 's6_patch_ge4': 267, 'drift_1': -0.057, 'drift_2': -0.115, 'drift_3': -0.001, 'drift_all': -0.08, 'drift_tree': 0.053}
+{'village_code': 628209, 'village': 'Pattanakkad', 'patches': 18, 's1_base_lt_030': 78201, 's2_rise': 675, 's3_feb': 261, 's4_persist': 255, 's5_trees_fall': 255, 's6_patch_ge4': 247, 'drift_1': -0.014, 'drift_2': -0.178, 'drift_3': 0.01, 'drift_all': -0.033, 'drift_tree': 0.029}
+{'village_code': 628216, 'village': 'town 628216', 'patches': 17, 's1_base_lt_030': 60297, 's2_rise': 722, 's3_feb': 485, 's4_persist': 396, 's5_trees_fall': 396, 's6_patch_ge4': 392, 'drift_1': -0.045, 'drift_2': -0.018, 'drift_3': 0.002, 'drift_all': -0.025, 'drift_tree': 0.006}
+{'village_code': 628214, 'village': 'town 628214', 'patches': 13, 's1_base_lt_030': 16037, 's2_rise': 534, 's3_feb': 406, 's4_persist': 290, 's5_trees_fall': 285, 's6_patch_ge4': 277, 'drift_1': -0.068, 'drift_2': -0.104, 'drift_3': -0.029, 'drift_all': -0.08, 'drift_tree': 0.029}
+{'village_code': 628221, 'village': 'town 628221', 'patches': 16, 's1_base_lt_030': 90274, 's2_rise': 1683, 's3_feb': 674, 's4_persist': 470, 's5_trees_fall': 470, 's6_patch_ge4': 461, 'drift_1': -0.053, 'drift_2': -0.088, 'drift_3': -0.006, 'drift_all': -0.076, 'drift_tree': 0.045}
+{'village_code': 628208, 'village': 'Thuravoor Thekku', 'patches': 7, 's1_base_lt_030': 123333, 's2_rise': 488, 's3_feb': 236, 's4_persist': 188, 's5_trees_fall': 185, 's6_patch_ge4': 184, 'drift_1': -0.006, 'drift_2': -0.017, 'drift_3': -0.002, 'drift_all': -0.006, 'drift_tree': 0.021}
+{'village_code': 628215, 'village': 'town 628215', 'patches': 14, 's1_base_lt_030': 29671, 's2_rise': 877, 's3_feb': 780, 's4_persist': 605, 's5_trees_fall': 605, 's6_patch_ge4': 600, 'drift_1': -0.064, 'drift_2': -0.025, 'drift_3': -0.029, 'drift_all': -0.041, 'drift_tree': 0.006}
+{'village_code': 628222, 'village': 'town 628222', 'patches': 59, 's1_base_lt_030': 46481, 's2_rise': 5150, 's3_feb': 3251, 's4_persist': 2406, 's5_trees_fall': 2371, 's6_patch_ge4': 2348, 'drift_1': -0.127, 'drift_2': -0.123, 'drift_3': -0.01, 'drift_all': -0.135, 'drift_tree': 0.057}
+Branch A patches: 204
+
+===== Branch B · infill rule =====
+{'village_code': 628217, 'village': 'town 628217', 'candidates': 355, 'selected': 16}
+{'village_code': 628219, 'village': 'town 628219', 'candidates': 305, 'selected': 26}
+{'village_code': 628206, 'village': 'Perumbalam', 'candidates': 283, 'selected': 1}
+{'village_code': 628220, 'village': 'town 628220', 'candidates': 549, 'selected': 25}
+{'village_code': 628218, 'village': 'town 628218', 'candidates': 439, 'selected': 18}
+{'village_code': 628209, 'village': 'Pattanakkad', 'candidates': 605, 'selected': 44}
+{'village_code': 628216, 'village': 'town 628216', 'candidates': 451, 'selected': 25}
+{'village_code': 628214, 'village': 'town 628214', 'candidates': 327, 'selected': 22}
+{'village_code': 628221, 'village': 'town 628221', 'candidates': 623, 'selected': 34}
+{'village_code': 628208, 'village': 'Thuravoor Thekku', 'candidates': 502, 'selected': 27}
+{'village_code': 628215, 'village': 'town 628215', 'candidates': 381, 'selected': 49}
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+{'village_code': 628222, 'village': 'town 628222', 'candidates': 759, 'selected': 66}
+Branch B candidates 5579 selected 353
+
+===== Branch C · bare → building (test) =====
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+{'village_code': 628217, 'village': 'town 628217', 'candidates': 34, 'selected': 8}
+{'village_code': 628219, 'village': 'town 628219', 'candidates': 70, 'selected': 5}
+{'village_code': 628206, 'village': 'Perumbalam', 'candidates': 3, 'selected': 1}
+{'village_code': 628220, 'village': 'town 628220', 'candidates': 31, 'selected': 8}
+{'village_code': 628218, 'village': 'town 628218', 'candidates': 27, 'selected': 7}
+{'village_code': 628209, 'village': 'Pattanakkad', 'candidates': 97, 'selected': 28}
+{'village_code': 628216, 'village': 'town 628216', 'candidates': 29, 'selected': 2}
+{'village_code': 628214, 'village': 'town 628214', 'candidates': 12, 'selected': 2}
+{'village_code': 628221, 'village': 'town 628221', 'candidates': 51, 'selected': 15}
+{'village_code': 628208, 'village': 'Thuravoor Thekku', 'candidates': 160, 'selected': 10}
+{'village_code': 628215, 'village': 'town 628215', 'candidates': 60, 'selected': 12}
+{'village_code': 628222, 'village': 'town 628222', 'candidates': 51, 'selected': 18}
+Branch C candidates 625 selected 315
+
+===== Branch A · features =====
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+Traceback (most recent call last):
+  File "/opt/homebrew/lib/python3.14/site-packages/ee/data.py", line 359, in _execute_cloud_call
+    return call.execute(num_retries=num_retries)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/lib/python3.14/site-packages/googleapiclient/_helpers.py", line 130, in positional_wrapper
+    return wrapped(*args, **kwargs)
+  File "/opt/homebrew/lib/python3.14/site-packages/googleapiclient/http.py", line 938, in execute
+    raise HttpError(resp, content, uri=self.uri)
+googleapiclient.errors.HttpError: <HttpError 429 when requesting https://earthengine.googleapis.com/v1/projects/chm-chhelu/algorithms?prettyPrint=false&alt=json returned "Too Many Requests: Exceeded Earth Engine concurrency limit. Your project is in Restricted Mode. Learn more at https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode". Details: "Too Many Requests: Exceeded Earth Engine concurrency limit. Your project is in Restricted Mode. Learn more at https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode">
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/karan/Desktop/Kerala/combined_pipeline/pipeline/p3_features.py", line 9, in <module>
+    init()
+    ~~~~^^
+  File "/Users/karan/Desktop/Kerala/combined_pipeline/pipeline/config.py", line 57, in init
+    ee.Initialize(ee.ServiceAccountCredentials(kd['client_email'], k), project=os.environ.get('GEE_PROJECT') or kd['project_id'])
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/lib/python3.14/site-packages/ee/_utils.py", line 39, in wrapper
+    return func(*args, **kwargs)
+  File "/opt/homebrew/lib/python3.14/site-packages/ee/__init__.py", line 275, in Initialize
+    raise e
+  File "/opt/homebrew/lib/python3.14/site-packages/ee/__init__.py", line 257, in Initialize
+    ApiFunction.initialize()
+    ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/lib/python3.14/site-packages/ee/apifunction.py", line 163, in initialize
+    signatures = data.getAlgorithms()
+  File "/opt/homebrew/lib/python3.14/site-packages/ee/data.py", line 1452, in getAlgorithms
+    return _cloud_api_utils.convert_algorithms(_execute_cloud_call(call))
+                                               ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "/opt/homebrew/lib/python3.14/site-packages/ee/data.py", line 361, in _execute_cloud_call
+    raise _translate_cloud_exception(e)  # pylint: disable=raise-missing-from
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ee.ee_exception.EEException: Too Many Requests: Exceeded Earth Engine concurrency limit. Your project is in Restricted Mode. Learn more at https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode

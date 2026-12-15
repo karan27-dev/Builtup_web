@@ -1,0 +1,61 @@
+{
+ "id": "20261215-010659-afc8",
+ "codes": [
+  628148,
+  628150,
+  803295,
+  627423,
+  627424,
+  627435,
+  627436,
+  627437,
+  627438,
+  627439,
+  803267,
+  627382
+ ],
+ "names": [
+  "Vaikom (Part)",
+  "Vechoor",
+  "Town 803295",
+  "Town 627423",
+  "Town 627424",
+  "Town 627435",
+  "Town 627436",
+  "Town 627437",
+  "Town 627438",
+  "Town 627439",
+  "Town 803267",
+  "Chengottukavu"
+ ],
+ "cutoff": 0.48,
+ "gee_key": "project:project-2485c0af-0bae-45be-b0c",
+ "status": "failed",
+ "step": "p2",
+ "created": 1797277019.355364,
+ "steps": {
+  "p1": "done",
+  "p2": "failed",
+  "p2c": "pending",
+  "p3a": "pending",
+  "p3b": "pending",
+  "p4": "pending",
+  "p5": "pending"
+ },
+ "times": {
+  "p1": 268.6,
+  "p2": 77.8
+ },
+ "labels": {
+  "p1": "Branch A \u00b7 DW rule",
+  "p2": "Branch B \u00b7 infill rule",
+  "p2c": "Branch C \u00b7 bare \u2192 building (test)",
+  "p3a": "Branch A \u00b7 features",
+  "p3b": "Branch B \u00b7 features",
+  "p4": "Branch B \u00b7 Open Buildings 2023",
+  "p5": "L1 scoring + combine"
+ },
+ "pid": 16927,
+ "error": "Branch B \u00b7 infill rule exited 1",
+ "ended": 1797277365.710391
+}

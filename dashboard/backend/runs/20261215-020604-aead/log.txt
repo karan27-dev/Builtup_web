@@ -1,0 +1,71 @@
+
+===== Branch A · DW rule =====
+{'village_code': 627851, 'village': 'town 627851', 'patches': 5, 's1_base_lt_030': 33762, 's2_rise': 273, 's3_feb': 270, 's4_persist': 144, 's5_trees_fall': 108, 's6_patch_ge4': 108, 'drift_1': -0.002, 'drift_2': 0.002, 'drift_3': -0.002, 'drift_all': -0.002, 'drift_tree': 0.002}
+{'village_code': 627846, 'village': 'town 627846', 'patches': 5, 's1_base_lt_030': 32304, 's2_rise': 179, 's3_feb': 179, 's4_persist': 103, 's5_trees_fall': 97, 's6_patch_ge4': 97, 'drift_1': -0.006, 'drift_2': 0.002, 'drift_3': 0.002, 'drift_all': 0.002, 'drift_tree': -0.01}
+{'village_code': 627847, 'village': 'town 627847', 'patches': 20, 's1_base_lt_030': 32336, 's2_rise': 1175, 's3_feb': 1057, 's4_persist': 543, 's5_trees_fall': 528, 's6_patch_ge4': 523, 'drift_1': -0.022, 'drift_2': 0.018, 'drift_3': -0.014, 'drift_all': 0.006, 'drift_tree': -0.01}
+{'village_code': 627854, 'village': 'town 627854', 'patches': 9, 's1_base_lt_030': 9268, 's2_rise': 314, 's3_feb': 306, 's4_persist': 210, 's5_trees_fall': 204, 's6_patch_ge4': 202, 'drift_1': -0.018, 'drift_2': -0.006, 'drift_3': -0.006, 'drift_all': -0.01, 'drift_tree': 0.006}
+{'village_code': 627845, 'village': 'town 627845', 'patches': 3, 's1_base_lt_030': 4559, 's2_rise': 206, 's3_feb': 201, 's4_persist': 166, 's5_trees_fall': 153, 's6_patch_ge4': 150, 'drift_1': -0.006, 'drift_2': -0.057, 'drift_3': 0.002, 'drift_all': -0.029, 'drift_tree': 0.014}
+{'village_code': 627852, 'village': 'town 627852', 'patches': 16, 's1_base_lt_030': 21537, 's2_rise': 635, 's3_feb': 620, 's4_persist': 573, 's5_trees_fall': 508, 's6_patch_ge4': 500, 'drift_1': -0.01, 'drift_2': -0.053, 'drift_3': 0.002, 'drift_all': -0.021, 'drift_tree': 0.006}
+{'village_code': 627850, 'village': 'town 627850', 'patches': 8, 's1_base_lt_030': 35499, 's2_rise': 230, 's3_feb': 216, 's4_persist': 149, 's5_trees_fall': 149, 's6_patch_ge4': 146, 'drift_1': -0.006, 'drift_2': 0.002, 'drift_3': -0.002, 'drift_all': -0.002, 'drift_tree': 0.002}
+{'village_code': 627857, 'village': 'town 627857', 'patches': 12, 's1_base_lt_030': 29805, 's2_rise': 378, 's3_feb': 357, 's4_persist': 214, 's5_trees_fall': 214, 's6_patch_ge4': 211, 'drift_1': -0.002, 'drift_2': 0.006, 'drift_3': -0.002, 'drift_all': 0.002, 'drift_tree': 0.006}
+{'village_code': 627848, 'village': 'town 627848', 'patches': 22, 's1_base_lt_030': 53614, 's2_rise': 899, 's3_feb': 870, 's4_persist': 416, 's5_trees_fall': 415, 's6_patch_ge4': 409, 'drift_1': -0.005, 'drift_2': 0.006, 'drift_3': -0.006, 'drift_all': 0.002, 'drift_tree': -0.006}
+{'village_code': 627855, 'village': 'town 627855', 'patches': 3, 's1_base_lt_030': 6055, 's2_rise': 50, 's3_feb': 47, 's4_persist': 36, 's5_trees_fall': 36, 's6_patch_ge4': 36, 'drift_1': -0.017, 'drift_2': 0.002, 'drift_3': 0.002, 'drift_all': 0.001, 'drift_tree': -0.002}
+{'village_code': 627849, 'village': 'town 627849', 'patches': 4, 's1_base_lt_030': 40163, 's2_rise': 115, 's3_feb': 101, 's4_persist': 47, 's5_trees_fall': 47, 's6_patch_ge4': 47, 'drift_1': -0.002, 'drift_2': 0.001, 'drift_3': -0.002, 'drift_all': -0.002, 'drift_tree': -0.006}
+{'village_code': 627856, 'village': 'town 627856', 'patches': 7, 's1_base_lt_030': 7773, 's2_rise': 240, 's3_feb': 229, 's4_persist': 159, 's5_trees_fall': 159, 's6_patch_ge4': 152, 'drift_1': -0.021, 'drift_2': 0.01, 'drift_3': -0.002, 'drift_all': 0.002, 'drift_tree': -0.002}
+Branch A patches: 114
+
+===== Branch B · infill rule =====
+{'village_code': 627851, 'village': 'town 627851', 'candidates': 56, 'selected': 12}
+{'village_code': 627846, 'village': 'town 627846', 'candidates': 53, 'selected': 5}
+{'village_code': 627847, 'village': 'town 627847', 'candidates': 374, 'selected': 35}
+{'village_code': 627854, 'village': 'town 627854', 'candidates': 288, 'selected': 40}
+{'village_code': 627845, 'village': 'town 627845', 'candidates': 130, 'selected': 23}
+{'village_code': 627852, 'village': 'town 627852', 'candidates': 354, 'selected': 34}
+{'village_code': 627850, 'village': 'town 627850', 'candidates': 141, 'selected': 29}
+{'village_code': 627857, 'village': 'town 627857', 'candidates': 156, 'selected': 11}
+{'village_code': 627848, 'village': 'town 627848', 'candidates': 231, 'selected': 45}
+{'village_code': 627855, 'village': 'town 627855', 'candidates': 119, 'selected': 22}
+{'village_code': 627849, 'village': 'town 627849', 'candidates': 28, 'selected': 5}
+{'village_code': 627856, 'village': 'town 627856', 'candidates': 170, 'selected': 11}
+Branch B candidates 2100 selected 272
+
+===== Branch C · bare → building (test) =====
+{'village_code': 627851, 'village': 'town 627851', 'candidates': 12, 'selected': 2}
+{'village_code': 627846, 'village': 'town 627846', 'candidates': 8, 'selected': 0}
+{'village_code': 627847, 'village': 'town 627847', 'candidates': 12, 'selected': 4}
+{'village_code': 627854, 'village': 'town 627854', 'candidates': 35, 'selected': 7}
+{'village_code': 627845, 'village': 'town 627845', 'candidates': 7, 'selected': 0}
+{'village_code': 627852, 'village': 'town 627852', 'candidates': 64, 'selected': 9}
+{'village_code': 627850, 'village': 'town 627850', 'candidates': 22, 'selected': 2}
+{'village_code': 627857, 'village': 'town 627857', 'candidates': 15, 'selected': 3}
+{'village_code': 627848, 'village': 'town 627848', 'candidates': 19, 'selected': 4}
+{'village_code': 627855, 'village': 'town 627855', 'candidates': 10, 'selected': 3}
+{'village_code': 627849, 'village': 'town 627849', 'candidates': 4, 'selected': 0}
+{'village_code': 627856, 'village': 'town 627856', 'candidates': 9, 'selected': 3}
+Branch C candidates 217 selected 154
+
+===== Branch A · features =====
+features 0 / 114
+features 60 / 114
+dw patches 114 feature rows 114
+
+===== Branch B · features =====
+features 0 / 272
+features 60 / 272
+features 180 / 272
+features 120 / 272
+features 240 / 272
+infill patches 272 feature rows 272
+
+===== Branch B · Open Buildings 2023 =====
+open buildings 0 / 272
+open buildings 200 / 272
+existing-building flags: 103 of 272
+
+===== L1 scoring + combine =====
+final_class
+NEW_INFILL    169
+REPAINT       103
+DROPPED        77
+NEW_OPEN       37
+cut-off 0.48 | villages 12 | new total 206

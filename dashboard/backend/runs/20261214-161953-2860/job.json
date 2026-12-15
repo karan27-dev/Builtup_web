@@ -1,0 +1,39 @@
+{
+ "id": "20261214-161953-2860",
+ "codes": [
+  628282
+ ],
+ "names": [
+  "Chunakkara"
+ ],
+ "cutoff": 0.4,
+ "status": "done",
+ "step": null,
+ "created": 1797245393.1260219,
+ "steps": {
+  "p1": "done",
+  "p2": "done",
+  "p3a": "done",
+  "p3b": "done",
+  "p4": "done",
+  "p5": "done"
+ },
+ "times": {
+  "p1": 17.0,
+  "p2": 22.4,
+  "p3a": 158.3,
+  "p3b": 66.1,
+  "p4": 9.0,
+  "p5": 1.0
+ },
+ "labels": {
+  "p1": "Branch A \u00b7 DW rule",
+  "p2": "Branch B \u00b7 infill rule",
+  "p3a": "Branch A \u00b7 features",
+  "p3b": "Branch B \u00b7 features",
+  "p4": "Branch B \u00b7 Open Buildings 2023",
+  "p5": "L1 scoring + combine"
+ },
+ "pid": 46790,
+ "ended": 1797245666.911824
+}

@@ -1,0 +1,58 @@
+{
+ "id": "20261214-172413-2ed3",
+ "codes": [
+  627905,
+  627814,
+  627789,
+  627917,
+  627914,
+  627737,
+  627790,
+  627910,
+  627908
+ ],
+ "names": [
+  "Alur",
+  "Chalakkal",
+  "Engandiyur",
+  "Kakkulissery",
+  "Kizhakkummuri",
+  "Mangad (Part)",
+  "Nattika",
+  "Puthenchira",
+  "Vallivattom"
+ ],
+ "cutoff": 0.5,
+ "status": "done",
+ "step": null,
+ "created": 1797249253.10448,
+ "steps": {
+  "p1": "done",
+  "p2": "done",
+  "p2c": "done",
+  "p3a": "done",
+  "p3b": "done",
+  "p4": "done",
+  "p5": "done"
+ },
+ "times": {
+  "p1": 154.1,
+  "p2": 314.4,
+  "p2c": 238.4,
+  "p3a": 157.1,
+  "p3b": 256.1,
+  "p4": 34.3,
+  "p5": 1.0
+ },
+ "labels": {
+  "p1": "Branch A \u00b7 DW rule",
+  "p2": "Branch B \u00b7 infill rule",
+  "p2c": "Branch C \u00b7 bare \u2192 building (test)",
+  "p3a": "Branch A \u00b7 features",
+  "p3b": "Branch B \u00b7 features",
+  "p4": "Branch B \u00b7 Open Buildings 2023",
+  "p5": "L1 scoring + combine"
+ },
+ "pid": 86406,
+ "ended": 1797250408.568056
+}

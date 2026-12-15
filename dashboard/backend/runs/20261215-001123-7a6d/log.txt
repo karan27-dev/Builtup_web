@@ -1,0 +1,8 @@
+
+===== Branch A · DW rule =====
+{'village_code': 628237, 'village': 'Kainakary South', 'patches': 12, 's1_base_lt_030': 190692, 's2_rise': 824, 's3_feb': 472, 's4_persist': 470, 's5_trees_fall': 332, 's6_patch_ge4': 325, 'drift_1': -0.006, 'drift_2': -0.002, 'drift_3': 0.002, 'drift_all': -0.002, 'drift_tree': 0.01}
+{'village_code': 628239, 'village': 'Kunnumma', 'patches': 3, 's1_base_lt_030': 122662, 's2_rise': 312, 's3_feb': 32, 's4_persist': 32, 's5_trees_fall': 27, 's6_patch_ge4': 23, 'drift_1': -0.002, 'drift_2': -0.002, 'drift_3': 0.002, 'drift_all': -0.002, 'drift_tree': 0.018}
+{'village_code': 628246, 'village': 'Thakazhy', 'patches': 7, 's1_base_lt_030': 222167, 's2_rise': 827, 's3_feb': 130, 's4_persist': 130, 's5_trees_fall': 125, 's6_patch_ge4': 125, 'drift_1': -0.002, 'drift_2': -0.002, 'drift_3': 0.006, 'drift_all': -0.002, 'drift_tree': 0.033}
+{'village_code': 628240, 'village': 'Kavalam', 'patches': 5, 's1_base_lt_030': 417022, 's2_rise': 136, 's3_feb': 83, 's4_persist': 81, 's5_trees_fall': 64, 's6_patch_ge4': 62, 'drift_1': -0.002, 'drift_2': -0.002, 'drift_3': -0.002, 'drift_all': -0.002, 'drift_tree': 0.014}
+{'village_code': 628238, 'village': 'Pulinkunnu', 'patches': 1, 's1_base_lt_030': 278368, 's2_rise': 177, 's3_feb': 10, 's4_persist': 10, 's5_trees_fall': 10, 's6_patch_ge4': 8, 'drift_1': -0.002, 'drift_2': -0.002, 'drift_3': -0.002, 'drift_all': -0.002, 'drift_tree': 0.033}
+{'village_code': 628245, 'village': 'Nedumudi', 'patches': 3, 's1_base_lt_030': 182269, 's2_rise': 400, 's3_feb': 42, 's4_persist': 41, 's5_trees_fall': 15, 's6_patch_ge4': 11, 'drift_1': -0.006, 'drift_2': -0.018, 'drift_3': 0.002, 'drift_all': -0.01, 'drift_tree': -0.006}

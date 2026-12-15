@@ -1,0 +1,49 @@
+{
+ "id": "20261215-171519-67f8",
+ "codes": [
+  628476,
+  628468,
+  803310,
+  628532
+ ],
+ "names": [
+  "Town 628476",
+  "Manamboor",
+  "Town 803310",
+  "Karode"
+ ],
+ "cutoff": 0.48,
+ "gee_key": "project:gmp-demo-project-393576348",
+ "status": "done",
+ "step": null,
+ "created": 1797335119.6239,
+ "steps": {
+  "p1": "done",
+  "p2": "done",
+  "p2c": "done",
+  "p3a": "done",
+  "p3b": "done",
+  "p4": "done",
+  "p5": "done"
+ },
+ "times": {
+  "p1": 84.5,
+  "p2": 103.3,
+  "p2c": 192.1,
+  "p3a": 913.2,
+  "p3b": 451.3,
+  "p4": 33.4,
+  "p5": 1.1
+ },
+ "labels": {
+  "p1": "Branch A \u00b7 DW rule",
+  "p2": "Branch B \u00b7 infill rule",
+  "p2c": "Branch C \u00b7 bare \u2192 building (test)",
+  "p3a": "Branch A \u00b7 features",
+  "p3b": "Branch B \u00b7 features",
+  "p4": "Branch B \u00b7 Open Buildings 2023",
+  "p5": "L1 scoring + combine"
+ },
+ "pid": 98324,
+ "ended": 1797336898.555517
+}

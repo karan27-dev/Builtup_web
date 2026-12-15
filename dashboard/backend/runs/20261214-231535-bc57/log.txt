@@ -1,0 +1,79 @@
+
+===== Branch A · DW rule =====
+{'village_code': 628244, 'village': 'Champakkulam', 'patches': 5, 's1_base_lt_030': 191797, 's2_rise': 465, 's3_feb': 210, 's4_persist': 210, 's5_trees_fall': 91, 's6_patch_ge4': 90, 'drift_1': -0.006, 'drift_2': -0.006, 'drift_3': 0.002, 'drift_all': -0.002, 'drift_tree': 0.014}
+{'village_code': 628258, 'village': 'town 628258', 'patches': 15, 's1_base_lt_030': 28740, 's2_rise': 721, 's3_feb': 500, 's4_persist': 414, 's5_trees_fall': 414, 's6_patch_ge4': 410, 'drift_1': -0.018, 'drift_2': -0.068, 'drift_3': 0.045, 'drift_all': -0.029, 'drift_tree': 0.029}
+{'village_code': 628265, 'village': 'town 628265', 'patches': 11, 's1_base_lt_030': 65924, 's2_rise': 514, 's3_feb': 369, 's4_persist': 336, 's5_trees_fall': 324, 's6_patch_ge4': 321, 'drift_1': -0.001, 'drift_2': -0.068, 'drift_3': 0.084, 'drift_all': -0.001, 'drift_tree': 0.001}
+{'village_code': 628260, 'village': 'town 628260', 'patches': 14, 's1_base_lt_030': 45300, 's2_rise': 554, 's3_feb': 304, 's4_persist': 289, 's5_trees_fall': 289, 's6_patch_ge4': 276, 'drift_1': -0.006, 'drift_2': -0.08, 'drift_3': 0.06, 'drift_all': -0.021, 'drift_tree': 0.022}
+{'village_code': 803300, 'village': 'town 803300', 'patches': 14, 's1_base_lt_030': 13517, 's2_rise': 431, 's3_feb': 370, 's4_persist': 351, 's5_trees_fall': 341, 's6_patch_ge4': 335, 'drift_1': 0.002, 'drift_2': -0.084, 'drift_3': 0.076, 'drift_all': -0.014, 'drift_tree': 0.01}
+{'village_code': 628247, 'village': 'Edathua', 'patches': 14, 's1_base_lt_030': 223866, 's2_rise': 948, 's3_feb': 256, 's4_persist': 239, 's5_trees_fall': 207, 's6_patch_ge4': 205, 'drift_1': -0.002, 'drift_2': -0.002, 'drift_3': 0.002, 'drift_all': -0.002, 'drift_tree': 0.033}
+{'village_code': 628261, 'village': 'town 628261', 'patches': 16, 's1_base_lt_030': 26505, 's2_rise': 399, 's3_feb': 302, 's4_persist': 286, 's5_trees_fall': 286, 's6_patch_ge4': 278, 'drift_1': -0.006, 'drift_2': -0.084, 'drift_3': 0.1, 'drift_all': -0.029, 'drift_tree': 0.021}
+{'village_code': 628259, 'village': 'town 628259', 'patches': 10, 's1_base_lt_030': 16478, 's2_rise': 485, 's3_feb': 374, 's4_persist': 349, 's5_trees_fall': 349, 's6_patch_ge4': 344, 'drift_1': -0.025, 'drift_2': -0.064, 'drift_3': 0.049, 'drift_all': -0.033, 'drift_tree': 0.017}
+{'village_code': 628266, 'village': 'town 628266', 'patches': 18, 's1_base_lt_030': 13491, 's2_rise': 424, 's3_feb': 305, 's4_persist': 292, 's5_trees_fall': 292, 's6_patch_ge4': 287, 'drift_1': 0.002, 'drift_2': -0.1, 'drift_3': 0.08, 'drift_all': -0.025, 'drift_tree': 0.021}
+{'village_code': 628264, 'village': 'town 628264', 'patches': 16, 's1_base_lt_030': 26592, 's2_rise': 748, 's3_feb': 483, 's4_persist': 397, 's5_trees_fall': 397, 's6_patch_ge4': 392, 'drift_1': -0.006, 'drift_2': -0.111, 'drift_3': 0.037, 'drift_all': -0.029, 'drift_tree': 0.018}
+{'village_code': 628262, 'village': 'town 628262', 'patches': 11, 's1_base_lt_030': 10093, 's2_rise': 404, 's3_feb': 187, 's4_persist': 135, 's5_trees_fall': 135, 's6_patch_ge4': 133, 'drift_1': -0.002, 'drift_2': -0.096, 'drift_3': 0.107, 'drift_all': -0.025, 'drift_tree': 0.014}
+{'village_code': 628263, 'village': 'town 628263', 'patches': 38, 's1_base_lt_030': 31243, 's2_rise': 1361, 's3_feb': 1009, 's4_persist': 820, 's5_trees_fall': 780, 's6_patch_ge4': 764, 'drift_1': -0.033, 'drift_2': -0.092, 'drift_3': 0.072, 'drift_all': -0.049, 'drift_tree': 0.033}
+Branch A patches: 182
+
+===== Branch B · infill rule =====
+{'village_code': 628244, 'village': 'Champakkulam', 'candidates': 221, 'selected': 23}
+{'village_code': 628258, 'village': 'town 628258', 'candidates': 509, 'selected': 38}
+{'village_code': 628265, 'village': 'town 628265', 'candidates': 649, 'selected': 53}
+{'village_code': 628260, 'village': 'town 628260', 'candidates': 655, 'selected': 69}
+{'village_code': 803300, 'village': 'town 803300', 'candidates': 1166, 'selected': 169}
+{'village_code': 628247, 'village': 'Edathua', 'candidates': 327, 'selected': 34}
+{'village_code': 628261, 'village': 'town 628261', 'candidates': 582, 'selected': 34}
+{'village_code': 628259, 'village': 'town 628259', 'candidates': 466, 'selected': 54}
+{'village_code': 628266, 'village': 'town 628266', 'candidates': 553, 'selected': 59}
+{'village_code': 628264, 'village': 'town 628264', 'candidates': 545, 'selected': 45}
+{'village_code': 628262, 'village': 'town 628262', 'candidates': 425, 'selected': 48}
+{'village_code': 628263, 'village': 'town 628263', 'candidates': 614, 'selected': 55}
+Branch B candidates 6712 selected 681
+
+===== Branch C · bare → building (test) =====
+{'village_code': 628244, 'village': 'Champakkulam', 'candidates': 53, 'selected': 0}
+{'village_code': 628258, 'village': 'town 628258', 'candidates': 24, 'selected': 11}
+{'village_code': 628265, 'village': 'town 628265', 'candidates': 28, 'selected': 3}
+{'village_code': 628260, 'village': 'town 628260', 'candidates': 47, 'selected': 17}
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+{'village_code': 803300, 'village': 'town 803300', 'candidates': 121, 'selected': 35}
+{'village_code': 628247, 'village': 'Edathua', 'candidates': 16, 'selected': 3}
+{'village_code': 628261, 'village': 'town 628261', 'candidates': 13, 'selected': 3}
+Traceback (most recent call last):
+  File "/opt/homebrew/lib/python3.14/site-packages/ee/data.py", line 359, in _execute_cloud_call
+    return call.execute(num_retries=num_retries)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/lib/python3.14/site-packages/googleapiclient/_helpers.py", line 130, in positional_wrapper
+    return wrapped(*args, **kwargs)
+  File "/opt/homebrew/lib/python3.14/site-packages/googleapiclient/http.py", line 938, in execute
+    raise HttpError(resp, content, uri=self.uri)
+googleapiclient.errors.HttpError: <HttpError 429 when requesting https://earthengine.googleapis.com/v1/projects/chm-chhelu/value:compute?prettyPrint=false&alt=json returned "Too Many Requests: Exceeded Earth Engine concurrency limit. Your project is in Restricted Mode. Learn more at https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode". Details: "Too Many Requests: Exceeded Earth Engine concurrency limit. Your project is in Restricted Mode. Learn more at https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode">
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/Users/karan/Desktop/Kerala/combined_pipeline/pipeline/p2c_bare_rule.py", line 75, in <module>
+    hv = hold(lambda a, b: s1(a, b).select('VV'), g)
+  File "/Users/karan/Desktop/Kerala/combined_pipeline/pipeline/p2c_bare_rule.py", line 52, in hold
+    st = stats(d.rename('x'), g, (C_PCTL,))   # one percentile -> key is just 'x'
+  File "/Users/karan/Desktop/Kerala/combined_pipeline/pipeline/p2c_bare_rule.py", line 39, in stats
+    return img.reduceRegion(ee.Reducer.percentile(list(p)), g, 10, crs=CRS, maxPixels=1e9, tileScale=4).getInfo()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/lib/python3.14/site-packages/ee/computedobject.py", line 108, in getInfo
+    return data.computeValue(self)
+           ~~~~~~~~~~~~~~~~~^^^^^^
+  File "/opt/homebrew/lib/python3.14/site-packages/ee/data.py", line 1076, in computeValue
+    return _execute_cloud_call(
+           ~~~~~~~~~~~~~~~~~~~^
+        _get_cloud_projects()
+        ^^^^^^^^^^^^^^^^^^^^^
+        .value()
+        ^^^^^^^^
+        .compute(body=body, project=_get_projects_path(), prettyPrint=False)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )['result']
+    ^
+  File "/opt/homebrew/lib/python3.14/site-packages/ee/data.py", line 361, in _execute_cloud_call
+    raise _translate_cloud_exception(e)  # pylint: disable=raise-missing-from
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ee.ee_exception.EEException: Too Many Requests: Exceeded Earth Engine concurrency limit. Your project is in Restricted Mode. Learn more at https://developers.google.com/earth-engine/guides/noncommercial_tiers#restricted_mode

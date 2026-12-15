@@ -1,0 +1,65 @@
+{
+ "id": "20261215-001341-309d",
+ "codes": [
+  628209,
+  628206,
+  628208,
+  628214,
+  628215,
+  628216,
+  628217,
+  628218,
+  628219,
+  628220,
+  628221,
+  628222
+ ],
+ "names": [
+  "Pattanakkad",
+  "Perumbalam",
+  "Thuravoor Thekku",
+  "Town 628214",
+  "Town 628215",
+  "Town 628216",
+  "Town 628217",
+  "Town 628218",
+  "Town 628219",
+  "Town 628220",
+  "Town 628221",
+  "Town 628222"
+ ],
+ "cutoff": 0.48,
+ "gee_key": "/Users/karan/Desktop/sylithe/backend/syltihe-842dde9b2636.json",
+ "status": "done",
+ "step": null,
+ "created": 1797273821.993429,
+ "steps": {
+  "p1": "done",
+  "p2": "done",
+  "p2c": "done",
+  "p3a": "done",
+  "p3b": "done",
+  "p4": "done",
+  "p5": "done"
+ },
+ "times": {
+  "p1": 160.2,
+  "p2": 490.1,
+  "p2c": 325.3,
+  "p3a": 121.8,
+  "p3b": 187.8,
+  "p4": 30.4,
+  "p5": 1.1
+ },
+ "labels": {
+  "p1": "Branch A \u00b7 DW rule",
+  "p2": "Branch B \u00b7 infill rule",
+  "p2c": "Branch C \u00b7 bare \u2192 building (test)",
+  "p3a": "Branch A \u00b7 features",
+  "p3b": "Branch B \u00b7 features",
+  "p4": "Branch B \u00b7 Open Buildings 2023",
+  "p5": "L1 scoring + combine"
+ },
+ "pid": 98630,
+ "ended": 1797275138.650466
+}

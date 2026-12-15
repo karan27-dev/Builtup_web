@@ -1,0 +1,65 @@
+{
+ "id": "20261215-010659-243c",
+ "codes": [
+  627668,
+  627666,
+  627655,
+  627657,
+  627675,
+  627660,
+  627669,
+  627664,
+  627667,
+  627682,
+  627683,
+  803276
+ ],
+ "names": [
+  "Pattanchery",
+  "Perumatty",
+  "Thathamangalam (Part)",
+  "Thekkedesom",
+  "Thiruvazhiyad",
+  "Vadakarapathy",
+  "Vadavannur",
+  "Valiyavallampathy",
+  "Vandithavalam",
+  "Town 627682",
+  "Town 627683",
+  "Town 803276"
+ ],
+ "cutoff": 0.48,
+ "gee_key": "project:gmp-demo-project-393576348",
+ "status": "done",
+ "step": null,
+ "created": 1797277019.464301,
+ "steps": {
+  "p1": "done",
+  "p2": "done",
+  "p2c": "done",
+  "p3a": "done",
+  "p3b": "done",
+  "p4": "done",
+  "p5": "done"
+ },
+ "times": {
+  "p1": 305.4,
+  "p2": 404.2,
+  "p2c": 477.0,
+  "p3a": 356.4,
+  "p3b": 866.0,
+  "p4": 40.3,
+  "p5": 1.1
+ },
+ "labels": {
+  "p1": "Branch A \u00b7 DW rule",
+  "p2": "Branch B \u00b7 infill rule",
+  "p2c": "Branch C \u00b7 bare \u2192 building (test)",
+  "p3a": "Branch A \u00b7 features",
+  "p3b": "Branch B \u00b7 features",
+  "p4": "Branch B \u00b7 Open Buildings 2023",
+  "p5": "L1 scoring + combine"
+ },
+ "pid": 35270,
+ "ended": 1797279469.889159
+}

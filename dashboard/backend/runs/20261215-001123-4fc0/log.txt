@@ -1,0 +1,7 @@
+
+===== Branch A · DW rule =====
+{'village_code': 627966, 'village': 'Mookkannoor', 'patches': 156, 's1_base_lt_030': 171001, 's2_rise': 6941, 's3_feb': 5219, 's4_persist': 4756, 's5_trees_fall': 4671, 's6_patch_ge4': 4617, 'drift_1': -0.002, 'drift_2': 0.002, 'drift_3': 0.037, 'drift_all': 0.006, 'drift_tree': -0.019}
+{'village_code': 627973, 'village': 'town 627973', 'patches': 12, 's1_base_lt_030': 30323, 's2_rise': 306, 's3_feb': 240, 's4_persist': 224, 's5_trees_fall': 223, 's6_patch_ge4': 221, 'drift_1': -0.006, 'drift_2': -0.029, 'drift_3': -0.002, 'drift_all': -0.017, 'drift_tree': 0.01}
+{'village_code': 627968, 'village': 'Manjapra', 'patches': 62, 's1_base_lt_030': 140313, 's2_rise': 2184, 's3_feb': 1368, 's4_persist': 1319, 's5_trees_fall': 1285, 's6_patch_ge4': 1262, 'drift_1': -0.002, 'drift_2': -0.006, 'drift_3': 0.025, 'drift_all': -0.002, 'drift_tree': -0.004}
+{'village_code': 627975, 'village': 'town 627975', 'patches': 96, 's1_base_lt_030': 100050, 's2_rise': 4231, 's3_feb': 3899, 's4_persist': 3355, 's5_trees_fall': 3168, 's6_patch_ge4': 3138, 'drift_1': -0.021, 'drift_2': -0.002, 'drift_3': -0.004, 'drift_all': -0.01, 'drift_tree': 0.002}
+{'village_code': 627976, 'village': 'town 627976', 'patches': 41, 's1_base_lt_030': 55501, 's2_rise': 1685, 's3_feb': 1521, 's4_persist': 1210, 's5_trees_fall': 1154, 's6_patch_ge4': 1136, 'drift_1': -0.021, 'drift_2': -0.002, 'drift_3': -0.002, 'drift_all': -0.01, 'drift_tree': 0.002}

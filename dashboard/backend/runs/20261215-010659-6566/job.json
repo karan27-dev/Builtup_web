@@ -1,0 +1,65 @@
+{
+ "id": "20261215-010659-6566",
+ "codes": [
+  628435,
+  628432,
+  628433,
+  628431,
+  628436,
+  628439,
+  628440,
+  628441,
+  628442,
+  628443,
+  628444,
+  628445
+ ],
+ "names": [
+  "Chirakkara",
+  "Kizhakkekallada",
+  "Mulavana",
+  "Mundrothuruth",
+  "Paravoor (Part)",
+  "Town 628439",
+  "Town 628440",
+  "Town 628441",
+  "Town 628442",
+  "Town 628443",
+  "Town 628444",
+  "Town 628445"
+ ],
+ "cutoff": 0.48,
+ "gee_key": "/Users/karan/Desktop/sylithe/backend/syltihe-842dde9b2636.json",
+ "status": "done",
+ "step": null,
+ "created": 1797277019.327202,
+ "steps": {
+  "p1": "done",
+  "p2": "done",
+  "p2c": "done",
+  "p3a": "done",
+  "p3b": "done",
+  "p4": "done",
+  "p5": "done"
+ },
+ "times": {
+  "p1": 269.1,
+  "p2": 392.4,
+  "p2c": 472.4,
+  "p3a": 284.6,
+  "p3b": 2017.0,
+  "p4": 114.7,
+  "p5": 1.2
+ },
+ "labels": {
+  "p1": "Branch A \u00b7 DW rule",
+  "p2": "Branch B \u00b7 infill rule",
+  "p2c": "Branch C \u00b7 bare \u2192 building (test)",
+  "p3a": "Branch A \u00b7 features",
+  "p3b": "Branch B \u00b7 features",
+  "p4": "Branch B \u00b7 Open Buildings 2023",
+  "p5": "L1 scoring + combine"
+ },
+ "pid": 44453,
+ "ended": 1797280570.721784
+}

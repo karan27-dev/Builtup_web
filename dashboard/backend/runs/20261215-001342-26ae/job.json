@@ -1,0 +1,65 @@
+{
+ "id": "20261215-001342-26ae",
+ "codes": [
+  628236,
+  628237,
+  628240,
+  628239,
+  628248,
+  628245,
+  628241,
+  628238,
+  628243,
+  628246,
+  628249,
+  628242
+ ],
+ "names": [
+  "Kainakary North",
+  "Kainakary South",
+  "Kavalam",
+  "Kunnumma",
+  "Muttar",
+  "Nedumudi",
+  "Neelamperoor",
+  "Pulinkunnu",
+  "Ramankary",
+  "Thakazhy",
+  "Thalavady",
+  "Veliyanad"
+ ],
+ "cutoff": 0.48,
+ "gee_key": "/Users/karan/Desktop/sylithe/backend/syltihe-842dde9b2636.json",
+ "status": "done",
+ "step": null,
+ "created": 1797273822.003104,
+ "steps": {
+  "p1": "done",
+  "p2": "done",
+  "p2c": "done",
+  "p3a": "done",
+  "p3b": "done",
+  "p4": "done",
+  "p5": "done"
+ },
+ "times": {
+  "p1": 147.0,
+  "p2": 366.5,
+  "p2c": 343.2,
+  "p3a": 65.5,
+  "p3b": 151.0,
+  "p4": 29.9,
+  "p5": 1.3
+ },
+ "labels": {
+  "p1": "Branch A \u00b7 DW rule",
+  "p2": "Branch B \u00b7 infill rule",
+  "p2c": "Branch C \u00b7 bare \u2192 building (test)",
+  "p3a": "Branch A \u00b7 features",
+  "p3b": "Branch B \u00b7 features",
+  "p4": "Branch B \u00b7 Open Buildings 2023",
+  "p5": "L1 scoring + combine"
+ },
+ "pid": 96875,
+ "ended": 1797274926.370285
+}

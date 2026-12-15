@@ -1,0 +1,73 @@
+
+===== Branch A · DW rule =====
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+{'village_code': 628506, 'village': 'Melthonnakkal', 'patches': 79, 's1_base_lt_030': 32523, 's2_rise': 4620, 's3_feb': 3315, 's4_persist': 3184, 's5_trees_fall': 3009, 's6_patch_ge4': 2966, 'drift_1': 0.041, 'drift_2': 0.018, 'drift_3': 0.022, 'drift_all': 0.025, 'drift_tree': -0.02}
+{'village_code': 628534, 'village': 'Kulathoor', 'patches': 4, 's1_base_lt_030': 88318, 's2_rise': 2849, 's3_feb': 97, 's4_persist': 92, 's5_trees_fall': 92, 's6_patch_ge4': 86, 'drift_1': 0.003, 'drift_2': -0.025, 'drift_3': -0.002, 'drift_all': 0.002, 'drift_tree': -0.006}
+{'village_code': 627541, 'village': 'town 627541', 'patches': 99, 's1_base_lt_030': 88097, 's2_rise': 7773, 's3_feb': 6202, 's4_persist': 2985, 's5_trees_fall': 2915, 's6_patch_ge4': 2876, 'drift_1': -0.002, 'drift_2': 0.041, 'drift_3': -0.017, 'drift_all': 0.018, 'drift_tree': -0.029}
+{'village_code': 628517, 'village': 'town 628517', 'patches': 0, 's1_base_lt_030': 72711, 's2_rise': 4993, 's3_feb': 0, 's4_persist': 0, 's5_trees_fall': 0, 's6_patch_ge4': 0, 'drift_1': 0.092, 'drift_2': 0.0, 'drift_3': 0.01, 'drift_all': 0.025, 'drift_tree': -0.043}
+Branch A patches: 182
+
+===== Branch B · infill rule =====
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+{'village_code': 628506, 'village': 'Melthonnakkal', 'candidates': 252, 'selected': 51}
+{'village_code': 628534, 'village': 'Kulathoor', 'candidates': 473, 'selected': 53}
+{'village_code': 627541, 'village': 'town 627541', 'candidates': 673, 'selected': 58}
+{'village_code': 628517, 'village': 'town 628517', 'candidates': 652, 'selected': 135}
+Branch B candidates 2050 selected 297
+
+===== Branch C · bare → building (test) =====
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+{'village_code': 628506, 'village': 'Melthonnakkal', 'candidates': 66, 'selected': 31}
+{'village_code': 628534, 'village': 'Kulathoor', 'candidates': 30, 'selected': 8}
+{'village_code': 627541, 'village': 'town 627541', 'candidates': 75, 'selected': 19}
+{'village_code': 628517, 'village': 'town 628517', 'candidates': 18, 'selected': 4}
+Branch C candidates 189 selected 155
+
+===== Branch A · features =====
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+features 180 / 182
+features 60 / 182
+features 120 / 182
+features 0 / 182
+dw patches 182 feature rows 182
+
+===== Branch B · features =====
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+features 60 / 297
+features 0 / 297
+features 180 / 297
+features 120 / 297
+features 240 / 297
+infill patches 297 feature rows 297
+
+===== Branch B · Open Buildings 2023 =====
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+open buildings 0 / 297
+open buildings 200 / 297
+existing-building flags: 62 of 297
+
+===== L1 scoring + combine =====
+final_class
+NEW_INFILL    235
+NEW_OPEN       95
+DROPPED        87
+REPAINT        62
+cut-off 0.48 | villages 4 | new total 330

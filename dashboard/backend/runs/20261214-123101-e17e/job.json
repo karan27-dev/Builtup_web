@@ -1,0 +1,39 @@
+{
+ "id": "20261214-123101-e17e",
+ "codes": [
+  628272
+ ],
+ "names": [
+  "Ala (Part)"
+ ],
+ "cutoff": 0.5,
+ "status": "done",
+ "step": null,
+ "created": 1797231661.902245,
+ "steps": {
+  "p1": "done",
+  "p2": "done",
+  "p3a": "done",
+  "p3b": "done",
+  "p4": "done",
+  "p5": "done"
+ },
+ "times": {
+  "p1": 17.0,
+  "p2": 21.0,
+  "p3a": 80.9,
+  "p3b": 263.1,
+  "p4": 12.5,
+  "p5": 1.0
+ },
+ "labels": {
+  "p1": "Branch A \u00b7 DW rule",
+  "p2": "Branch B \u00b7 infill rule",
+  "p3a": "Branch A \u00b7 features",
+  "p3b": "Branch B \u00b7 features",
+  "p4": "Branch B \u00b7 Open Buildings 2023",
+  "p5": "L1 scoring + combine"
+ },
+ "pid": 48190,
+ "ended": 1797232057.380126
+}

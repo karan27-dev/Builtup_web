@@ -1,0 +1,79 @@
+
+===== Branch A · DW rule =====
+{'village_code': 627169, 'village': 'town 627169', 'patches': 53, 's1_base_lt_030': 78235, 's2_rise': 3267, 's3_feb': 2408, 's4_persist': 1838, 's5_trees_fall': 1783, 's6_patch_ge4': 1746, 'drift_1': -0.018, 'drift_2': -0.01, 'drift_3': 0.021, 'drift_all': -0.006, 'drift_tree': 0.002}
+{'village_code': 627164, 'village': 'Udinoor', 'patches': 21, 's1_base_lt_030': 84417, 's2_rise': 884, 's3_feb': 867, 's4_persist': 483, 's5_trees_fall': 462, 's6_patch_ge4': 456, 'drift_1': -0.006, 'drift_2': 0.001, 'drift_3': -0.001, 'drift_all': -0.001, 'drift_tree': 0.001}
+{'village_code': 627171, 'village': 'town 627171', 'patches': 18, 's1_base_lt_030': 46417, 's2_rise': 883, 's3_feb': 827, 's4_persist': 536, 's5_trees_fall': 527, 's6_patch_ge4': 521, 'drift_1': -0.021, 'drift_2': -0.006, 'drift_3': -0.053, 'drift_all': -0.01, 'drift_tree': 0.014}
+{'village_code': 627165, 'village': 'town 627165', 'patches': 56, 's1_base_lt_030': 95308, 's2_rise': 4235, 's3_feb': 3207, 's4_persist': 2421, 's5_trees_fall': 2204, 's6_patch_ge4': 2190, 'drift_1': 0.006, 'drift_2': 0.002, 'drift_3': -0.058, 'drift_all': 0.006, 'drift_tree': -0.027}
+{'village_code': 627172, 'village': 'town 627172', 'patches': 6, 's1_base_lt_030': 16137, 's2_rise': 417, 's3_feb': 349, 's4_persist': 202, 's5_trees_fall': 202, 's6_patch_ge4': 200, 'drift_1': -0.045, 'drift_2': -0.01, 'drift_3': -0.103, 'drift_all': -0.021, 'drift_tree': 0.029}
+{'village_code': 627170, 'village': 'town 627170', 'patches': 46, 's1_base_lt_030': 122951, 's2_rise': 2089, 's3_feb': 1769, 's4_persist': 1269, 's5_trees_fall': 1182, 's6_patch_ge4': 1166, 'drift_1': -0.002, 'drift_2': -0.002, 'drift_3': -0.017, 'drift_all': -0.002, 'drift_tree': 0.004}
+{'village_code': 627168, 'village': 'town 627168', 'patches': 12, 's1_base_lt_030': 25494, 's2_rise': 826, 's3_feb': 772, 's4_persist': 443, 's5_trees_fall': 443, 's6_patch_ge4': 437, 'drift_1': -0.037, 'drift_2': -0.013, 'drift_3': 0.053, 'drift_all': -0.014, 'drift_tree': 0.006}
+{'village_code': 803256, 'village': 'town 803256', 'patches': 171, 's1_base_lt_030': 359542, 's2_rise': 11206, 's3_feb': 7897, 's4_persist': 6699, 's5_trees_fall': 6625, 's6_patch_ge4': 6555, 'drift_1': -0.003, 'drift_2': -0.002, 'drift_3': 0.003, 'drift_all': -0.002, 'drift_tree': -0.003}
+{'village_code': 627166, 'village': 'town 627166', 'patches': 33, 's1_base_lt_030': 27012, 's2_rise': 2275, 's3_feb': 1869, 's4_persist': 1694, 's5_trees_fall': 1691, 's6_patch_ge4': 1686, 'drift_1': 0.033, 'drift_2': 0.014, 'drift_3': 0.01, 'drift_all': 0.033, 'drift_tree': -0.045}
+{'village_code': 627173, 'village': 'town 627173', 'patches': 28, 's1_base_lt_030': 23967, 's2_rise': 1165, 's3_feb': 661, 's4_persist': 616, 's5_trees_fall': 594, 's6_patch_ge4': 584, 'drift_1': -0.166, 'drift_2': -0.064, 'drift_3': -0.037, 'drift_all': -0.092, 'drift_tree': 0.025}
+{'village_code': 627167, 'village': 'town 627167', 'patches': 29, 's1_base_lt_030': 19678, 's2_rise': 1488, 's3_feb': 1256, 's4_persist': 994, 's5_trees_fall': 958, 's6_patch_ge4': 941, 'drift_1': -0.049, 'drift_2': -0.03, 'drift_3': 0.121, 'drift_all': -0.014, 'drift_tree': -0.006}
+{'village_code': 627174, 'village': 'town 627174', 'patches': 40, 's1_base_lt_030': 112536, 's2_rise': 1965, 's3_feb': 1866, 's4_persist': 1084, 's5_trees_fall': 1084, 's6_patch_ge4': 1076, 'drift_1': -0.001, 'drift_2': 0.001, 'drift_3': -0.001, 'drift_all': -0.001, 'drift_tree': 0.001}
+Branch A patches: 513
+
+===== Branch B · infill rule =====
+{'village_code': 627169, 'village': 'town 627169', 'candidates': 546, 'selected': 46}
+{'village_code': 627164, 'village': 'Udinoor', 'candidates': 349, 'selected': 21}
+{'village_code': 627171, 'village': 'town 627171', 'candidates': 196, 'selected': 7}
+{'village_code': 627165, 'village': 'town 627165', 'candidates': 417, 'selected': 14}
+{'village_code': 627172, 'village': 'town 627172', 'candidates': 131, 'selected': 4}
+{'village_code': 627170, 'village': 'town 627170', 'candidates': 524, 'selected': 43}
+{'village_code': 627168, 'village': 'town 627168', 'candidates': 200, 'selected': 16}
+{'village_code': 803256, 'village': 'town 803256', 'candidates': 1687, 'selected': 109}
+{'village_code': 627166, 'village': 'town 627166', 'candidates': 227, 'selected': 4}
+{'village_code': 627173, 'village': 'town 627173', 'candidates': 332, 'selected': 18}
+{'village_code': 627167, 'village': 'town 627167', 'candidates': 305, 'selected': 31}
+{'village_code': 627174, 'village': 'town 627174', 'candidates': 603, 'selected': 39}
+Branch B candidates 5517 selected 352
+
+===== Branch C · bare → building (test) =====
+{'village_code': 627169, 'village': 'town 627169', 'candidates': 122, 'selected': 21}
+{'village_code': 627164, 'village': 'Udinoor', 'candidates': 55, 'selected': 8}
+{'village_code': 627171, 'village': 'town 627171', 'candidates': 48, 'selected': 11}
+{'village_code': 627165, 'village': 'town 627165', 'candidates': 75, 'selected': 19}
+{'village_code': 627172, 'village': 'town 627172', 'candidates': 7, 'selected': 0}
+{'village_code': 627170, 'village': 'town 627170', 'candidates': 172, 'selected': 32}
+{'village_code': 627168, 'village': 'town 627168', 'candidates': 41, 'selected': 6}
+{'village_code': 803256, 'village': 'town 803256', 'candidates': 424, 'selected': 84}
+{'village_code': 627166, 'village': 'town 627166', 'candidates': 30, 'selected': 10}
+{'village_code': 627173, 'village': 'town 627173', 'candidates': 46, 'selected': 12}
+{'village_code': 627167, 'village': 'town 627167', 'candidates': 73, 'selected': 21}
+{'village_code': 627174, 'village': 'town 627174', 'candidates': 75, 'selected': 16}
+Branch C candidates 1168 selected 892
+
+===== Branch A · features =====
+features 180 / 513
+features 120 / 513
+features 60 / 513
+features 0 / 513
+features 360 / 513
+features 300 / 513
+features 480 / 513
+features 240 / 513
+features 420 / 513
+dw patches 513 feature rows 513
+
+===== Branch B · features =====
+features 120 / 352
+features 60 / 352
+features 180 / 352
+features 0 / 352
+features 240 / 352
+features 300 / 352
+infill patches 352 feature rows 352
+
+===== Branch B · Open Buildings 2023 =====
+open buildings 0 / 352
+open buildings 200 / 352
+existing-building flags: 111 of 352
+
+===== L1 scoring + combine =====
+final_class
+NEW_OPEN      259
+DROPPED       254
+NEW_INFILL    241
+REPAINT       111
+cut-off 0.48 | villages 12 | new total 500

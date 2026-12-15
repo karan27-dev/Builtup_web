@@ -1,0 +1,29 @@
+
+===== Branch A · DW rule =====
+{'village_code': 627951, 'village': 'Kizhakkambalam', 'patches': 45, 's1_base_lt_030': 96900, 's2_rise': 1404, 's3_feb': 974, 's4_persist': 887, 's5_trees_fall': 842, 's6_patch_ge4': 827, 'drift_1': -0.002, 'drift_2': -0.01, 'drift_3': -0.002, 'drift_all': -0.01, 'drift_tree': 0.014}
+Branch A patches: 45
+
+===== Branch B · infill rule =====
+{'village_code': 627951, 'village': 'Kizhakkambalam', 'candidates': 714, 'selected': 65}
+Branch B candidates 714 selected 65
+
+===== Branch A · features =====
+features 0 / 45
+dw patches 45 feature rows 45
+
+===== Branch B · features =====
+features 60 / 65
+features 0 / 65
+infill patches 65 feature rows 65
+
+===== Branch B · Open Buildings 2023 =====
+open buildings 0 / 65
+existing-building flags: 13 of 65
+
+===== L1 scoring + combine =====
+final_class
+NEW_INFILL    52
+DROPPED       24
+NEW_OPEN      21
+REPAINT       13
+cut-off 0.47 | villages 1 | new total 73

@@ -1,0 +1,85 @@
+n,label,note
+253,NC,trees/houses same
+254,NC,vegetated strip unchanged
+255,RENO,same house roof colour changed
+256,RENO,same footprint roof brighter
+257,NC,same small roofs among trees
+258,RENO,existing roof now white
+259,NEW,bare plot now roofed building
+260,NC,same building colour diff
+261,NC,tree canopy
+262,VEG,paddy field change
+263,NC,trees haze only
+264,NC,trees haze only
+265,NC,trees unchanged
+266,NEW,brick site now roofed building
+267,NEW,cleared ground with new white roof
+268,NC,dense coconut canopy
+269,RENO,same house roof now white
+270,RENO,existing structure roof brighter
+271,VEG,grass patch change
+272,NC,dense coconut canopy
+273,RENO,same footprint lighter roof
+274,UNSURE,Sentinel-2 only
+275,NC,trees/houses same
+276,NEW,bare plot now white roof building
+277,NC,trees unchanged
+278,NC,trees unchanged
+279,VEG,paddy dry to green
+280,UNSURE,Sentinel-2 only
+281,UNSURE,before image missing
+282,VEG,minor canopy change
+283,NC,small roofs same
+284,NC,trees unchanged
+285,NC,trees unchanged
+286,RENO,dark roof now white same spot
+287,NEW,shell/unclear now finished white roof
+288,VEG,paddy change
+289,VEG,trees cleared at edge
+290,VEG,trees/clearing nearby only
+291,NC,field/trees same
+292,NC,trees along road
+293,NC,trees unchanged
+294,VEG,paddy change
+295,VEG,paddy dry to green
+296,NEW,grey shell now finished white building
+297,NC,trees unchanged
+298,NC,trees and same roof
+299,NC,trees unchanged
+300,NEW,small grey structure replaced by larger white building
+301,NC,same white house
+302,NC,trees unchanged
+303,NEW,new white roof among trees
+304,NEW,grey unfinished now white roofed building
+305,NEW,grey roof appears where trees were
+306,UNSURE,before missing and S2 only
+307,NC,bare yard both dates
+308,VEG,dry ground to plantation rows
+309,UNSURE,Sentinel-2 only
+310,NC,same house before/after
+311,CLR,cleared plot with small structure
+312,RENO,grey roofs now white
+313,RENO,grey roof now white
+314,RENO,small house roof colour change
+315,NEW,unfinished shell now roofed
+316,NEW,building appears in cleared patch
+317,NEW,white roof where trees/dark were
+318,NEW,dark unfinished now white roofed
+319,RENO,grey roof now white same footprint
+320,RENO,same dome building now white
+321,UNSURE,before image missing
+322,UNSURE,before image missing
+323,UNSURE,before image missing
+324,NC,trees next to bridge works
+325,RENO,grey roofs now bright white
+326,UNSURE,Sentinel-2 only field
+327,UNSURE,before image missing
+328,CLR,bare plot now foundation/walls
+329,NC,same building
+330,UNSURE,Sentinel-2 only field
+331,UNSURE,cloud in after
+332,NEW,empty plot now white roofed house
+333,RENO,same building roof finish change
+334,CLR,cleared plot now unfinished walls
+335,UNSURE,before image missing
+336,UNSURE,Sentinel-2 only

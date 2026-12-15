@@ -1,0 +1,65 @@
+{
+ "id": "20261215-003443-942c",
+ "codes": [
+  627178,
+  627209,
+  627216,
+  803257,
+  803258,
+  627279,
+  627280,
+  627281,
+  627282,
+  627283,
+  627284,
+  627285
+ ],
+ "names": [
+  "Peralam",
+  "Town 627209",
+  "Town 627216",
+  "Town 803257",
+  "Town 803258",
+  "Town 627279",
+  "Town 627280",
+  "Town 627281",
+  "Town 627282",
+  "Town 627283",
+  "Town 627284",
+  "Town 627285"
+ ],
+ "cutoff": 0.48,
+ "gee_key": "/Users/karan/Desktop/sylithe/backend/syltihe-842dde9b2636.json",
+ "status": "done",
+ "step": null,
+ "created": 1797275083.727551,
+ "steps": {
+  "p1": "done",
+  "p2": "done",
+  "p2c": "done",
+  "p3a": "done",
+  "p3b": "done",
+  "p4": "done",
+  "p5": "done"
+ },
+ "times": {
+  "p1": 199.7,
+  "p2": 220.9,
+  "p2c": 258.1,
+  "p3a": 319.0,
+  "p3b": 306.0,
+  "p4": 63.4,
+  "p5": 1.1
+ },
+ "labels": {
+  "p1": "Branch A \u00b7 DW rule",
+  "p2": "Branch B \u00b7 infill rule",
+  "p2c": "Branch C \u00b7 bare \u2192 building (test)",
+  "p3a": "Branch A \u00b7 features",
+  "p3b": "Branch B \u00b7 features",
+  "p4": "Branch B \u00b7 Open Buildings 2023",
+  "p5": "L1 scoring + combine"
+ },
+ "pid": 9976,
+ "ended": 1797276451.8374872
+}

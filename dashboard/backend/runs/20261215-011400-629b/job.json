@@ -1,0 +1,65 @@
+{
+ "id": "20261215-011400-629b",
+ "codes": [
+  627616,
+  627617,
+  627588,
+  627595,
+  627567,
+  627586,
+  627590,
+  627598,
+  627646,
+  627645,
+  627640,
+  627641
+ ],
+ "names": [
+  "Mannarkad-II",
+  "Pottassery- I",
+  "Chalissery",
+  "Lakkidi-Perur- II",
+  "Parudur",
+  "Pattithara",
+  "Thirumittacode-I",
+  "Town 627598",
+  "Elappully-I",
+  "Elappully-II",
+  "Kannadi-I",
+  "Kannadi-II"
+ ],
+ "cutoff": 0.48,
+ "gee_key": "project:project-2485c0af-0bae-45be-b0c",
+ "status": "done",
+ "step": null,
+ "created": 1797277440.018282,
+ "steps": {
+  "p1": "done",
+  "p2": "done",
+  "p2c": "done",
+  "p3a": "done",
+  "p3b": "done",
+  "p4": "done",
+  "p5": "done"
+ },
+ "times": {
+  "p1": 321.5,
+  "p2": 642.4,
+  "p2c": 492.3,
+  "p3a": 289.1,
+  "p3b": 296.4,
+  "p4": 78.0,
+  "p5": 1.1
+ },
+ "labels": {
+  "p1": "Branch A \u00b7 DW rule",
+  "p2": "Branch B \u00b7 infill rule",
+  "p2c": "Branch C \u00b7 bare \u2192 building (test)",
+  "p3a": "Branch A \u00b7 features",
+  "p3b": "Branch B \u00b7 features",
+  "p4": "Branch B \u00b7 Open Buildings 2023",
+  "p5": "L1 scoring + combine"
+ },
+ "pid": 36093,
+ "ended": 1797279560.856079
+}

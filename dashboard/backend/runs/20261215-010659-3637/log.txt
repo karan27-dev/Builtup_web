@@ -1,0 +1,72 @@
+
+===== Branch A · DW rule =====
+{'village_code': 627100, 'village': 'Kalnad', 'patches': 58, 's1_base_lt_030': 48815, 's2_rise': 2857, 's3_feb': 2194, 's4_persist': 1599, 's5_trees_fall': 1595, 's6_patch_ge4': 1574, 'drift_1': 0.014, 'drift_2': 0.002, 'drift_3': -0.049, 'drift_all': 0.01, 'drift_tree': -0.025}
+{'village_code': 627121, 'village': 'town 627121', 'patches': 32, 's1_base_lt_030': 44373, 's2_rise': 1267, 's3_feb': 1055, 's4_persist': 712, 's5_trees_fall': 693, 's6_patch_ge4': 681, 'drift_1': -0.025, 'drift_2': 0.002, 'drift_3': -0.006, 'drift_all': -0.006, 'drift_tree': -0.011}
+{'village_code': 627095, 'village': 'Ujarulvar', 'patches': 3, 's1_base_lt_030': 11168, 's2_rise': 58, 's3_feb': 58, 's4_persist': 43, 's5_trees_fall': 37, 's6_patch_ge4': 36, 'drift_1': -0.002, 'drift_2': -0.002, 'drift_3': -0.017, 'drift_all': -0.002, 'drift_tree': -0.006}
+{'village_code': 627123, 'village': 'town 627123', 'patches': 10, 's1_base_lt_030': 15522, 's2_rise': 659, 's3_feb': 548, 's4_persist': 426, 's5_trees_fall': 403, 's6_patch_ge4': 398, 'drift_1': -0.037, 'drift_2': -0.01, 'drift_3': -0.033, 'drift_all': -0.021, 'drift_tree': -0.014}
+{'village_code': 627096, 'village': 'Bombrana', 'patches': 14, 's1_base_lt_030': 25395, 's2_rise': 242, 's3_feb': 188, 's4_persist': 137, 's5_trees_fall': 132, 's6_patch_ge4': 124, 'drift_1': -0.002, 'drift_2': -0.002, 'drift_3': -0.029, 'drift_all': -0.002, 'drift_tree': -0.006}
+{'village_code': 627124, 'village': 'town 627124', 'patches': 10, 's1_base_lt_030': 24352, 's2_rise': 827, 's3_feb': 726, 's4_persist': 564, 's5_trees_fall': 530, 's6_patch_ge4': 525, 'drift_1': -0.002, 'drift_2': -0.002, 'drift_3': -0.019, 'drift_all': -0.002, 'drift_tree': -0.02}
+{'village_code': 627066, 'village': 'Moodambail', 'patches': 26, 's1_base_lt_030': 67390, 's2_rise': 1659, 's3_feb': 1545, 's4_persist': 983, 's5_trees_fall': 791, 's6_patch_ge4': 786, 'drift_1': -0.002, 'drift_2': -0.002, 'drift_3': -0.006, 'drift_all': -0.002, 'drift_tree': -0.004}
+{'village_code': 627122, 'village': 'town 627122', 'patches': 11, 's1_base_lt_030': 16722, 's2_rise': 576, 's3_feb': 418, 's4_persist': 256, 's5_trees_fall': 252, 's6_patch_ge4': 248, 'drift_1': -0.069, 'drift_2': -0.002, 'drift_3': -0.002, 'drift_all': -0.025, 'drift_tree': -0.006}
+{'village_code': 627092, 'village': 'Edanad', 'patches': 20, 's1_base_lt_030': 62770, 's2_rise': 850, 's3_feb': 758, 's4_persist': 627, 's5_trees_fall': 555, 's6_patch_ge4': 546, 'drift_1': -0.002, 'drift_2': 0.002, 'drift_3': -0.014, 'drift_all': -0.002, 'drift_tree': -0.004}
+{'village_code': 627090, 'village': 'Bela', 'patches': 53, 's1_base_lt_030': 188038, 's2_rise': 3440, 's3_feb': 3204, 's4_persist': 2688, 's5_trees_fall': 2247, 's6_patch_ge4': 2228, 'drift_1': -0.002, 'drift_2': 0.002, 'drift_3': -0.019, 'drift_all': -0.002, 'drift_tree': -0.004}
+{'village_code': 627097, 'village': 'Arikady', 'patches': 17, 's1_base_lt_030': 27643, 's2_rise': 685, 's3_feb': 556, 's4_persist': 536, 's5_trees_fall': 521, 's6_patch_ge4': 509, 'drift_1': 0.002, 'drift_2': -0.002, 'drift_3': -0.041, 'drift_all': -0.002, 'drift_tree': -0.006}
+{'village_code': 627125, 'village': 'town 627125', 'patches': 10, 's1_base_lt_030': 13145, 's2_rise': 384, 's3_feb': 363, 's4_persist': 244, 's5_trees_fall': 234, 's6_patch_ge4': 226, 'drift_1': 0.002, 'drift_2': -0.025, 'drift_3': -0.029, 'drift_all': 0.002, 'drift_tree': -0.014}
+Branch A patches: 264
+
+===== Branch B · infill rule =====
+{'village_code': 627100, 'village': 'Kalnad', 'candidates': 330, 'selected': 9}
+{'village_code': 627121, 'village': 'town 627121', 'candidates': 303, 'selected': 27}
+{'village_code': 627095, 'village': 'Ujarulvar', 'candidates': 28, 'selected': 4}
+{'village_code': 627123, 'village': 'town 627123', 'candidates': 131, 'selected': 11}
+{'village_code': 627096, 'village': 'Bombrana', 'candidates': 155, 'selected': 15}
+{'village_code': 627124, 'village': 'town 627124', 'candidates': 126, 'selected': 9}
+{'village_code': 627066, 'village': 'Moodambail', 'candidates': 253, 'selected': 15}
+{'village_code': 627122, 'village': 'town 627122', 'candidates': 170, 'selected': 19}
+{'village_code': 627092, 'village': 'Edanad', 'candidates': 249, 'selected': 11}
+{'village_code': 627090, 'village': 'Bela', 'candidates': 680, 'selected': 34}
+{'village_code': 627097, 'village': 'Arikady', 'candidates': 179, 'selected': 9}
+{'village_code': 627125, 'village': 'town 627125', 'candidates': 233, 'selected': 24}
+Branch B candidates 2837 selected 187
+
+===== Branch C · bare → building (test) =====
+{'village_code': 627100, 'village': 'Kalnad', 'candidates': 70, 'selected': 11}
+{'village_code': 627121, 'village': 'town 627121', 'candidates': 125, 'selected': 42}
+{'village_code': 627095, 'village': 'Ujarulvar', 'candidates': 12, 'selected': 0}
+{'village_code': 627123, 'village': 'town 627123', 'candidates': 52, 'selected': 15}
+{'village_code': 627096, 'village': 'Bombrana', 'candidates': 29, 'selected': 8}
+{'village_code': 627124, 'village': 'town 627124', 'candidates': 65, 'selected': 21}
+{'village_code': 627066, 'village': 'Moodambail', 'candidates': 129, 'selected': 28}
+{'village_code': 627122, 'village': 'town 627122', 'candidates': 61, 'selected': 11}
+{'village_code': 627092, 'village': 'Edanad', 'candidates': 156, 'selected': 33}
+{'village_code': 627090, 'village': 'Bela', 'candidates': 373, 'selected': 86}
+{'village_code': 627097, 'village': 'Arikady', 'candidates': 48, 'selected': 10}
+{'village_code': 627125, 'village': 'town 627125', 'candidates': 90, 'selected': 26}
+Branch C candidates 1210 selected 931
+
+===== Branch A · features =====
+features 120 / 264
+features 240 / 264
+features 60 / 264
+features 180 / 264
+features 0 / 264
+dw patches 264 feature rows 264
+
+===== Branch B · features =====
+features 180 / 187
+features 120 / 187
+features 60 / 187
+features 0 / 187
+infill patches 187 feature rows 187
+
+===== Branch B · Open Buildings 2023 =====
+open buildings 0 / 187
+existing-building flags: 51 of 187
+
+===== L1 scoring + combine =====
+final_class
+NEW_OPEN      152
+NEW_INFILL    136
+DROPPED       112
+REPAINT        51
+cut-off 0.48 | villages 12 | new total 288

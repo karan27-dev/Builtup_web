@@ -1,0 +1,49 @@
+{
+ "id": "20261215-171519-10eb",
+ "codes": [
+  627076,
+  627057,
+  627140,
+  627073
+ ],
+ "names": [
+  "Kayyar",
+  "Pavoor",
+  "Pullur",
+  "Heroor"
+ ],
+ "cutoff": 0.48,
+ "gee_key": "/Users/karan/Desktop/sylithe/backend/syltihe-842dde9b2636.json",
+ "status": "done",
+ "step": null,
+ "created": 1797335119.5151842,
+ "steps": {
+  "p1": "done",
+  "p2": "done",
+  "p2c": "done",
+  "p3a": "done",
+  "p3b": "done",
+  "p4": "done",
+  "p5": "done"
+ },
+ "times": {
+  "p1": 83.7,
+  "p2": 86.5,
+  "p2c": 176.1,
+  "p3a": 138.9,
+  "p3b": 113.7,
+  "p4": 17.1,
+  "p5": 1.0
+ },
+ "labels": {
+  "p1": "Branch A \u00b7 DW rule",
+  "p2": "Branch B \u00b7 infill rule",
+  "p2c": "Branch C \u00b7 bare \u2192 building (test)",
+  "p3a": "Branch A \u00b7 features",
+  "p3b": "Branch B \u00b7 features",
+  "p4": "Branch B \u00b7 Open Buildings 2023",
+  "p5": "L1 scoring + combine"
+ },
+ "pid": 88529,
+ "ended": 1797335736.668204
+}

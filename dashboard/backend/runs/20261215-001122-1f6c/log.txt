@@ -1,0 +1,12 @@
+
+===== Branch A · DW rule =====
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+{'village_code': 628230, 'village': 'Karumady', 'patches': 6, 's1_base_lt_030': 99757, 's2_rise': 728, 's3_feb': 149, 's4_persist': 148, 's5_trees_fall': 104, 's6_patch_ge4': 103, 'drift_1': -0.006, 'drift_2': -0.022, 'drift_3': 0.006, 'drift_all': -0.006, 'drift_tree': 0.021}
+{'village_code': 628232, 'village': 'town 628232', 'patches': 33, 's1_base_lt_030': 20558, 's2_rise': 1834, 's3_feb': 1119, 's4_persist': 859, 's5_trees_fall': 859, 's6_patch_ge4': 844, 'drift_1': -0.139, 'drift_2': -0.029, 'drift_3': 0.002, 'drift_all': -0.072, 'drift_tree': 0.022}
+{'village_code': 628226, 'village': 'Kalavoor', 'patches': 51, 's1_base_lt_030': 24651, 's2_rise': 2983, 's3_feb': 2198, 's4_persist': 1550, 's5_trees_fall': 1503, 's6_patch_ge4': 1480, 'drift_1': -0.143, 'drift_2': -0.064, 'drift_3': -0.019, 'drift_all': -0.08, 'drift_tree': 0.029}
+{'village_code': 628233, 'village': 'town 628233', 'patches': 5, 's1_base_lt_030': 3224, 's2_rise': 180, 's3_feb': 171, 's4_persist': 171, 's5_trees_fall': 157, 's6_patch_ge4': 152, 'drift_1': -0.174, 'drift_2': -0.162, 'drift_3': 0.002, 'drift_all': -0.139, 'drift_tree': 0.041}
+{'village_code': 628274, 'village': 'Cheriyanad', 'patches': 48, 's1_base_lt_030': 58548, 's2_rise': 2117, 's3_feb': 1422, 's4_persist': 1385, 's5_trees_fall': 1363, 's6_patch_ge4': 1343, 'drift_1': 0.01, 'drift_2': -0.029, 'drift_3': 0.029, 'drift_all': -0.006, 'drift_tree': 0.002}
+{'village_code': 628231, 'village': 'Purakkad', 'patches': 3, 's1_base_lt_030': 190336, 's2_rise': 207, 's3_feb': 48, 's4_persist': 48, 's5_trees_fall': 48, 's6_patch_ge4': 46, 'drift_1': -0.002, 'drift_2': -0.002, 'drift_3': 0.002, 'drift_all': -0.002, 'drift_tree': 0.012}

@@ -1,0 +1,10 @@
+
+===== Branch A · DW rule =====
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+{'village_code': 627238, 'village': 'town 627238', 'patches': 13, 's1_base_lt_030': 23367, 's2_rise': 357, 's3_feb': 330, 's4_persist': 219, 's5_trees_fall': 219, 's6_patch_ge4': 215, 'drift_1': -0.068, 'drift_2': -0.064, 'drift_3': 0.017, 'drift_all': -0.042, 'drift_tree': 0.014}
+{'village_code': 627245, 'village': 'town 627245', 'patches': 53, 's1_base_lt_030': 73538, 's2_rise': 2251, 's3_feb': 2021, 's4_persist': 1307, 's5_trees_fall': 1304, 's6_patch_ge4': 1275, 'drift_1': -0.01, 'drift_2': -0.018, 'drift_3': 0.084, 'drift_all': 0.002, 'drift_tree': -0.006}
+{'village_code': 627179, 'village': 'Kankole', 'patches': 22, 's1_base_lt_030': 137610, 's2_rise': 1972, 's3_feb': 1680, 's4_persist': 750, 's5_trees_fall': 738, 's6_patch_ge4': 730, 'drift_1': -0.002, 'drift_2': -0.002, 'drift_3': -0.01, 'drift_all': -0.002, 'drift_tree': -0.004}
+{'village_code': 627233, 'village': 'town 627233', 'patches': 10, 's1_base_lt_030': 18744, 's2_rise': 325, 's3_feb': 321, 's4_persist': 143, 's5_trees_fall': 143, 's6_patch_ge4': 138, 'drift_1': -0.033, 'drift_2': -0.002, 'drift_3': 0.006, 'drift_all': -0.001, 'drift_tree': 0.003}

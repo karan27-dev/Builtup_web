@@ -1,0 +1,39 @@
+{
+ "id": "20261214-134719-cb43",
+ "codes": [
+  628139
+ ],
+ "names": [
+  "Chempu"
+ ],
+ "cutoff": 0.4,
+ "status": "done",
+ "step": null,
+ "created": 1797236239.786029,
+ "steps": {
+  "p1": "done",
+  "p2": "done",
+  "p3a": "done",
+  "p3b": "done",
+  "p4": "done",
+  "p5": "done"
+ },
+ "times": {
+  "p1": 15.5,
+  "p2": 26.4,
+  "p3a": 37.6,
+  "p3b": 28.1,
+  "p4": 7.3,
+  "p5": 0.8
+ },
+ "labels": {
+  "p1": "Branch A \u00b7 DW rule",
+  "p2": "Branch B \u00b7 infill rule",
+  "p3a": "Branch A \u00b7 features",
+  "p3b": "Branch B \u00b7 features",
+  "p4": "Branch B \u00b7 Open Buildings 2023",
+  "p5": "L1 scoring + combine"
+ },
+ "pid": 85497,
+ "ended": 1797236355.567563
+}

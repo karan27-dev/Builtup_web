@@ -1,0 +1,84 @@
+
+===== Branch A · DW rule =====
+{'village_code': 627646, 'village': 'Elappully-I', 'patches': 18, 's1_base_lt_030': 172231, 's2_rise': 2307, 's3_feb': 1002, 's4_persist': 997, 's5_trees_fall': 980, 's6_patch_ge4': 976, 'drift_1': 0.011, 'drift_2': -0.025, 'drift_3': -0.027, 'drift_all': -0.003, 'drift_tree': 0.012}
+{'village_code': 627641, 'village': 'Kannadi-II', 'patches': 11, 's1_base_lt_030': 66670, 's2_rise': 335, 's3_feb': 265, 's4_persist': 238, 's5_trees_fall': 219, 's6_patch_ge4': 218, 'drift_1': -0.014, 'drift_2': -0.025, 'drift_3': -0.014, 'drift_all': -0.025, 'drift_tree': 0.061}
+{'village_code': 627567, 'village': 'Parudur', 'patches': 111, 's1_base_lt_030': 170004, 's2_rise': 7876, 's3_feb': 7397, 's4_persist': 3532, 's5_trees_fall': 3478, 's6_patch_ge4': 3433, 'drift_1': -0.002, 'drift_2': 0.01, 'drift_3': -0.006, 'drift_all': 0.002, 'drift_tree': -0.014}
+{'village_code': 627588, 'village': 'Chalissery', 'patches': 71, 's1_base_lt_030': 134477, 's2_rise': 4713, 's3_feb': 4527, 's4_persist': 2222, 's5_trees_fall': 2102, 's6_patch_ge4': 2057, 'drift_1': -0.006, 'drift_2': 0.01, 'drift_3': -0.014, 'drift_all': 0.002, 'drift_tree': -0.004}
+{'village_code': 627595, 'village': 'Lakkidi-Perur- II', 'patches': 53, 's1_base_lt_030': 111543, 's2_rise': 2307, 's3_feb': 2225, 's4_persist': 1510, 's5_trees_fall': 1430, 's6_patch_ge4': 1413, 'drift_1': -0.01, 'drift_2': -0.002, 'drift_3': -0.002, 'drift_all': -0.002, 'drift_tree': 0.004}
+{'village_code': 627586, 'village': 'Pattithara', 'patches': 77, 's1_base_lt_030': 190227, 's2_rise': 6378, 's3_feb': 5927, 's4_persist': 1690, 's5_trees_fall': 1645, 's6_patch_ge4': 1604, 'drift_1': -0.002, 'drift_2': 0.01, 'drift_3': -0.011, 'drift_all': 0.002, 'drift_tree': -0.012}
+{'village_code': 627640, 'village': 'Kannadi-I', 'patches': 7, 's1_base_lt_030': 78867, 's2_rise': 165, 's3_feb': 146, 's4_persist': 133, 's5_trees_fall': 127, 's6_patch_ge4': 122, 'drift_1': -0.01, 'drift_2': -0.014, 'drift_3': -0.011, 'drift_all': -0.013, 'drift_tree': 0.053}
+{'village_code': 627598, 'village': 'town 627598', 'patches': 80, 's1_base_lt_030': 79871, 's2_rise': 4041, 's3_feb': 3735, 's4_persist': 2328, 's5_trees_fall': 2292, 's6_patch_ge4': 2258, 'drift_1': -0.006, 'drift_2': 0.014, 'drift_3': -0.006, 'drift_all': 0.002, 'drift_tree': -0.003}
+{'village_code': 627617, 'village': 'Pottassery- I', 'patches': 21, 's1_base_lt_030': 174437, 's2_rise': 894, 's3_feb': 867, 's4_persist': 782, 's5_trees_fall': 774, 's6_patch_ge4': 763, 'drift_1': -0.001, 'drift_2': -0.001, 'drift_3': 0.002, 'drift_all': -0.001, 'drift_tree': -0.003}
+{'village_code': 627645, 'village': 'Elappully-II', 'patches': 15, 's1_base_lt_030': 168196, 's2_rise': 2042, 's3_feb': 517, 's4_persist': 515, 's5_trees_fall': 429, 's6_patch_ge4': 423, 'drift_1': 0.017, 'drift_2': -0.018, 'drift_3': -0.014, 'drift_all': -0.002, 'drift_tree': 0.01}
+{'village_code': 627590, 'village': 'Thirumittacode-I', 'patches': 42, 's1_base_lt_030': 83238, 's2_rise': 2307, 's3_feb': 2010, 's4_persist': 1159, 's5_trees_fall': 1144, 's6_patch_ge4': 1129, 'drift_1': -0.002, 'drift_2': 0.01, 'drift_3': -0.006, 'drift_all': 0.002, 'drift_tree': -0.002}
+{'village_code': 627616, 'village': 'Mannarkad-II', 'patches': 27, 's1_base_lt_030': 117365, 's2_rise': 690, 's3_feb': 628, 's4_persist': 536, 's5_trees_fall': 535, 's6_patch_ge4': 522, 'drift_1': -0.006, 'drift_2': -0.002, 'drift_3': -0.002, 'drift_all': -0.002, 'drift_tree': -0.002}
+Branch A patches: 533
+
+===== Branch B · infill rule =====
+{'village_code': 627646, 'village': 'Elappully-I', 'candidates': 593, 'selected': 63}
+{'village_code': 627641, 'village': 'Kannadi-II', 'candidates': 337, 'selected': 32}
+{'village_code': 627567, 'village': 'Parudur', 'candidates': 661, 'selected': 46}
+{'village_code': 627588, 'village': 'Chalissery', 'candidates': 607, 'selected': 73}
+{'village_code': 627595, 'village': 'Lakkidi-Perur- II', 'candidates': 677, 'selected': 54}
+{'village_code': 627586, 'village': 'Pattithara', 'candidates': 518, 'selected': 74}
+{'village_code': 627640, 'village': 'Kannadi-I', 'candidates': 425, 'selected': 43}
+{'village_code': 627598, 'village': 'town 627598', 'candidates': 621, 'selected': 47}
+{'village_code': 627617, 'village': 'Pottassery- I', 'candidates': 384, 'selected': 33}
+{'village_code': 627645, 'village': 'Elappully-II', 'candidates': 663, 'selected': 53}
+{'village_code': 627590, 'village': 'Thirumittacode-I', 'candidates': 325, 'selected': 32}
+{'village_code': 627616, 'village': 'Mannarkad-II', 'candidates': 678, 'selected': 49}
+Branch B candidates 6489 selected 599
+
+===== Branch C · bare → building (test) =====
+{'village_code': 627646, 'village': 'Elappully-I', 'candidates': 106, 'selected': 34}
+{'village_code': 627641, 'village': 'Kannadi-II', 'candidates': 53, 'selected': 16}
+{'village_code': 627567, 'village': 'Parudur', 'candidates': 210, 'selected': 49}
+{'village_code': 627588, 'village': 'Chalissery', 'candidates': 148, 'selected': 39}
+{'village_code': 627595, 'village': 'Lakkidi-Perur- II', 'candidates': 94, 'selected': 16}
+{'village_code': 627586, 'village': 'Pattithara', 'candidates': 145, 'selected': 34}
+{'village_code': 627640, 'village': 'Kannadi-I', 'candidates': 56, 'selected': 18}
+{'village_code': 627598, 'village': 'town 627598', 'candidates': 160, 'selected': 35}
+{'village_code': 627617, 'village': 'Pottassery- I', 'candidates': 41, 'selected': 9}
+{'village_code': 627645, 'village': 'Elappully-II', 'candidates': 87, 'selected': 20}
+{'village_code': 627590, 'village': 'Thirumittacode-I', 'candidates': 90, 'selected': 17}
+{'village_code': 627616, 'village': 'Mannarkad-II', 'candidates': 94, 'selected': 23}
+Branch C candidates 1284 selected 945
+
+===== Branch A · features =====
+features 180 / 533
+features 60 / 533
+features 120 / 533
+features 240 / 533
+features 0 / 533
+features 300 / 533
+features 420 / 533
+features 360 / 533
+features 480 / 533
+dw patches 533 feature rows 533
+
+===== Branch B · features =====
+features 0 / 599
+features 60 / 599
+features 180 / 599
+features 120 / 599
+features 240 / 599
+features 420 / 599
+features 300 / 599
+features 480 / 599
+features 360 / 599
+features 540 / 599
+infill patches 599 feature rows 599
+
+===== Branch B · Open Buildings 2023 =====
+open buildings 0 / 599
+open buildings 200 / 599
+open buildings 400 / 599
+existing-building flags: 148 of 599
+
+===== L1 scoring + combine =====
+final_class
+NEW_INFILL    451
+NEW_OPEN      267
+DROPPED       266
+REPAINT       148
+cut-off 0.48 | villages 12 | new total 718

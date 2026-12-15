@@ -1,0 +1,49 @@
+{
+ "id": "20261215-171519-dcf4",
+ "codes": [
+  627067,
+  627134,
+  627139,
+  627075
+ ],
+ "names": [
+  "Kuloor",
+  "Town 627134",
+  "Periya",
+  "Bekoor"
+ ],
+ "cutoff": 0.48,
+ "gee_key": "/Users/karan/Desktop/sylithe/backend/syltihe-842dde9b2636.json",
+ "status": "done",
+ "step": null,
+ "created": 1797335119.528307,
+ "steps": {
+  "p1": "done",
+  "p2": "done",
+  "p2c": "done",
+  "p3a": "done",
+  "p3b": "done",
+  "p4": "done",
+  "p5": "done"
+ },
+ "times": {
+  "p1": 65.5,
+  "p2": 100.3,
+  "p2c": 103.0,
+  "p3a": 93.8,
+  "p3b": 121.8,
+  "p4": 7.5,
+  "p5": 1.4
+ },
+ "labels": {
+  "p1": "Branch A \u00b7 DW rule",
+  "p2": "Branch B \u00b7 infill rule",
+  "p2c": "Branch C \u00b7 bare \u2192 building (test)",
+  "p3a": "Branch A \u00b7 features",
+  "p3b": "Branch B \u00b7 features",
+  "p4": "Branch B \u00b7 Open Buildings 2023",
+  "p5": "L1 scoring + combine"
+ },
+ "pid": 87443,
+ "ended": 1797335612.9449658
+}

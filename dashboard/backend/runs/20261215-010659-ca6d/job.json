@@ -1,0 +1,65 @@
+{
+ "id": "20261215-010659-ca6d",
+ "codes": [
+  627375,
+  627367,
+  627386,
+  627392,
+  627393,
+  627399,
+  803266,
+  627341,
+  627348,
+  627355,
+  627357,
+  627358
+ ],
+ "names": [
+  "Moodadi",
+  "Payyoli",
+  "Town 627386",
+  "Town 627392",
+  "Town 627393",
+  "Town 627399",
+  "Town 803266",
+  "Onchiam",
+  "Purameri",
+  "Town 627355",
+  "Town 627357",
+  "Town 627358"
+ ],
+ "cutoff": 0.48,
+ "gee_key": "project:project-2485c0af-0bae-45be-b0c",
+ "status": "done",
+ "step": null,
+ "created": 1797277019.3687592,
+ "steps": {
+  "p1": "done",
+  "p2": "done",
+  "p2c": "done",
+  "p3a": "done",
+  "p3b": "done",
+  "p4": "done",
+  "p5": "done"
+ },
+ "times": {
+  "p1": 268.9,
+  "p2": 362.4,
+  "p2c": 528.2,
+  "p3a": 385.8,
+  "p3b": 201.9,
+  "p4": 27.9,
+  "p5": 1.1
+ },
+ "labels": {
+  "p1": "Branch A \u00b7 DW rule",
+  "p2": "Branch B \u00b7 infill rule",
+  "p2c": "Branch C \u00b7 bare \u2192 building (test)",
+  "p3a": "Branch A \u00b7 features",
+  "p3b": "Branch B \u00b7 features",
+  "p4": "Branch B \u00b7 Open Buildings 2023",
+  "p5": "L1 scoring + combine"
+ },
+ "pid": 29534,
+ "ended": 1797278795.570208
+}

@@ -1,0 +1,6 @@
+
+===== Branch A · DW rule =====
+{'village_code': 627997, 'village': 'Chellanam', 'patches': 0, 's1_base_lt_030': 53461, 's2_rise': 0, 's3_feb': 0, 's4_persist': 0, 's5_trees_fall': 0, 's6_patch_ge4': 0, 'drift_1': -0.005, 'drift_2': -0.003, 'drift_3': 0.001, 'drift_all': -0.003, 'drift_tree': -0.001}
+{'village_code': 628017, 'village': 'town 628017', 'patches': 6, 's1_base_lt_030': 152057, 's2_rise': 268, 's3_feb': 160, 's4_persist': 160, 's5_trees_fall': 156, 's6_patch_ge4': 154, 'drift_1': -0.001, 'drift_2': -0.001, 'drift_3': -0.001, 'drift_all': -0.001, 'drift_tree': -0.001}
+{'village_code': 803288, 'village': 'town 803288', 'patches': 7, 's1_base_lt_030': 65237, 's2_rise': 246, 's3_feb': 224, 's4_persist': 205, 's5_trees_fall': 205, 's6_patch_ge4': 204, 'drift_1': -0.001, 'drift_2': -0.001, 'drift_3': 0.006, 'drift_all': -0.001, 'drift_tree': 0.001}
+{'village_code': 628019, 'village': 'town 628019', 'patches': 13, 's1_base_lt_030': 63454, 's2_rise': 641, 's3_feb': 308, 's4_persist': 273, 's5_trees_fall': 273, 's6_patch_ge4': 270, 'drift_1': -0.021, 'drift_2': -0.037, 'drift_3': 0.006, 'drift_all': -0.018, 'drift_tree': 0.018}

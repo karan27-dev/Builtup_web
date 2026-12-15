@@ -1,0 +1,11 @@
+
+===== Branch A · DW rule =====
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+{'village_code': 628217, 'village': 'town 628217', 'patches': 6, 's1_base_lt_030': 82423, 's2_rise': 209, 's3_feb': 153, 's4_persist': 152, 's5_trees_fall': 152, 's6_patch_ge4': 152, 'drift_1': -0.005, 'drift_2': -0.005, 'drift_3': 0.002, 'drift_all': -0.005, 'drift_tree': -0.002}
+{'village_code': 628219, 'village': 'town 628219', 'patches': 10, 's1_base_lt_030': 42994, 's2_rise': 303, 's3_feb': 182, 's4_persist': 154, 's5_trees_fall': 154, 's6_patch_ge4': 146, 'drift_1': -0.06, 'drift_2': -0.111, 'drift_3': -0.01, 'drift_all': -0.049, 'drift_tree': 0.018}
+{'village_code': 628206, 'village': 'Perumbalam', 'patches': 2, 's1_base_lt_030': 137969, 's2_rise': 120, 's3_feb': 53, 's4_persist': 52, 's5_trees_fall': 52, 's6_patch_ge4': 48, 'drift_1': -0.001, 'drift_2': -0.001, 'drift_3': 0.001, 'drift_all': -0.001, 'drift_tree': -0.001}
+{'village_code': 628220, 'village': 'town 628220', 'patches': 29, 's1_base_lt_030': 55535, 's2_rise': 3611, 's3_feb': 2692, 's4_persist': 728, 's5_trees_fall': 727, 's6_patch_ge4': 717, 'drift_1': -0.057, 'drift_2': -0.236, 'drift_3': -0.002, 'drift_all': -0.131, 'drift_tree': 0.08}
+{'village_code': 628218, 'village': 'town 628218', 'patches': 13, 's1_base_lt_030': 61798, 's2_rise': 1241, 's3_feb': 432, 's4_persist': 290, 's5_trees_fall': 280, 's6_patch_ge4': 267, 'drift_1': -0.057, 'drift_2': -0.115, 'drift_3': -0.001, 'drift_all': -0.08, 'drift_tree': 0.053}

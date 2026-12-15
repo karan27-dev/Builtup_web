@@ -1,0 +1,65 @@
+{
+ "id": "20261215-014933-ebd9",
+ "codes": [
+  627931,
+  627932,
+  627933,
+  627934,
+  627935,
+  627936,
+  627937,
+  627938,
+  627939,
+  627940,
+  803282,
+  803283
+ ],
+ "names": [
+  "Town 627931",
+  "Town 627932",
+  "Town 627933",
+  "Town 627934",
+  "Town 627935",
+  "Town 627936",
+  "Town 627937",
+  "Town 627938",
+  "Town 627939",
+  "Town 627940",
+  "Town 803282",
+  "Town 803283"
+ ],
+ "cutoff": 0.48,
+ "gee_key": "project:project-2485c0af-0bae-45be-b0c",
+ "status": "done",
+ "step": null,
+ "created": 1797279573.119494,
+ "steps": {
+  "p1": "done",
+  "p2": "done",
+  "p2c": "done",
+  "p3a": "done",
+  "p3b": "done",
+  "p4": "done",
+  "p5": "done"
+ },
+ "times": {
+  "p1": 371.1,
+  "p2": 478.6,
+  "p2c": 444.1,
+  "p3a": 267.4,
+  "p3b": 456.2,
+  "p4": 96.3,
+  "p5": 1.1
+ },
+ "labels": {
+  "p1": "Branch A \u00b7 DW rule",
+  "p2": "Branch B \u00b7 infill rule",
+  "p2c": "Branch C \u00b7 bare \u2192 building (test)",
+  "p3a": "Branch A \u00b7 features",
+  "p3b": "Branch B \u00b7 features",
+  "p4": "Branch B \u00b7 Open Buildings 2023",
+  "p5": "L1 scoring + combine"
+ },
+ "pid": 53722,
+ "ended": 1797281687.890612
+}

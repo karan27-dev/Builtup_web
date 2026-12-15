@@ -1,0 +1,44 @@
+{
+ "id": "20261214-165730-8d00",
+ "codes": [
+  628282,
+  627951
+ ],
+ "names": [
+  "Chunakkara",
+  "Kizhakkambalam"
+ ],
+ "cutoff": 0.48,
+ "status": "done",
+ "step": null,
+ "created": 1797247650.094513,
+ "steps": {
+  "p1": "done",
+  "p2": "done",
+  "p2c": "done",
+  "p3a": "done",
+  "p3b": "done",
+  "p4": "done",
+  "p5": "done"
+ },
+ "times": {
+  "p1": 43.7,
+  "p2": 51.5,
+  "p2c": 50.9,
+  "p3a": 95.5,
+  "p3b": 120.3,
+  "p4": 19.2,
+  "p5": 1.0
+ },
+ "labels": {
+  "p1": "Branch A \u00b7 DW rule",
+  "p2": "Branch B \u00b7 infill rule",
+  "p2c": "Branch C \u00b7 bare \u2192 building (test)",
+  "p3a": "Branch A \u00b7 features",
+  "p3b": "Branch B \u00b7 features",
+  "p4": "Branch B \u00b7 Open Buildings 2023",
+  "p5": "L1 scoring + combine"
+ },
+ "pid": 66277,
+ "ended": 1797248032.253236
+}

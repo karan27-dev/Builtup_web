@@ -1,0 +1,39 @@
+{
+ "id": "20261214-144904-99d2",
+ "codes": [
+  628229
+ ],
+ "names": [
+  "Ambalappuzha"
+ ],
+ "cutoff": 0.4,
+ "status": "done",
+ "step": null,
+ "created": 1797239944.377423,
+ "steps": {
+  "p1": "done",
+  "p2": "done",
+  "p3a": "done",
+  "p3b": "done",
+  "p4": "done",
+  "p5": "done"
+ },
+ "times": {
+  "p1": 19.1,
+  "p2": 25.0,
+  "p3a": 140.8,
+  "p3b": 73.6,
+  "p4": 8.4,
+  "p5": 1.0
+ },
+ "labels": {
+  "p1": "Branch A \u00b7 DW rule",
+  "p2": "Branch B \u00b7 infill rule",
+  "p3a": "Branch A \u00b7 features",
+  "p3b": "Branch B \u00b7 features",
+  "p4": "Branch B \u00b7 Open Buildings 2023",
+  "p5": "L1 scoring + combine"
+ },
+ "pid": 2070,
+ "ended": 1797240212.430017
+}

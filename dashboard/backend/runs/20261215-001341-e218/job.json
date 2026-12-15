@@ -1,0 +1,65 @@
+{
+ "id": "20261215-001341-e218",
+ "codes": [
+  628258,
+  628259,
+  628260,
+  628261,
+  628262,
+  628263,
+  628264,
+  628265,
+  628266,
+  803300,
+  628244,
+  628247
+ ],
+ "names": [
+  "Town 628258",
+  "Town 628259",
+  "Town 628260",
+  "Town 628261",
+  "Town 628262",
+  "Town 628263",
+  "Town 628264",
+  "Town 628265",
+  "Town 628266",
+  "Town 803300",
+  "Champakkulam",
+  "Edathua"
+ ],
+ "cutoff": 0.48,
+ "gee_key": "/Users/karan/Desktop/sylithe/backend/syltihe-842dde9b2636.json",
+ "status": "done",
+ "step": null,
+ "created": 1797273821.999074,
+ "steps": {
+  "p1": "done",
+  "p2": "done",
+  "p2c": "done",
+  "p3a": "done",
+  "p3b": "done",
+  "p4": "done",
+  "p5": "done"
+ },
+ "times": {
+  "p1": 115.2,
+  "p2": 407.6,
+  "p2c": 274.9,
+  "p3a": 126.5,
+  "p3b": 404.3,
+  "p4": 85.0,
+  "p5": 1.1
+ },
+ "labels": {
+  "p1": "Branch A \u00b7 DW rule",
+  "p2": "Branch B \u00b7 infill rule",
+  "p2c": "Branch C \u00b7 bare \u2192 building (test)",
+  "p3a": "Branch A \u00b7 features",
+  "p3b": "Branch B \u00b7 features",
+  "p4": "Branch B \u00b7 Open Buildings 2023",
+  "p5": "L1 scoring + combine"
+ },
+ "pid": 99458,
+ "ended": 1797275236.6936882
+}

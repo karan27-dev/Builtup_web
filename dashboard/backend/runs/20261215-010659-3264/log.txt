@@ -1,0 +1,79 @@
+
+===== Branch A · DW rule =====
+{'village_code': 628156, 'village': 'Kaipuzha', 'patches': 7, 's1_base_lt_030': 136199, 's2_rise': 132, 's3_feb': 98, 's4_persist': 85, 's5_trees_fall': 68, 's6_patch_ge4': 66, 'drift_1': -0.002, 'drift_2': -0.002, 'drift_3': 0.002, 'drift_all': -0.002, 'drift_tree': 0.014}
+{'village_code': 628183, 'village': 'Changanassery (Part)', 'patches': 1, 's1_base_lt_030': 101969, 's2_rise': 105, 's3_feb': 8, 's4_persist': 8, 's5_trees_fall': 8, 's6_patch_ge4': 6, 'drift_1': -0.002, 'drift_2': -0.001, 'drift_3': -0.002, 'drift_all': -0.002, 'drift_tree': 0.006}
+{'village_code': 628165, 'village': 'Muttampalam (Part)', 'patches': 3, 's1_base_lt_030': 5127, 's2_rise': 78, 's3_feb': 61, 's4_persist': 60, 's5_trees_fall': 55, 's6_patch_ge4': 55, 'drift_1': -0.056, 'drift_2': -0.033, 'drift_3': 0.029, 'drift_all': -0.022, 'drift_tree': 0.006}
+{'village_code': 628381, 'village': 'West Kallada', 'patches': 47, 's1_base_lt_030': 74864, 's2_rise': 2023, 's3_feb': 1241, 's4_persist': 1134, 's5_trees_fall': 1130, 's6_patch_ge4': 1116, 'drift_1': 0.01, 'drift_2': -0.006, 'drift_3': 0.033, 'drift_all': -0.002, 'drift_tree': -0.01}
+{'village_code': 628166, 'village': 'Kumarakam', 'patches': 12, 's1_base_lt_030': 496578, 's2_rise': 479, 's3_feb': 333, 's4_persist': 296, 's5_trees_fall': 236, 's6_patch_ge4': 236, 'drift_1': -0.001, 'drift_2': 0.001, 'drift_3': 0.002, 'drift_all': 0.001, 'drift_tree': -0.002}
+{'village_code': 628193, 'village': 'town 628193', 'patches': 18, 's1_base_lt_030': 31342, 's2_rise': 1046, 's3_feb': 608, 's4_persist': 599, 's5_trees_fall': 576, 's6_patch_ge4': 565, 'drift_1': 0.01, 'drift_2': -0.08, 'drift_3': 0.021, 'drift_all': -0.002, 'drift_tree': 0.004}
+{'village_code': 628157, 'village': 'Onamthuruth', 'patches': 28, 's1_base_lt_030': 72925, 's2_rise': 1205, 's3_feb': 641, 's4_persist': 629, 's5_trees_fall': 626, 's6_patch_ge4': 619, 'drift_1': -0.014, 'drift_2': -0.006, 'drift_3': 0.01, 'drift_all': -0.002, 'drift_tree': 0.018}
+{'village_code': 628155, 'village': 'Arpookara', 'patches': 26, 's1_base_lt_030': 172310, 's2_rise': 913, 's3_feb': 641, 's4_persist': 613, 's5_trees_fall': 585, 's6_patch_ge4': 571, 'drift_1': -0.006, 'drift_2': -0.006, 'drift_3': 0.002, 'drift_all': -0.006, 'drift_tree': 0.004}
+{'village_code': 628182, 'village': 'Vazhappally Padinjaru (Part)', 'patches': 3, 's1_base_lt_030': 106398, 's2_rise': 239, 's3_feb': 94, 's4_persist': 94, 's5_trees_fall': 92, 's6_patch_ge4': 92, 'drift_1': -0.002, 'drift_2': -0.002, 'drift_3': 0.002, 'drift_all': -0.002, 'drift_tree': 0.02}
+{'village_code': 628167, 'village': 'Thiruvarpu', 'patches': 14, 's1_base_lt_030': 227869, 's2_rise': 592, 's3_feb': 308, 's4_persist': 297, 's5_trees_fall': 287, 's6_patch_ge4': 281, 'drift_1': -0.002, 'drift_2': -0.002, 'drift_3': 0.002, 'drift_all': -0.002, 'drift_tree': 0.018}
+{'village_code': 803297, 'village': 'town 803297', 'patches': 10, 's1_base_lt_030': 30876, 's2_rise': 177, 's3_feb': 140, 's4_persist': 140, 's5_trees_fall': 121, 's6_patch_ge4': 117, 'drift_1': -0.002, 'drift_2': -0.084, 'drift_3': -0.002, 'drift_all': -0.014, 'drift_tree': 0.006}
+{'village_code': 628181, 'village': 'Kurichy', 'patches': 20, 's1_base_lt_030': 66609, 's2_rise': 1110, 's3_feb': 432, 's4_persist': 399, 's5_trees_fall': 341, 's6_patch_ge4': 334, 'drift_1': -0.002, 'drift_2': -0.057, 'drift_3': 0.006, 'drift_all': -0.01, 'drift_tree': 0.018}
+Branch A patches: 189
+
+===== Branch B · infill rule =====
+{'village_code': 628156, 'village': 'Kaipuzha', 'candidates': 170, 'selected': 29}
+{'village_code': 628183, 'village': 'Changanassery (Part)', 'candidates': 94, 'selected': 6}
+{'village_code': 628165, 'village': 'Muttampalam (Part)', 'candidates': 46, 'selected': 8}
+{'village_code': 628381, 'village': 'West Kallada', 'candidates': 532, 'selected': 34}
+{'village_code': 628166, 'village': 'Kumarakam', 'candidates': 451, 'selected': 34}
+{'village_code': 628193, 'village': 'town 628193', 'candidates': 672, 'selected': 111}
+{'village_code': 628157, 'village': 'Onamthuruth', 'candidates': 353, 'selected': 30}
+{'village_code': 628155, 'village': 'Arpookara', 'candidates': 487, 'selected': 58}
+{'village_code': 628182, 'village': 'Vazhappally Padinjaru (Part)', 'candidates': 184, 'selected': 27}
+{'village_code': 628167, 'village': 'Thiruvarpu', 'candidates': 247, 'selected': 20}
+{'village_code': 803297, 'village': 'town 803297', 'candidates': 770, 'selected': 120}
+{'village_code': 628181, 'village': 'Kurichy', 'candidates': 662, 'selected': 92}
+Branch B candidates 4668 selected 569
+
+===== Branch C · bare → building (test) =====
+{'village_code': 628156, 'village': 'Kaipuzha', 'candidates': 212, 'selected': 1}
+{'village_code': 628183, 'village': 'Changanassery (Part)', 'candidates': 7, 'selected': 2}
+{'village_code': 628165, 'village': 'Muttampalam (Part)', 'candidates': 6, 'selected': 0}
+{'village_code': 628381, 'village': 'West Kallada', 'candidates': 53, 'selected': 2}
+{'village_code': 628166, 'village': 'Kumarakam', 'candidates': 162, 'selected': 6}
+{'village_code': 628193, 'village': 'town 628193', 'candidates': 43, 'selected': 11}
+{'village_code': 628157, 'village': 'Onamthuruth', 'candidates': 36, 'selected': 6}
+{'village_code': 628155, 'village': 'Arpookara', 'candidates': 172, 'selected': 9}
+{'village_code': 628182, 'village': 'Vazhappally Padinjaru (Part)', 'candidates': 19, 'selected': 6}
+{'village_code': 628167, 'village': 'Thiruvarpu', 'candidates': 45, 'selected': 1}
+{'village_code': 803297, 'village': 'town 803297', 'candidates': 110, 'selected': 25}
+{'village_code': 628181, 'village': 'Kurichy', 'candidates': 48, 'selected': 11}
+Branch C candidates 913 selected 270
+
+===== Branch A · features =====
+features 180 / 189
+features 0 / 189
+features 120 / 189
+features 60 / 189
+dw patches 189 feature rows 189
+
+===== Branch B · features =====
+features 0 / 569
+features 180 / 569
+features 60 / 569
+features 120 / 569
+features 300 / 569
+features 240 / 569
+features 360 / 569
+features 480 / 569
+features 540 / 569
+features 420 / 569
+infill patches 569 feature rows 569
+
+===== Branch B · Open Buildings 2023 =====
+open buildings 0 / 569
+open buildings 200 / 569
+open buildings 400 / 569
+existing-building flags: 176 of 569
+
+===== L1 scoring + combine =====
+final_class
+NEW_INFILL    393
+REPAINT       176
+DROPPED       108
+NEW_OPEN       81
+cut-off 0.48 | villages 12 | new total 474

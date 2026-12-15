@@ -1,0 +1,65 @@
+{
+ "id": "20261215-010659-97b8",
+ "codes": [
+  627533,
+  627534,
+  627535,
+  627537,
+  803271,
+  627540,
+  627539,
+  627543,
+  627544,
+  627545,
+  627550,
+  627551
+ ],
+ "names": [
+  "Town 627533",
+  "Town 627534",
+  "Town 627535",
+  "Town 627537",
+  "Town 803271",
+  "Parappanangadi",
+  "Vallikkunnu",
+  "Town 627543",
+  "Town 627544",
+  "Town 627545",
+  "Town 627550",
+  "Town 627551"
+ ],
+ "cutoff": 0.48,
+ "gee_key": "/Users/karan/Desktop/sylithe/backend/gee-key.json",
+ "status": "done",
+ "step": null,
+ "created": 1797277019.426921,
+ "steps": {
+  "p1": "done",
+  "p2": "done",
+  "p2c": "done",
+  "p3a": "done",
+  "p3b": "done",
+  "p4": "done",
+  "p5": "done"
+ },
+ "times": {
+  "p1": 343.9,
+  "p2": 431.4,
+  "p2c": 563.6,
+  "p3a": 481.2,
+  "p3b": 713.3,
+  "p4": 96.8,
+  "p5": 1.2
+ },
+ "labels": {
+  "p1": "Branch A \u00b7 DW rule",
+  "p2": "Branch B \u00b7 infill rule",
+  "p2c": "Branch C \u00b7 bare \u2192 building (test)",
+  "p3a": "Branch A \u00b7 features",
+  "p3b": "Branch B \u00b7 features",
+  "p4": "Branch B \u00b7 Open Buildings 2023",
+  "p5": "L1 scoring + combine"
+ },
+ "pid": 36848,
+ "ended": 1797279650.739776
+}

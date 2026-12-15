@@ -1,0 +1,29 @@
+
+===== Branch A · DW rule =====
+{'village_code': 628229, 'village': 'Ambalappuzha', 'patches': 11, 's1_base_lt_030': 9357, 's2_rise': 562, 's3_feb': 539, 's4_persist': 419, 's5_trees_fall': 407, 's6_patch_ge4': 396, 'drift_1': -0.045, 'drift_2': -0.181, 'drift_3': -0.006, 'drift_all': -0.061, 'drift_tree': 0.014}
+Branch A patches: 11
+
+===== Branch B · infill rule =====
+{'village_code': 628229, 'village': 'Ambalappuzha', 'candidates': 326, 'selected': 74}
+Branch B candidates 326 selected 74
+
+===== Branch A · features =====
+features 0 / 11
+dw patches 11 feature rows 11
+
+===== Branch B · features =====
+features 60 / 74
+features 0 / 74
+infill patches 74 feature rows 74
+
+===== Branch B · Open Buildings 2023 =====
+open buildings 0 / 74
+existing-building flags: 27 of 74
+
+===== L1 scoring + combine =====
+final_class
+NEW_INFILL    47
+REPAINT       27
+DROPPED        9
+NEW_OPEN       2
+cut-off 0.4 | villages 1 | new total 49

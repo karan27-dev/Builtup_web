@@ -1,0 +1,30 @@
+
+===== Branch A · DW rule =====
+{'village_code': 628227, 'village': 'Aryad South  (Part)', 'patches': 9, 's1_base_lt_030': 4716, 's2_rise': 225, 's3_feb': 102, 's4_persist': 97, 's5_trees_fall': 97, 's6_patch_ge4': 93, 'drift_1': -0.115, 'drift_2': -0.068, 'drift_3': -0.025, 'drift_all': -0.076, 'drift_tree': 0.014}
+Branch A patches: 9
+
+===== Branch B · infill rule =====
+{'village_code': 628227, 'village': 'Aryad South  (Part)', 'candidates': 846, 'selected': 146}
+Branch B candidates 846 selected 146
+
+===== Branch A · features =====
+features 0 / 9
+dw patches 9 feature rows 9
+
+===== Branch B · features =====
+features 60 / 146
+features 0 / 146
+features 120 / 146
+infill patches 146 feature rows 146
+
+===== Branch B · Open Buildings 2023 =====
+open buildings 0 / 146
+existing-building flags: 57 of 146
+
+===== L1 scoring + combine =====
+final_class
+NEW_INFILL    89
+REPAINT       57
+DROPPED        6
+NEW_OPEN       3
+cut-off 0.4 | villages 1 | new total 92

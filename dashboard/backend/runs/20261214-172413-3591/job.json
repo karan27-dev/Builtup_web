@@ -1,0 +1,58 @@
+{
+ "id": "20261214-172413-3591",
+ "codes": [
+  627894,
+  627822,
+  627823,
+  627738,
+  627898,
+  627899,
+  627893,
+  627906,
+  627812
+ ],
+ "names": [
+  "Anandapuram",
+  "Chazhoor",
+  "Inchamudi",
+  "Kanipayyur (Part)",
+  "Kodakara",
+  "Mattathur",
+  "Nellayi",
+  "Thazhekkad",
+  "Velappaya"
+ ],
+ "cutoff": 0.5,
+ "status": "done",
+ "step": null,
+ "created": 1797249253.10727,
+ "steps": {
+  "p1": "done",
+  "p2": "done",
+  "p2c": "done",
+  "p3a": "done",
+  "p3b": "done",
+  "p4": "done",
+  "p5": "done"
+ },
+ "times": {
+  "p1": 169.5,
+  "p2": 334.5,
+  "p2c": 238.7,
+  "p3a": 183.8,
+  "p3b": 196.7,
+  "p4": 32.5,
+  "p5": 0.7
+ },
+ "labels": {
+  "p1": "Branch A \u00b7 DW rule",
+  "p2": "Branch B \u00b7 infill rule",
+  "p2c": "Branch C \u00b7 bare \u2192 building (test)",
+  "p3a": "Branch A \u00b7 features",
+  "p3b": "Branch B \u00b7 features",
+  "p4": "Branch B \u00b7 Open Buildings 2023",
+  "p5": "L1 scoring + combine"
+ },
+ "pid": 86407,
+ "ended": 1797250409.6120892
+}

@@ -1,0 +1,39 @@
+{
+ "id": "20261214-122110-96fd",
+ "codes": [
+  627964
+ ],
+ "names": [
+  "Parakkadavu"
+ ],
+ "cutoff": 0.5,
+ "status": "done",
+ "step": null,
+ "created": 1797231070.825482,
+ "steps": {
+  "p1": "done",
+  "p2": "done",
+  "p3a": "done",
+  "p3b": "done",
+  "p4": "done",
+  "p5": "done"
+ },
+ "times": {
+  "p1": 21.3,
+  "p2": 33.1,
+  "p3a": 108.2,
+  "p3b": 100.8,
+  "p4": 13.4,
+  "p5": 1.0
+ },
+ "labels": {
+  "p1": "Branch A \u00b7 DW rule",
+  "p2": "Branch B \u00b7 infill rule",
+  "p3a": "Branch A \u00b7 features",
+  "p3b": "Branch B \u00b7 features",
+  "p4": "Branch B \u00b7 Open Buildings 2023",
+  "p5": "L1 scoring + combine"
+ },
+ "pid": 41834,
+ "ended": 1797231348.679944
+}

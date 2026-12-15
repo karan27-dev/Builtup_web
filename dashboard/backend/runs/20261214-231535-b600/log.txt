@@ -1,0 +1,92 @@
+
+===== Branch A · DW rule =====
+{'village_code': 628210, 'village': 'Kadakkarappally', 'patches': 23, 's1_base_lt_030': 38472, 's2_rise': 1125, 's3_feb': 563, 's4_persist': 442, 's5_trees_fall': 429, 's6_patch_ge4': 410, 'drift_1': -0.029, 'drift_2': -0.236, 'drift_3': 0.041, 'drift_all': -0.064, 'drift_tree': 0.053}
+{'village_code': 628212, 'village': 'Cherthala South (Part)', 'patches': 59, 's1_base_lt_030': 36776, 's2_rise': 6688, 's3_feb': 3028, 's4_persist': 2096, 's5_trees_fall': 2015, 's6_patch_ge4': 1990, 'drift_1': -0.092, 'drift_2': -0.186, 'drift_3': 0.037, 'drift_all': -0.1, 'drift_tree': 0.057}
+{'village_code': 628273, 'village': 'Puliyoor(Part)', 'patches': 21, 's1_base_lt_030': 56864, 's2_rise': 740, 's3_feb': 329, 's4_persist': 323, 's5_trees_fall': 321, 's6_patch_ge4': 304, 'drift_1': 0.002, 'drift_2': -0.029, 'drift_3': 0.025, 'drift_all': -0.002, 'drift_tree': 0.01}
+{'village_code': 628213, 'village': 'Mararikkulam North', 'patches': 87, 's1_base_lt_030': 38016, 's2_rise': 7297, 's3_feb': 4133, 's4_persist': 3269, 's5_trees_fall': 3243, 's6_patch_ge4': 3208, 'drift_1': -0.115, 'drift_2': -0.146, 'drift_3': -0.004, 'drift_all': -0.1, 'drift_tree': 0.051}
+{'village_code': 628267, 'village': 'Ennakkad', 'patches': 21, 's1_base_lt_030': 69868, 's2_rise': 945, 's3_feb': 456, 's4_persist': 450, 's5_trees_fall': 431, 's6_patch_ge4': 424, 'drift_1': -0.002, 'drift_2': -0.041, 'drift_3': 0.049, 'drift_all': -0.006, 'drift_tree': 0.014}
+{'village_code': 628211, 'village': 'Cherthala North (Part)', 'patches': 13, 's1_base_lt_030': 16896, 's2_rise': 1407, 's3_feb': 798, 's4_persist': 471, 's5_trees_fall': 457, 's6_patch_ge4': 441, 'drift_1': -0.041, 'drift_2': -0.221, 'drift_3': 0.029, 'drift_all': -0.103, 'drift_tree': 0.072}
+{'village_code': 628277, 'village': 'town 628277', 'patches': 17, 's1_base_lt_030': 73662, 's2_rise': 789, 's3_feb': 340, 's4_persist': 338, 's5_trees_fall': 338, 's6_patch_ge4': 333, 'drift_1': -0.002, 'drift_2': -0.006, 'drift_3': 0.01, 'drift_all': -0.002, 'drift_tree': 0.006}
+{'village_code': 628207, 'village': 'Panavally', 'patches': 19, 's1_base_lt_030': 45799, 's2_rise': 1089, 's3_feb': 737, 's4_persist': 339, 's5_trees_fall': 304, 's6_patch_ge4': 295, 'drift_1': -0.072, 'drift_2': -0.15, 'drift_3': -0.006, 'drift_all': -0.115, 'drift_tree': 0.072}
+{'village_code': 628268, 'village': 'Pandanad (Part)', 'patches': 26, 's1_base_lt_030': 71045, 's2_rise': 945, 's3_feb': 373, 's4_persist': 368, 's5_trees_fall': 368, 's6_patch_ge4': 351, 'drift_1': 0.002, 'drift_2': -0.014, 'drift_3': 0.041, 'drift_all': -0.002, 'drift_tree': 0.002}
+{'village_code': 628275, 'village': 'Venmony', 'patches': 80, 's1_base_lt_030': 110375, 's2_rise': 3234, 's3_feb': 2031, 's4_persist': 1999, 's5_trees_fall': 1994, 's6_patch_ge4': 1973, 'drift_1': 0.006, 'drift_2': -0.01, 'drift_3': 0.041, 'drift_all': 0.002, 'drift_tree': -0.012}
+{'village_code': 628269, 'village': 'Thiruvanvandoor', 'patches': 15, 's1_base_lt_030': 46761, 's2_rise': 599, 's3_feb': 286, 's4_persist': 282, 's5_trees_fall': 276, 's6_patch_ge4': 268, 'drift_1': 0.002, 'drift_2': -0.025, 'drift_3': 0.033, 'drift_all': -0.002, 'drift_tree': 0.002}
+{'village_code': 628276, 'village': 'town 628276', 'patches': 16, 's1_base_lt_030': 23846, 's2_rise': 465, 's3_feb': 392, 's4_persist': 375, 's5_trees_fall': 375, 's6_patch_ge4': 368, 'drift_1': -0.006, 'drift_2': -0.088, 'drift_3': 0.041, 'drift_all': -0.021, 'drift_tree': 0.014}
+Branch A patches: 397
+
+===== Branch B · infill rule =====
+{'village_code': 628210, 'village': 'Kadakkarappally', 'candidates': 438, 'selected': 27}
+{'village_code': 628212, 'village': 'Cherthala South (Part)', 'candidates': 468, 'selected': 30}
+{'village_code': 628273, 'village': 'Puliyoor(Part)', 'candidates': 542, 'selected': 31}
+{'village_code': 628213, 'village': 'Mararikkulam North', 'candidates': 750, 'selected': 29}
+{'village_code': 628267, 'village': 'Ennakkad', 'candidates': 573, 'selected': 27}
+{'village_code': 628211, 'village': 'Cherthala North (Part)', 'candidates': 236, 'selected': 11}
+{'village_code': 628277, 'village': 'town 628277', 'candidates': 335, 'selected': 27}
+{'village_code': 628207, 'village': 'Panavally', 'candidates': 475, 'selected': 34}
+{'village_code': 628268, 'village': 'Pandanad (Part)', 'candidates': 503, 'selected': 20}
+{'village_code': 628275, 'village': 'Venmony', 'candidates': 755, 'selected': 69}
+{'village_code': 628269, 'village': 'Thiruvanvandoor', 'candidates': 370, 'selected': 34}
+{'village_code': 628276, 'village': 'town 628276', 'candidates': 483, 'selected': 53}
+Branch B candidates 5928 selected 392
+
+===== Branch C · bare → building (test) =====
+{'village_code': 628210, 'village': 'Kadakkarappally', 'candidates': 26, 'selected': 6}
+{'village_code': 628212, 'village': 'Cherthala South (Part)', 'candidates': 40, 'selected': 8}
+{'village_code': 628273, 'village': 'Puliyoor(Part)', 'candidates': 23, 'selected': 7}
+{'village_code': 628213, 'village': 'Mararikkulam North', 'candidates': 69, 'selected': 14}
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+{'village_code': 628267, 'village': 'Ennakkad', 'candidates': 18, 'selected': 5}
+{'village_code': 628211, 'village': 'Cherthala North (Part)', 'candidates': 20, 'selected': 5}
+{'village_code': 628277, 'village': 'town 628277', 'candidates': 23, 'selected': 1}
+{'village_code': 628207, 'village': 'Panavally', 'candidates': 56, 'selected': 5}
+{'village_code': 628268, 'village': 'Pandanad (Part)', 'candidates': 12, 'selected': 2}
+{'village_code': 628275, 'village': 'Venmony', 'candidates': 42, 'selected': 10}
+{'village_code': 628269, 'village': 'Thiruvanvandoor', 'candidates': 23, 'selected': 7}
+{'village_code': 628276, 'village': 'town 628276', 'candidates': 29, 'selected': 4}
+Branch C candidates 381 selected 285
+
+===== Branch A · features =====
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+features 180 / 397
+features 60 / 397
+features 240 / 397
+features 360 / 397
+features 0 / 397
+features 300 / 397
+features 120 / 397
+dw patches 397 feature rows 397
+
+===== Branch B · features =====
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+features 180 / 392
+features 120 / 392
+features 0 / 392
+features 300 / 392
+features 240 / 392
+features 360 / 392
+features 60 / 392
+infill patches 392 feature rows 392
+
+===== Branch B · Open Buildings 2023 =====
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+open buildings 0 / 392
+open buildings 200 / 392
+existing-building flags: 96 of 392
+
+===== L1 scoring + combine =====
+final_class
+DROPPED       309
+NEW_INFILL    296
+REPAINT        96
+NEW_OPEN       88
+cut-off 0.48 | villages 12 | new total 384

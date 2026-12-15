@@ -1,0 +1,65 @@
+{
+ "id": "20261215-010659-3637",
+ "codes": [
+  627097,
+  627090,
+  627096,
+  627092,
+  627100,
+  627066,
+  627095,
+  627121,
+  627122,
+  627123,
+  627124,
+  627125
+ ],
+ "names": [
+  "Arikady",
+  "Bela",
+  "Bombrana",
+  "Edanad",
+  "Kalnad",
+  "Moodambail",
+  "Ujarulvar",
+  "Town 627121",
+  "Town 627122",
+  "Town 627123",
+  "Town 627124",
+  "Town 627125"
+ ],
+ "cutoff": 0.48,
+ "gee_key": "/Users/karan/Desktop/sylithe/backend/syltihe-842dde9b2636.json",
+ "status": "done",
+ "step": null,
+ "created": 1797277019.317796,
+ "steps": {
+  "p1": "done",
+  "p2": "done",
+  "p2c": "done",
+  "p3a": "done",
+  "p3b": "done",
+  "p4": "done",
+  "p5": "done"
+ },
+ "times": {
+  "p1": 268.7,
+  "p2": 331.0,
+  "p2c": 351.7,
+  "p3a": 119.8,
+  "p3b": 78.0,
+  "p4": 21.7,
+  "p5": 1.6
+ },
+ "labels": {
+  "p1": "Branch A \u00b7 DW rule",
+  "p2": "Branch B \u00b7 infill rule",
+  "p2c": "Branch C \u00b7 bare \u2192 building (test)",
+  "p3a": "Branch A \u00b7 features",
+  "p3b": "Branch B \u00b7 features",
+  "p4": "Branch B \u00b7 Open Buildings 2023",
+  "p5": "L1 scoring + combine"
+ },
+ "pid": 24542,
+ "ended": 1797278191.727333
+}

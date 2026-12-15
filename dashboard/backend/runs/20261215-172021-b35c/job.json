@@ -1,0 +1,47 @@
+{
+ "id": "20261215-172021-b35c",
+ "codes": [
+  627063,
+  627153,
+  627058
+ ],
+ "names": [
+  "Talikala",
+  "Ambalathara",
+  "Vorkady"
+ ],
+ "cutoff": 0.48,
+ "gee_key": "/Users/karan/Desktop/sylithe/backend/syltihe-842dde9b2636.json",
+ "status": "done",
+ "step": null,
+ "created": 1797335421.886837,
+ "steps": {
+  "p1": "done",
+  "p2": "done",
+  "p2c": "done",
+  "p3a": "done",
+  "p3b": "done",
+  "p4": "done",
+  "p5": "done"
+ },
+ "times": {
+  "p1": 183.7,
+  "p2": 85.8,
+  "p2c": 77.7,
+  "p3a": 99.8,
+  "p3b": 47.7,
+  "p4": 7.3,
+  "p5": 1.1
+ },
+ "labels": {
+  "p1": "Branch A \u00b7 DW rule",
+  "p2": "Branch B \u00b7 infill rule",
+  "p2c": "Branch C \u00b7 bare \u2192 building (test)",
+  "p3a": "Branch A \u00b7 features",
+  "p3b": "Branch B \u00b7 features",
+  "p4": "Branch B \u00b7 Open Buildings 2023",
+  "p5": "L1 scoring + combine"
+ },
+ "pid": 90226,
+ "ended": 1797335925.022638
+}

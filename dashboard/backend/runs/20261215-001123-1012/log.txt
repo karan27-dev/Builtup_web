@@ -1,0 +1,8 @@
+
+===== Branch A · DW rule =====
+{'village_code': 628291, 'village': 'town 628291', 'patches': 44, 's1_base_lt_030': 52505, 's2_rise': 1492, 's3_feb': 916, 's4_persist': 821, 's5_trees_fall': 820, 's6_patch_ge4': 807, 'drift_1': -0.002, 'drift_2': -0.057, 'drift_3': 0.057, 'drift_all': -0.01, 'drift_tree': 0.01}
+{'village_code': 628279, 'village': 'Vettiyar', 'patches': 48, 's1_base_lt_030': 64757, 's2_rise': 2164, 's3_feb': 1175, 's4_persist': 1122, 's5_trees_fall': 1122, 's6_patch_ge4': 1099, 'drift_1': 0.002, 'drift_2': -0.022, 'drift_3': 0.033, 'drift_all': -0.002, 'drift_tree': 0.002}
+{'village_code': 628286, 'village': 'Vallikunnam', 'patches': 72, 's1_base_lt_030': 82011, 's2_rise': 3797, 's3_feb': 2213, 's4_persist': 2086, 's5_trees_fall': 2070, 's6_patch_ge4': 2059, 'drift_1': -0.002, 'drift_2': -0.064, 'drift_3': 0.1, 'drift_all': -0.002, 'drift_tree': -0.006}
+{'village_code': 628280, 'village': 'Thekkekara (Part)', 'patches': 88, 's1_base_lt_030': 73072, 's2_rise': 3526, 's3_feb': 2174, 's4_persist': 2064, 's5_trees_fall': 2055, 's6_patch_ge4': 2029, 'drift_1': 0.002, 'drift_2': -0.053, 'drift_3': 0.053, 'drift_all': -0.014, 'drift_tree': 0.004}
+{'village_code': 628287, 'village': 'town 628287', 'patches': 18, 's1_base_lt_030': 34625, 's2_rise': 545, 's3_feb': 345, 's4_persist': 342, 's5_trees_fall': 342, 's6_patch_ge4': 337, 'drift_1': -0.002, 'drift_2': -0.084, 'drift_3': 0.061, 'drift_all': -0.025, 'drift_tree': 0.022}
+{'village_code': 628278, 'village': 'Thriperumthura', 'patches': 5, 's1_base_lt_030': 108934, 's2_rise': 251, 's3_feb': 66, 's4_persist': 66, 's5_trees_fall': 57, 's6_patch_ge4': 53, 'drift_1': -0.002, 'drift_2': -0.002, 'drift_3': 0.014, 'drift_all': -0.002, 'drift_tree': 0.014}

@@ -1,0 +1,41 @@
+
+===== Branch A · DW rule =====
+{'village_code': 627068, 'village': 'Majibail', 'patches': 9, 's1_base_lt_030': 29510, 's2_rise': 558, 's3_feb': 527, 's4_persist': 446, 's5_trees_fall': 432, 's6_patch_ge4': 428, 'drift_1': -0.002, 'drift_2': -0.002, 'drift_3': -0.034, 'drift_all': -0.002, 'drift_tree': -0.017}
+{'village_code': 627071, 'village': 'Kodibail', 'patches': 12, 's1_base_lt_030': 15073, 's2_rise': 581, 's3_feb': 474, 's4_persist': 354, 's5_trees_fall': 340, 's6_patch_ge4': 334, 'drift_1': -0.002, 'drift_2': -0.002, 'drift_3': -0.103, 'drift_all': -0.002, 'drift_tree': -0.006}
+{'village_code': 627070, 'village': 'Mulinja', 'patches': 6, 's1_base_lt_030': 12363, 's2_rise': 408, 's3_feb': 350, 's4_persist': 281, 's5_trees_fall': 281, 's6_patch_ge4': 276, 'drift_1': -0.006, 'drift_2': -0.002, 'drift_3': 0.0, 'drift_all': -0.002, 'drift_tree': -0.018}
+{'village_code': 627098, 'village': 'Ichilampady', 'patches': 21, 's1_base_lt_030': 48700, 's2_rise': 854, 's3_feb': 828, 's4_persist': 683, 's5_trees_fall': 577, 's6_patch_ge4': 570, 'drift_1': -0.002, 'drift_2': 0.002, 'drift_3': -0.035, 'drift_all': -0.002, 'drift_tree': -0.011}
+Branch A patches: 48
+
+===== Branch B · infill rule =====
+{'village_code': 627068, 'village': 'Majibail', 'candidates': 127, 'selected': 10}
+{'village_code': 627071, 'village': 'Kodibail', 'candidates': 121, 'selected': 13}
+{'village_code': 627070, 'village': 'Mulinja', 'candidates': 116, 'selected': 12}
+{'village_code': 627098, 'village': 'Ichilampady', 'candidates': 216, 'selected': 17}
+Branch B candidates 580 selected 52
+
+===== Branch C · bare → building (test) =====
+{'village_code': 627068, 'village': 'Majibail', 'candidates': 48, 'selected': 13}
+{'village_code': 627071, 'village': 'Kodibail', 'candidates': 38, 'selected': 10}
+{'village_code': 627070, 'village': 'Mulinja', 'candidates': 26, 'selected': 5}
+{'village_code': 627098, 'village': 'Ichilampady', 'candidates': 46, 'selected': 12}
+Branch C candidates 158 selected 137
+
+===== Branch A · features =====
+features 0 / 48
+dw patches 48 feature rows 48
+
+===== Branch B · features =====
+features 0 / 52
+infill patches 52 feature rows 52
+
+===== Branch B · Open Buildings 2023 =====
+open buildings 0 / 52
+existing-building flags: 13 of 52
+
+===== L1 scoring + combine =====
+final_class
+NEW_INFILL    39
+NEW_OPEN      31
+DROPPED       17
+REPAINT       13
+cut-off 0.48 | villages 4 | new total 70

@@ -1,0 +1,30 @@
+
+===== Branch A · DW rule =====
+{'village_code': 628282, 'village': 'Chunakkara', 'patches': 65, 's1_base_lt_030': 89376, 's2_rise': 3530, 's3_feb': 1909, 's4_persist': 1849, 's5_trees_fall': 1826, 's6_patch_ge4': 1802, 'drift_1': 0.01, 'drift_2': -0.025, 'drift_3': 0.053, 'drift_all': 0.002, 'drift_tree': -0.012}
+Branch A patches: 65
+
+===== Branch B · infill rule =====
+{'village_code': 628282, 'village': 'Chunakkara', 'candidates': 761, 'selected': 74}
+Branch B candidates 761 selected 74
+
+===== Branch A · features =====
+features 60 / 65
+features 0 / 65
+dw patches 65 feature rows 65
+
+===== Branch B · features =====
+features 60 / 74
+features 0 / 74
+infill patches 74 feature rows 74
+
+===== Branch B · Open Buildings 2023 =====
+open buildings 0 / 74
+existing-building flags: 19 of 74
+
+===== L1 scoring + combine =====
+final_class
+NEW_INFILL    55
+NEW_OPEN      40
+DROPPED       25
+REPAINT       19
+cut-off 0.4 | villages 1 | new total 95

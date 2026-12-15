@@ -1,0 +1,28 @@
+
+===== Branch A · DW rule =====
+{'village_code': 628139, 'village': 'Chempu', 'patches': 6, 's1_base_lt_030': 139700, 's2_rise': 236, 's3_feb': 146, 's4_persist': 146, 's5_trees_fall': 45, 's6_patch_ge4': 42, 'drift_1': -0.006, 'drift_2': -0.01, 'drift_3': 0.001, 'drift_all': -0.006, 'drift_tree': 0.01}
+Branch A patches: 6
+
+===== Branch B · infill rule =====
+{'village_code': 628139, 'village': 'Chempu', 'candidates': 550, 'selected': 24}
+Branch B candidates 550 selected 24
+
+===== Branch A · features =====
+features 0 / 6
+dw patches 6 feature rows 6
+
+===== Branch B · features =====
+features 0 / 24
+infill patches 24 feature rows 24
+
+===== Branch B · Open Buildings 2023 =====
+open buildings 0 / 24
+existing-building flags: 6 of 24
+
+===== L1 scoring + combine =====
+final_class
+NEW_INFILL    18
+REPAINT        6
+DROPPED        4
+NEW_OPEN       2
+cut-off 0.4 | villages 1 | new total 20

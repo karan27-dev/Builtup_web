@@ -1,0 +1,38 @@
+
+===== Branch A · DW rule =====
+{'village_code': 627951, 'village': 'Kizhakkambalam', 'patches': 45, 's1_base_lt_030': 96900, 's2_rise': 1404, 's3_feb': 974, 's4_persist': 887, 's5_trees_fall': 842, 's6_patch_ge4': 827, 'drift_1': -0.002, 'drift_2': -0.01, 'drift_3': -0.002, 'drift_all': -0.01, 'drift_tree': 0.014}
+{'village_code': 628282, 'village': 'Chunakkara', 'patches': 65, 's1_base_lt_030': 89376, 's2_rise': 3530, 's3_feb': 1909, 's4_persist': 1849, 's5_trees_fall': 1826, 's6_patch_ge4': 1802, 'drift_1': 0.01, 'drift_2': -0.025, 'drift_3': 0.053, 'drift_all': 0.002, 'drift_tree': -0.012}
+Branch A patches: 110
+
+===== Branch B · infill rule =====
+{'village_code': 627951, 'village': 'Kizhakkambalam', 'candidates': 714, 'selected': 65}
+{'village_code': 628282, 'village': 'Chunakkara', 'candidates': 761, 'selected': 74}
+Branch B candidates 1475 selected 139
+
+===== Branch C · bare → building (test) =====
+{'village_code': 627951, 'village': 'Kizhakkambalam', 'candidates': 131, 'selected': 44}
+{'village_code': 628282, 'village': 'Chunakkara', 'candidates': 58, 'selected': 7}
+Branch C candidates 189 selected 150
+
+===== Branch A · features =====
+features 0 / 110
+features 60 / 110
+dw patches 110 feature rows 110
+
+===== Branch B · features =====
+features 120 / 139
+features 60 / 139
+features 0 / 139
+infill patches 139 feature rows 139
+
+===== Branch B · Open Buildings 2023 =====
+open buildings 0 / 139
+existing-building flags: 32 of 139
+
+===== L1 scoring + combine =====
+final_class
+NEW_INFILL    107
+DROPPED        60
+NEW_OPEN       50
+REPAINT        32
+cut-off 0.48 | villages 2 | new total 157

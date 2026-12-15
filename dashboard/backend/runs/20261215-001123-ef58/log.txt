@@ -1,0 +1,13 @@
+
+===== Branch A · DW rule =====
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+{'village_code': 628244, 'village': 'Champakkulam', 'patches': 5, 's1_base_lt_030': 191797, 's2_rise': 465, 's3_feb': 210, 's4_persist': 210, 's5_trees_fall': 91, 's6_patch_ge4': 90, 'drift_1': -0.006, 'drift_2': -0.006, 'drift_3': 0.002, 'drift_all': -0.002, 'drift_tree': 0.014}
+{'village_code': 628258, 'village': 'town 628258', 'patches': 15, 's1_base_lt_030': 28740, 's2_rise': 721, 's3_feb': 500, 's4_persist': 414, 's5_trees_fall': 414, 's6_patch_ge4': 410, 'drift_1': -0.018, 'drift_2': -0.068, 'drift_3': 0.045, 'drift_all': -0.029, 'drift_tree': 0.029}
+{'village_code': 628265, 'village': 'town 628265', 'patches': 11, 's1_base_lt_030': 65924, 's2_rise': 514, 's3_feb': 369, 's4_persist': 336, 's5_trees_fall': 324, 's6_patch_ge4': 321, 'drift_1': -0.001, 'drift_2': -0.068, 'drift_3': 0.084, 'drift_all': -0.001, 'drift_tree': 0.001}
+{'village_code': 628260, 'village': 'town 628260', 'patches': 14, 's1_base_lt_030': 45300, 's2_rise': 554, 's3_feb': 304, 's4_persist': 289, 's5_trees_fall': 289, 's6_patch_ge4': 276, 'drift_1': -0.006, 'drift_2': -0.08, 'drift_3': 0.06, 'drift_all': -0.021, 'drift_tree': 0.022}
+{'village_code': 803300, 'village': 'town 803300', 'patches': 14, 's1_base_lt_030': 13517, 's2_rise': 431, 's3_feb': 370, 's4_persist': 351, 's5_trees_fall': 341, 's6_patch_ge4': 335, 'drift_1': 0.002, 'drift_2': -0.084, 'drift_3': 0.076, 'drift_all': -0.014, 'drift_tree': 0.01}
+{'village_code': 628247, 'village': 'Edathua', 'patches': 14, 's1_base_lt_030': 223866, 's2_rise': 948, 's3_feb': 256, 's4_persist': 239, 's5_trees_fall': 207, 's6_patch_ge4': 205, 'drift_1': -0.002, 'drift_2': -0.002, 'drift_3': 0.002, 'drift_all': -0.002, 'drift_tree': 0.033}
+{'village_code': 628261, 'village': 'town 628261', 'patches': 16, 's1_base_lt_030': 26505, 's2_rise': 399, 's3_feb': 302, 's4_persist': 286, 's5_trees_fall': 286, 's6_patch_ge4': 278, 'drift_1': -0.006, 'drift_2': -0.084, 'drift_3': 0.1, 'drift_all': -0.029, 'drift_tree': 0.021}

@@ -1,0 +1,65 @@
+{
+ "id": "20261215-010659-773c",
+ "codes": [
+  628168,
+  628173,
+  628176,
+  628177,
+  803296,
+  628139,
+  628151,
+  628145,
+  628147,
+  628149,
+  628146,
+  628144
+ ],
+ "names": [
+  "Veloor  (Part)",
+  "Town 628173",
+  "Town 628176",
+  "Town 628177",
+  "Town 803296",
+  "Chempu",
+  "Kallara",
+  "Kulasekharamangalam",
+  "Naduvile (Part)",
+  "Thalayazham",
+  "Vadakkemuri (Part)",
+  "Vadayar"
+ ],
+ "cutoff": 0.48,
+ "gee_key": "project:project-2485c0af-0bae-45be-b0c",
+ "status": "done",
+ "step": null,
+ "created": 1797277019.352416,
+ "steps": {
+  "p1": "done",
+  "p2": "done",
+  "p2c": "done",
+  "p3a": "done",
+  "p3b": "done",
+  "p4": "done",
+  "p5": "done"
+ },
+ "times": {
+  "p1": 271.5,
+  "p2": 352.0,
+  "p2c": 487.1,
+  "p3a": 112.0,
+  "p3b": 239.3,
+  "p4": 47.0,
+  "p5": 1.1
+ },
+ "labels": {
+  "p1": "Branch A \u00b7 DW rule",
+  "p2": "Branch B \u00b7 infill rule",
+  "p2c": "Branch C \u00b7 bare \u2192 building (test)",
+  "p3a": "Branch A \u00b7 features",
+  "p3b": "Branch B \u00b7 features",
+  "p4": "Branch B \u00b7 Open Buildings 2023",
+  "p5": "L1 scoring + combine"
+ },
+ "pid": 27335,
+ "ended": 1797278529.289369
+}

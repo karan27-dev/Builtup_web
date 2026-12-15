@@ -1,0 +1,84 @@
+
+===== Branch A · DW rule =====
+{'village_code': 628453, 'village': 'Ayiroor', 'patches': 68, 's1_base_lt_030': 71490, 's2_rise': 2463, 's3_feb': 2178, 's4_persist': 1886, 's5_trees_fall': 1823, 's6_patch_ge4': 1795, 'drift_1': 0.025, 'drift_2': -0.001, 'drift_3': 0.014, 'drift_all': 0.006, 'drift_tree': -0.003}
+{'village_code': 628292, 'village': 'Niranam', 'patches': 17, 's1_base_lt_030': 64480, 's2_rise': 576, 's3_feb': 263, 's4_persist': 263, 's5_trees_fall': 263, 's6_patch_ge4': 259, 'drift_1': -0.002, 'drift_2': -0.01, 'drift_3': 0.01, 'drift_all': -0.002, 'drift_tree': 0.014}
+{'village_code': 628293, 'village': 'Kadapra', 'patches': 43, 's1_base_lt_030': 91256, 's2_rise': 1556, 's3_feb': 963, 's4_persist': 920, 's5_trees_fall': 910, 's6_patch_ge4': 896, 'drift_1': 0.002, 'drift_2': -0.021, 'drift_3': 0.037, 'drift_all': -0.006, 'drift_tree': 0.006}
+{'village_code': 628454, 'village': 'Chemmaruthy', 'patches': 62, 's1_base_lt_030': 49637, 's2_rise': 2324, 's3_feb': 1935, 's4_persist': 1581, 's5_trees_fall': 1581, 's6_patch_ge4': 1550, 'drift_1': 0.037, 'drift_2': -0.006, 'drift_3': 0.014, 'drift_all': 0.01, 'drift_tree': -0.002}
+{'village_code': 628296, 'village': 'Kavumbhagom (Part)', 'patches': 9, 's1_base_lt_030': 56871, 's2_rise': 430, 's3_feb': 176, 's4_persist': 175, 's5_trees_fall': 175, 's6_patch_ge4': 173, 'drift_1': 0.002, 'drift_2': -0.022, 'drift_3': 0.021, 'drift_all': -0.002, 'drift_tree': 0.002}
+{'village_code': 628343, 'village': 'Pandalam', 'patches': 44, 's1_base_lt_030': 73833, 's2_rise': 1982, 's3_feb': 979, 's4_persist': 959, 's5_trees_fall': 955, 's6_patch_ge4': 942, 'drift_1': 0.002, 'drift_2': -0.014, 'drift_3': 0.033, 'drift_all': -0.002, 'drift_tree': -0.006}
+{'village_code': 628452, 'village': 'Edava', 'patches': 14, 's1_base_lt_030': 16167, 's2_rise': 473, 's3_feb': 349, 's4_persist': 322, 's5_trees_fall': 318, 's6_patch_ge4': 313, 'drift_1': 0.033, 'drift_2': -0.014, 'drift_3': 0.018, 'drift_all': 0.002, 'drift_tree': -0.002}
+{'village_code': 628294, 'village': 'Nedumpuram', 'patches': 20, 's1_base_lt_030': 44883, 's2_rise': 790, 's3_feb': 383, 's4_persist': 363, 's5_trees_fall': 362, 's6_patch_ge4': 339, 'drift_1': 0.006, 'drift_2': -0.021, 'drift_3': 0.061, 'drift_all': -0.002, 'drift_tree': -0.004}
+{'village_code': 628471, 'village': 'Kadakkavoor', 'patches': 5, 's1_base_lt_030': 20789, 's2_rise': 285, 's3_feb': 204, 's4_persist': 166, 's5_trees_fall': 166, 's6_patch_ge4': 165, 'drift_1': 0.014, 'drift_2': -0.049, 'drift_3': 0.018, 'drift_all': -0.001, 'drift_tree': 0.002}
+{'village_code': 628295, 'village': 'Peringara', 'patches': 7, 's1_base_lt_030': 74748, 's2_rise': 492, 's3_feb': 142, 's4_persist': 138, 's5_trees_fall': 113, 's6_patch_ge4': 109, 'drift_1': 0.002, 'drift_2': -0.014, 'drift_3': 0.029, 'drift_all': -0.002, 'drift_tree': 0.002}
+{'village_code': 803303, 'village': 'town 803303', 'patches': 41, 's1_base_lt_030': 58739, 's2_rise': 1348, 's3_feb': 910, 's4_persist': 878, 's5_trees_fall': 877, 's6_patch_ge4': 869, 'drift_1': 0.006, 'drift_2': -0.053, 'drift_3': 0.029, 'drift_all': -0.006, 'drift_tree': 0.002}
+{'village_code': 628472, 'village': 'Sarkara-Chirayinkeezhu', 'patches': 15, 's1_base_lt_030': 37857, 's2_rise': 919, 's3_feb': 567, 's4_persist': 540, 's5_trees_fall': 518, 's6_patch_ge4': 511, 'drift_1': 0.014, 'drift_2': -0.025, 'drift_3': 0.018, 'drift_all': -0.002, 'drift_tree': -0.002}
+Branch A patches: 345
+
+===== Branch B · infill rule =====
+{'village_code': 628453, 'village': 'Ayiroor', 'candidates': 779, 'selected': 41}
+{'village_code': 628292, 'village': 'Niranam', 'candidates': 357, 'selected': 28}
+{'village_code': 628293, 'village': 'Kadapra', 'candidates': 853, 'selected': 52}
+{'village_code': 628454, 'village': 'Chemmaruthy', 'candidates': 913, 'selected': 89}
+{'village_code': 628296, 'village': 'Kavumbhagom (Part)', 'candidates': 314, 'selected': 31}
+{'village_code': 628343, 'village': 'Pandalam', 'candidates': 791, 'selected': 67}
+{'village_code': 628452, 'village': 'Edava', 'candidates': 498, 'selected': 50}
+{'village_code': 628294, 'village': 'Nedumpuram', 'candidates': 441, 'selected': 34}
+{'village_code': 628471, 'village': 'Kadakkavoor', 'candidates': 444, 'selected': 63}
+{'village_code': 628295, 'village': 'Peringara', 'candidates': 338, 'selected': 30}
+{'village_code': 803303, 'village': 'town 803303', 'candidates': 1442, 'selected': 156}
+{'village_code': 628472, 'village': 'Sarkara-Chirayinkeezhu', 'candidates': 544, 'selected': 60}
+Branch B candidates 7714 selected 701
+
+===== Branch C · bare → building (test) =====
+{'village_code': 628453, 'village': 'Ayiroor', 'candidates': 38, 'selected': 10}
+{'village_code': 628292, 'village': 'Niranam', 'candidates': 10, 'selected': 1}
+{'village_code': 628293, 'village': 'Kadapra', 'candidates': 30, 'selected': 2}
+{'village_code': 628454, 'village': 'Chemmaruthy', 'candidates': 33, 'selected': 11}
+{'village_code': 628296, 'village': 'Kavumbhagom (Part)', 'candidates': 20, 'selected': 8}
+{'village_code': 628343, 'village': 'Pandalam', 'candidates': 64, 'selected': 14}
+{'village_code': 628452, 'village': 'Edava', 'candidates': 34, 'selected': 10}
+{'village_code': 628294, 'village': 'Nedumpuram', 'candidates': 18, 'selected': 5}
+{'village_code': 628471, 'village': 'Kadakkavoor', 'candidates': 61, 'selected': 16}
+{'village_code': 628295, 'village': 'Peringara', 'candidates': 4, 'selected': 1}
+{'village_code': 803303, 'village': 'town 803303', 'candidates': 123, 'selected': 34}
+{'village_code': 628472, 'village': 'Sarkara-Chirayinkeezhu', 'candidates': 58, 'selected': 17}
+Branch C candidates 493 selected 440
+
+===== Branch A · features =====
+features 180 / 345
+features 60 / 345
+features 0 / 345
+features 240 / 345
+features 300 / 345
+features 120 / 345
+dw patches 345 feature rows 345
+
+===== Branch B · features =====
+features 60 / 701
+features 180 / 701
+features 0 / 701
+features 120 / 701
+features 240 / 701
+features 300 / 701
+features 360 / 701
+features 420 / 701
+features 600 / 701
+features 480 / 701
+features 660 / 701
+features 540 / 701
+infill patches 701 feature rows 701
+
+===== Branch B · Open Buildings 2023 =====
+open buildings 0 / 701
+open buildings 200 / 701
+open buildings 400 / 701
+open buildings 600 / 701
+existing-building flags: 191 of 701
+
+===== L1 scoring + combine =====
+final_class
+NEW_INFILL    510
+DROPPED       217
+REPAINT       191
+NEW_OPEN      128
+cut-off 0.48 | villages 12 | new total 638

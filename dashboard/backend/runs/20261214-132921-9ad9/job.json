@@ -1,0 +1,39 @@
+{
+ "id": "20261214-132921-9ad9",
+ "codes": [
+  627951
+ ],
+ "names": [
+  "Kizhakkambalam"
+ ],
+ "cutoff": 0.47,
+ "status": "done",
+ "step": null,
+ "created": 1797235161.2425869,
+ "steps": {
+  "p1": "done",
+  "p2": "done",
+  "p3a": "done",
+  "p3b": "done",
+  "p4": "done",
+  "p5": "done"
+ },
+ "times": {
+  "p1": 22.5,
+  "p2": 28.5,
+  "p3a": 116.5,
+  "p3b": 72.9,
+  "p4": 13.6,
+  "p5": 1.1
+ },
+ "labels": {
+  "p1": "Branch A \u00b7 DW rule",
+  "p2": "Branch B \u00b7 infill rule",
+  "p3a": "Branch A \u00b7 features",
+  "p3b": "Branch B \u00b7 features",
+  "p4": "Branch B \u00b7 Open Buildings 2023",
+  "p5": "L1 scoring + combine"
+ },
+ "pid": 77466,
+ "ended": 1797235416.282797
+}

@@ -1,0 +1,39 @@
+{
+ "id": "20261214-135529-e5e7",
+ "codes": [
+  628156
+ ],
+ "names": [
+  "Kaipuzha"
+ ],
+ "cutoff": 0.4,
+ "status": "done",
+ "step": null,
+ "created": 1797236729.338746,
+ "steps": {
+  "p1": "done",
+  "p2": "done",
+  "p3a": "done",
+  "p3b": "done",
+  "p4": "done",
+  "p5": "done"
+ },
+ "times": {
+  "p1": 17.9,
+  "p2": 19.9,
+  "p3a": 17.6,
+  "p3b": 59.0,
+  "p4": 8.6,
+  "p5": 0.9
+ },
+ "labels": {
+  "p1": "Branch A \u00b7 DW rule",
+  "p2": "Branch B \u00b7 infill rule",
+  "p3a": "Branch A \u00b7 features",
+  "p3b": "Branch B \u00b7 features",
+  "p4": "Branch B \u00b7 Open Buildings 2023",
+  "p5": "L1 scoring + combine"
+ },
+ "pid": 89497,
+ "ended": 1797236853.241298
+}

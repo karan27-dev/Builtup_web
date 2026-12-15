@@ -1,0 +1,28 @@
+
+===== Branch A · DW rule =====
+{'village_code': 628156, 'village': 'Kaipuzha', 'patches': 7, 's1_base_lt_030': 136199, 's2_rise': 132, 's3_feb': 98, 's4_persist': 85, 's5_trees_fall': 68, 's6_patch_ge4': 66, 'drift_1': -0.002, 'drift_2': -0.002, 'drift_3': 0.002, 'drift_all': -0.002, 'drift_tree': 0.014}
+Branch A patches: 7
+
+===== Branch B · infill rule =====
+{'village_code': 628156, 'village': 'Kaipuzha', 'candidates': 170, 'selected': 29}
+Branch B candidates 170 selected 29
+
+===== Branch A · features =====
+features 0 / 7
+dw patches 7 feature rows 7
+
+===== Branch B · features =====
+features 0 / 29
+infill patches 29 feature rows 29
+
+===== Branch B · Open Buildings 2023 =====
+open buildings 0 / 29
+existing-building flags: 6 of 29
+
+===== L1 scoring + combine =====
+final_class
+NEW_INFILL    23
+DROPPED        6
+REPAINT        6
+NEW_OPEN       1
+cut-off 0.4 | villages 1 | new total 24

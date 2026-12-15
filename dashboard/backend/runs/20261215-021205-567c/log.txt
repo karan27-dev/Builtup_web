@@ -1,0 +1,137 @@
+
+===== Branch A · DW rule =====
+{'village_code': 803267, 'village': 'town 803267', 'patches': 394, 's1_base_lt_030': 382085, 's2_rise': 37947, 's3_feb': 30635, 's4_persist': 14484, 's5_trees_fall': 14424, 's6_patch_ge4': 14275, 'drift_1': -0.057, 'drift_2': -0.027, 'drift_3': -0.012, 'drift_all': -0.043, 'drift_tree': 0.012}
+{'village_code': 628150, 'village': 'Vechoor', 'patches': 26, 's1_base_lt_030': 259019, 's2_rise': 1271, 's3_feb': 763, 's4_persist': 719, 's5_trees_fall': 719, 's6_patch_ge4': 705, 'drift_1': -0.002, 'drift_2': -0.006, 'drift_3': 0.002, 'drift_all': -0.002, 'drift_tree': -0.002}
+{'village_code': 627435, 'village': 'town 627435', 'patches': 47, 's1_base_lt_030': 43659, 's2_rise': 2490, 's3_feb': 2391, 's4_persist': 1089, 's5_trees_fall': 1075, 's6_patch_ge4': 1070, 'drift_1': -0.022, 'drift_2': 0.002, 'drift_3': -0.033, 'drift_all': -0.001, 'drift_tree': -0.001}
+{'village_code': 627436, 'village': 'town 627436', 'patches': 22, 's1_base_lt_030': 31478, 's2_rise': 1144, 's3_feb': 1021, 's4_persist': 494, 's5_trees_fall': 480, 's6_patch_ge4': 465, 'drift_1': -0.033, 'drift_2': -0.021, 'drift_3': -0.029, 'drift_all': -0.033, 'drift_tree': 0.006}
+{'village_code': 627439, 'village': 'town 627439', 'patches': 36, 's1_base_lt_030': 16150, 's2_rise': 2372, 's3_feb': 1908, 's4_persist': 1031, 's5_trees_fall': 1030, 's6_patch_ge4': 1021, 'drift_1': -0.08, 'drift_2': -0.001, 'drift_3': -0.017, 'drift_all': -0.025, 'drift_tree': 0.002}
+{'village_code': 627382, 'village': 'Chengottukavu', 'patches': 15, 's1_base_lt_030': 124521, 's2_rise': 2601, 's3_feb': 2595, 's4_persist': 403, 's5_trees_fall': 401, 's6_patch_ge4': 399, 'drift_1': -0.002, 'drift_2': 0.002, 'drift_3': -0.017, 'drift_all': 0.002, 'drift_tree': -0.018}
+{'village_code': 627423, 'village': 'town 627423', 'patches': 39, 's1_base_lt_030': 144366, 's2_rise': 4312, 's3_feb': 4291, 's4_persist': 834, 's5_trees_fall': 822, 's6_patch_ge4': 809, 'drift_1': -0.002, 'drift_2': 0.002, 'drift_3': -0.002, 'drift_all': 0.001, 'drift_tree': -0.018}
+{'village_code': 627437, 'village': 'town 627437', 'patches': 28, 's1_base_lt_030': 30623, 's2_rise': 1163, 's3_feb': 1024, 's4_persist': 636, 's5_trees_fall': 636, 's6_patch_ge4': 625, 'drift_1': -0.033, 'drift_2': -0.002, 'drift_3': 0.041, 'drift_all': -0.001, 'drift_tree': -0.002}
+{'village_code': 627424, 'village': 'town 627424', 'patches': 41, 's1_base_lt_030': 106431, 's2_rise': 2944, 's3_feb': 2539, 's4_persist': 819, 's5_trees_fall': 803, 's6_patch_ge4': 784, 'drift_1': -0.001, 'drift_2': -0.002, 'drift_3': -0.064, 'drift_all': -0.01, 'drift_tree': 0.002}
+{'village_code': 627438, 'village': 'town 627438', 'patches': 30, 's1_base_lt_030': 35911, 's2_rise': 3141, 's3_feb': 1994, 's4_persist': 940, 's5_trees_fall': 915, 's6_patch_ge4': 903, 'drift_1': -0.01, 'drift_2': 0.033, 'drift_3': 0.014, 'drift_all': 0.001, 'drift_tree': -0.006}
+{'village_code': 628148, 'village': 'Vaikom (Part)', 'patches': 3, 's1_base_lt_030': 96233, 's2_rise': 256, 's3_feb': 39, 's4_persist': 39, 's5_trees_fall': 39, 's6_patch_ge4': 38, 'drift_1': -0.001, 'drift_2': -0.014, 'drift_3': 0.002, 'drift_all': -0.001, 'drift_tree': -0.001}
+{'village_code': 803295, 'village': 'town 803295', 'patches': 28, 's1_base_lt_030': 63807, 's2_rise': 1207, 's3_feb': 541, 's4_persist': 437, 's5_trees_fall': 431, 's6_patch_ge4': 421, 'drift_1': -0.092, 'drift_2': -0.178, 'drift_3': 0.01, 'drift_all': -0.107, 'drift_tree': 0.045}
+Branch A patches: 709
+
+===== Branch B · infill rule =====
+{'village_code': 803267, 'village': 'town 803267', 'candidates': 5976, 'selected': 916}
+{'village_code': 628150, 'village': 'Vechoor', 'candidates': 306, 'selected': 49}
+{'village_code': 627435, 'village': 'town 627435', 'candidates': 514, 'selected': 61}
+{'village_code': 627436, 'village': 'town 627436', 'candidates': 706, 'selected': 81}
+{'village_code': 627439, 'village': 'town 627439', 'candidates': 313, 'selected': 41}
+{'village_code': 627382, 'village': 'Chengottukavu', 'candidates': 529, 'selected': 25}
+{'village_code': 627423, 'village': 'town 627423', 'candidates': 514, 'selected': 33}
+{'village_code': 627437, 'village': 'town 627437', 'candidates': 510, 'selected': 73}
+{'village_code': 627424, 'village': 'town 627424', 'candidates': 804, 'selected': 113}
+{'village_code': 627438, 'village': 'town 627438', 'candidates': 312, 'selected': 22}
+{'village_code': 628148, 'village': 'Vaikom (Part)', 'candidates': 423, 'selected': 28}
+{'village_code': 803295, 'village': 'town 803295', 'candidates': 520, 'selected': 69}
+Branch B candidates 11427 selected 1511
+
+===== Branch C · bare → building (test) =====
+{'village_code': 803267, 'village': 'town 803267', 'candidates': 915, 'selected': 218}
+{'village_code': 628150, 'village': 'Vechoor', 'candidates': 179, 'selected': 6}
+{'village_code': 627435, 'village': 'town 627435', 'candidates': 70, 'selected': 8}
+{'village_code': 627436, 'village': 'town 627436', 'candidates': 82, 'selected': 16}
+{'village_code': 627439, 'village': 'town 627439', 'candidates': 37, 'selected': 10}
+{'village_code': 627382, 'village': 'Chengottukavu', 'candidates': 35, 'selected': 6}
+{'village_code': 627423, 'village': 'town 627423', 'candidates': 32, 'selected': 5}
+{'village_code': 627437, 'village': 'town 627437', 'candidates': 34, 'selected': 9}
+{'village_code': 627424, 'village': 'town 627424', 'candidates': 29, 'selected': 9}
+{'village_code': 627438, 'village': 'town 627438', 'candidates': 30, 'selected': 2}
+{'village_code': 628148, 'village': 'Vaikom (Part)', 'candidates': 4, 'selected': 0}
+{'village_code': 803295, 'village': 'town 803295', 'candidates': 33, 'selected': 4}
+Branch C candidates 1480 selected 1016
+
+===== Branch A · features =====
+features 60 / 709
+features 0 / 709
+features 120 / 709
+features 180 / 709
+features 300 / 709
+features 240 / 709
+features 360 / 709
+features 480 / 709
+features 600 / 709
+features 660 / 709
+features 540 / 709
+features 420 / 709
+dw patches 709 feature rows 709
+
+===== Branch B · features =====
+features 0 / 1511
+features 180 / 1511
+features 240 / 1511
+features 300 / 1511
+features 360 / 1511
+features 120 / 1511
+features 540 / 1511
+features 480 / 1511
+features 420 / 1511
+features 720 / 1511
+features 660 / 1511
+features 840 / 1511
+features 780 / 1511
+features 900 / 1511
+features 960 / 1511
+features 1020 / 1511
+features 1080 / 1511
+features 1140 / 1511
+features 1200 / 1511
+features 1320 / 1511
+features 1260 / 1511
+features 1380 / 1511
+features 1440 / 1511
+features 1500 / 1511
+
+===== resume p3b =====
+features 0 / 1511
+
+===== resume p3b =====
+features 0 / 1511
+features 60 / 1511
+features 180 / 1511
+features 120 / 1511
+features 240 / 1511
+features 420 / 1511
+features 300 / 1511
+features 480 / 1511
+features 540 / 1511
+features 360 / 1511
+features 660 / 1511
+features 720 / 1511
+features 600 / 1511
+features 840 / 1511
+features 900 / 1511
+features 780 / 1511
+features 960 / 1511
+features 1020 / 1511
+features 1080 / 1511
+features 1140 / 1511
+features 1200 / 1511
+features 1260 / 1511
+features 1380 / 1511
+features 1440 / 1511
+features 1320 / 1511
+features 1500 / 1511
+infill patches 1511 feature rows 1511
+
+===== resume p4 =====
+open buildings 0 / 1511
+open buildings 200 / 1511
+open buildings 400 / 1511
+open buildings 600 / 1511
+open buildings 800 / 1511
+open buildings 1000 / 1511
+open buildings 1200 / 1511
+open buildings 1400 / 1511
+existing-building flags: 496 of 1511
+
+===== resume p5 =====
+final_class
+NEW_INFILL    1015
+REPAINT        496
+DROPPED        489
+NEW_OPEN       220
+cut-off 0.48 | villages 12 | new total 1235

@@ -1,0 +1,36 @@
+
+===== Branch A · DW rule =====
+{'village_code': 628474, 'village': 'town 628474', 'patches': 38, 's1_base_lt_030': 20886, 's2_rise': 1616, 's3_feb': 985, 's4_persist': 854, 's5_trees_fall': 851, 's6_patch_ge4': 836, 'drift_1': 0.029, 'drift_2': -0.01, 'drift_3': 0.025, 'drift_all': 0.014, 'drift_tree': -0.006}
+{'village_code': 628520, 'village': 'town 628520', 'patches': 3, 's1_base_lt_030': 5901, 's2_rise': 221, 's3_feb': 105, 's4_persist': 104, 's5_trees_fall': 104, 's6_patch_ge4': 103, 'drift_1': 0.025, 'drift_2': -0.088, 'drift_3': -0.018, 'drift_all': -0.01, 'drift_tree': -0.002}
+Branch A patches: 41
+
+===== Branch B · infill rule =====
+{'village_code': 628474, 'village': 'town 628474', 'candidates': 344, 'selected': 36}
+{'village_code': 628520, 'village': 'town 628520', 'candidates': 216, 'selected': 45}
+Branch B candidates 560 selected 81
+
+===== Branch C · bare → building (test) =====
+{'village_code': 628474, 'village': 'town 628474', 'candidates': 32, 'selected': 11}
+{'village_code': 628520, 'village': 'town 628520', 'candidates': 53, 'selected': 12}
+Branch C candidates 85 selected 77
+
+===== Branch A · features =====
+features 0 / 41
+dw patches 41 feature rows 41
+
+===== Branch B · features =====
+features 60 / 81
+features 0 / 81
+infill patches 81 feature rows 81
+
+===== Branch B · Open Buildings 2023 =====
+open buildings 0 / 81
+existing-building flags: 19 of 81
+
+===== L1 scoring + combine =====
+final_class
+NEW_INFILL    62
+DROPPED       21
+NEW_OPEN      20
+REPAINT       19
+cut-off 0.48 | villages 2 | new total 82

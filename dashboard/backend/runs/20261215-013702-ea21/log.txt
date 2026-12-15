@@ -1,0 +1,154 @@
+
+===== Branch A · DW rule =====
+{'village_code': 627797, 'village': 'town 627797', 'patches': 21, 's1_base_lt_030': 13851, 's2_rise': 1159, 's3_feb': 850, 's4_persist': 613, 's5_trees_fall': 612, 's6_patch_ge4': 599, 'drift_1': -0.041, 'drift_2': 0.084, 'drift_3': -0.057, 'drift_all': 0.025, 'drift_tree': -0.037}
+{'village_code': 627792, 'village': 'town 627792', 'patches': 26, 's1_base_lt_030': 48594, 's2_rise': 1338, 's3_feb': 981, 's4_persist': 684, 's5_trees_fall': 651, 's6_patch_ge4': 636, 'drift_1': -0.037, 'drift_2': 0.064, 'drift_3': -0.018, 'drift_all': 0.002, 'drift_tree': -0.018}
+{'village_code': 627799, 'village': 'town 627799', 'patches': 15, 's1_base_lt_030': 4390, 's2_rise': 541, 's3_feb': 492, 's4_persist': 412, 's5_trees_fall': 412, 's6_patch_ge4': 410, 'drift_1': -0.072, 'drift_2': 0.018, 'drift_3': -0.022, 'drift_all': 0.006, 'drift_tree': -0.006}
+{'village_code': 627793, 'village': 'town 627793', 'patches': 15, 's1_base_lt_030': 50086, 's2_rise': 421, 's3_feb': 335, 's4_persist': 199, 's5_trees_fall': 188, 's6_patch_ge4': 181, 'drift_1': -0.002, 'drift_2': 0.002, 'drift_3': -0.002, 'drift_all': 0.002, 'drift_tree': 0.002}
+{'village_code': 627800, 'village': 'town 627800', 'patches': 15, 's1_base_lt_030': 6820, 's2_rise': 407, 's3_feb': 322, 's4_persist': 257, 's5_trees_fall': 257, 's6_patch_ge4': 253, 'drift_1': -0.061, 'drift_2': 0.041, 'drift_3': -0.006, 'drift_all': 0.021, 'drift_tree': -0.022}
+{'village_code': 627798, 'village': 'town 627798', 'patches': 24, 's1_base_lt_030': 13921, 's2_rise': 1668, 's3_feb': 1539, 's4_persist': 1137, 's5_trees_fall': 1137, 's6_patch_ge4': 1129, 'drift_1': 0.006, 'drift_2': 0.045, 'drift_3': -0.049, 'drift_all': 0.018, 'drift_tree': -0.022}
+{'village_code': 627796, 'village': 'town 627796', 'patches': 30, 's1_base_lt_030': 40266, 's2_rise': 1354, 's3_feb': 1235, 's4_persist': 910, 's5_trees_fall': 877, 's6_patch_ge4': 869, 'drift_1': -0.033, 'drift_2': 0.025, 'drift_3': 0.002, 'drift_all': 0.002, 'drift_tree': -0.01}
+{'village_code': 803312, 'village': 'town 803312', 'patches': 132, 's1_base_lt_030': 245359, 's2_rise': 18436, 's3_feb': 5412, 's4_persist': 4945, 's5_trees_fall': 4244, 's6_patch_ge4': 4195, 'drift_1': 0.012, 'drift_2': -0.019, 'drift_3': 0.004, 'drift_all': 0.002, 'drift_tree': -0.003}
+{'village_code': 627794, 'village': 'town 627794', 'patches': 32, 's1_base_lt_030': 20366, 's2_rise': 1226, 's3_feb': 983, 's4_persist': 580, 's5_trees_fall': 576, 's6_patch_ge4': 566, 'drift_1': -0.041, 'drift_2': 0.053, 'drift_3': -0.037, 'drift_all': 0.025, 'drift_tree': -0.025}
+{'village_code': 627801, 'village': 'town 627801', 'patches': 36, 's1_base_lt_030': 33932, 's2_rise': 1387, 's3_feb': 1026, 's4_persist': 920, 's5_trees_fall': 913, 's6_patch_ge4': 900, 'drift_1': -0.041, 'drift_2': 0.014, 'drift_3': 0.006, 'drift_all': 0.001, 'drift_tree': -0.001}
+{'village_code': 627795, 'village': 'town 627795', 'patches': 35, 's1_base_lt_030': 51394, 's2_rise': 1417, 's3_feb': 1301, 's4_persist': 1018, 's5_trees_fall': 977, 's6_patch_ge4': 961, 'drift_1': -0.049, 'drift_2': 0.033, 'drift_3': 0.014, 'drift_all': 0.006, 'drift_tree': -0.014}
+{'village_code': 627802, 'village': 'town 627802', 'patches': 14, 's1_base_lt_030': 15156, 's2_rise': 556, 's3_feb': 537, 's4_persist': 405, 's5_trees_fall': 402, 's6_patch_ge4': 401, 'drift_1': -0.049, 'drift_2': 0.006, 'drift_3': -0.021, 'drift_all': 0.001, 'drift_tree': -0.001}
+Branch A patches: 395
+
+===== Branch B · infill rule =====
+{'village_code': 627797, 'village': 'town 627797', 'candidates': 243, 'selected': 17}
+{'village_code': 627792, 'village': 'town 627792', 'candidates': 382, 'selected': 30}
+{'village_code': 627799, 'village': 'town 627799', 'candidates': 285, 'selected': 44}
+{'village_code': 627793, 'village': 'town 627793', 'candidates': 331, 'selected': 31}
+{'village_code': 627800, 'village': 'town 627800', 'candidates': 264, 'selected': 28}
+{'village_code': 627798, 'village': 'town 627798', 'candidates': 237, 'selected': 30}
+{'village_code': 627796, 'village': 'town 627796', 'candidates': 406, 'selected': 53}
+{'village_code': 803312, 'village': 'town 803312', 'candidates': 8815, 'selected': 2090}
+{'village_code': 627794, 'village': 'town 627794', 'candidates': 380, 'selected': 32}
+{'village_code': 627801, 'village': 'town 627801', 'candidates': 269, 'selected': 42}
+{'village_code': 627795, 'village': 'town 627795', 'candidates': 451, 'selected': 29}
+{'village_code': 627802, 'village': 'town 627802', 'candidates': 225, 'selected': 26}
+Branch B candidates 12288 selected 2452
+
+===== Branch C · bare → building (test) =====
+{'village_code': 627797, 'village': 'town 627797', 'candidates': 6, 'selected': 2}
+{'village_code': 627792, 'village': 'town 627792', 'candidates': 86, 'selected': 18}
+{'village_code': 627799, 'village': 'town 627799', 'candidates': 9, 'selected': 1}
+{'village_code': 627793, 'village': 'town 627793', 'candidates': 24, 'selected': 3}
+{'village_code': 627800, 'village': 'town 627800', 'candidates': 6, 'selected': 1}
+{'village_code': 627798, 'village': 'town 627798', 'candidates': 10, 'selected': 2}
+{'village_code': 627796, 'village': 'town 627796', 'candidates': 66, 'selected': 11}
+{'village_code': 803312, 'village': 'town 803312', 'candidates': 1593, 'selected': 685}
+{'village_code': 627794, 'village': 'town 627794', 'candidates': 9, 'selected': 2}
+{'village_code': 627801, 'village': 'town 627801', 'candidates': 44, 'selected': 15}
+{'village_code': 627795, 'village': 'town 627795', 'candidates': 98, 'selected': 18}
+{'village_code': 627802, 'village': 'town 627802', 'candidates': 6, 'selected': 1}
+Branch C candidates 1957 selected 1744
+
+===== Branch A · features =====
+features 0 / 395
+features 180 / 395
+features 60 / 395
+features 240 / 395
+features 120 / 395
+features 360 / 395
+features 300 / 395
+dw patches 395 feature rows 395
+
+===== Branch B · features =====
+features 60 / 2452
+features 180 / 2452
+features 0 / 2452
+features 120 / 2452
+features 360 / 2452
+features 240 / 2452
+features 300 / 2452
+features 420 / 2452
+features 660 / 2452
+features 600 / 2452
+features 540 / 2452
+features 780 / 2452
+features 720 / 2452
+features 840 / 2452
+features 1020 / 2452
+features 960 / 2452
+features 900 / 2452
+features 1080 / 2452
+features 1200 / 2452
+features 1140 / 2452
+features 1380 / 2452
+features 1260 / 2452
+features 1320 / 2452
+features 1500 / 2452
+features 1560 / 2452
+features 1620 / 2452
+features 1680 / 2452
+features 1740 / 2452
+features 1860 / 2452
+features 1800 / 2452
+features 1920 / 2452
+features 1980 / 2452
+features 2040 / 2452
+features 2100 / 2452
+features 2160 / 2452
+features 2220 / 2452
+features 2340 / 2452
+features 2280 / 2452
+features 2400 / 2452
+
+===== resume p3b =====
+features 60 / 2452
+features 120 / 2452
+features 180 / 2452
+
+===== resume p3b =====
+features 120 / 2452
+features 60 / 2452
+features 0 / 2452
+features 180 / 2452
+features 300 / 2452
+features 240 / 2452
+features 360 / 2452
+features 480 / 2452
+features 420 / 2452
+features 600 / 2452
+features 660 / 2452
+features 540 / 2452
+features 720 / 2452
+features 840 / 2452
+features 960 / 2452
+features 780 / 2452
+features 900 / 2452
+features 1020 / 2452
+features 1140 / 2452
+features 1080 / 2452
+features 1200 / 2452
+features 1260 / 2452
+features 1320 / 2452
+features 1380 / 2452
+features 1500 / 2452
+features 1440 / 2452
+features 1680 / 2452
+features 1620 / 2452
+features 1560 / 2452
+features 1740 / 2452
+features 1800 / 2452
+open buildings 0 / 2452
+open buildings 200 / 2452
+open buildings 400 / 2452
+open buildings 600 / 2452
+open buildings 800 / 2452
+open buildings 1000 / 2452
+open buildings 1200 / 2452
+open buildings 1400 / 2452
+open buildings 1600 / 2452
+open buildings 1800 / 2452
+open buildings 2000 / 2452
+open buildings 2200 / 2452
+open buildings 2400 / 2452
+existing-building flags: 861 of 2452
+final_class
+NEW_INFILL    1591
+REPAINT        861
+DROPPED        240
+NEW_OPEN       155
+cut-off 0.5 | villages 12 | new total 1746

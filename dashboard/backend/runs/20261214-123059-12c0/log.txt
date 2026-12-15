@@ -1,0 +1,28 @@
+
+===== Branch A · DW rule =====
+{'village_code': 628272, 'village': 'Ala (Part)', 'patches': 45, 's1_base_lt_030': 56075, 's2_rise': 2243, 's3_feb': 993, 's4_persist': 966, 's5_trees_fall': 925, 's6_patch_ge4': 911, 'drift_1': 0.01, 'drift_2': -0.041, 'drift_3': 0.06, 'drift_all': -0.002, 'drift_tree': 0.004}
+Branch A patches: 45
+
+===== Branch B · infill rule =====
+{'village_code': 628272, 'village': 'Ala (Part)', 'candidates': 524, 'selected': 30}
+Branch B candidates 524 selected 30
+
+===== Branch A · features =====
+features 0 / 45
+dw patches 45 feature rows 45
+
+===== Branch B · features =====
+features 0 / 30
+infill patches 30 feature rows 30
+
+===== Branch B · Open Buildings 2023 =====
+open buildings 0 / 30
+existing-building flags: 7 of 30
+
+===== L1 scoring + combine =====
+final_class
+DROPPED       24
+NEW_INFILL    23
+NEW_OPEN      21
+REPAINT        7
+cut-off 0.5 | villages 1 | new total 44
