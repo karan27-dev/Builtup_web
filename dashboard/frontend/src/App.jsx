@@ -131,9 +131,20 @@ export default function App() {
   const toggleVillage = async (code) => {
     const on = !selected.includes(code)
     setSelected(s => on ? [...s, code] : s.filter(c => c !== code))
-    if (on) { await ensureGeom(code); setFocus({ code, t: Date.now() }) }
+    if (on) { try { await ensureGeom(code); setFocus({ code, t: Date.now() }) } catch (e) { setErr('Zoom: ' + e.message) } }
   }
-  const focusVillage = async (code) => { await ensureGeom(code); setFocus({ code, t: Date.now() }) }
+  const focusVillage = async (code) => {
+    try { await ensureGeom(code); setFocus({ code, t: Date.now() }) } catch (e) { setErr('Zoom: ' + e.message) }
+  }
+  const focusDistrict = async (name) => {   // fly to a district and outline its villages
+    try {
+      const m = await api.villageMap()
+      const features = (kdata?.ranking || []).filter(r => r.district === name && m[r.village_code])
+        .map(r => ({ ...m[r.village_code], properties: { ...m[r.village_code].properties, name: r.name } }))
+      const fc = { type: 'FeatureCollection', features }
+      setOutline(fc); setOpenDistrict(name); setVis(v => ({ ...v, outline: true })); setFocus({ geom: fc, t: Date.now() })
+    } catch (e) { setErr('Zoom: ' + e.message) }
+  }
 
   // load existing results for whatever is selected
   const refreshResults = (codes = selected) => {
@@ -165,7 +176,7 @@ export default function App() {
   return (
     <div className="app">
       <Sidebar {...{
-        health, districts, byCode, selected, openDistrict, openDist, toggleVillage, focusVillage,
+        health, districts, byCode, selected, openDistrict, openDist, toggleVillage, focusVillage, focusDistrict,
         clear: () => setSelected([]), cutoff, setCutoff, run, job, results, vis, setVis, err, basemap, setBasemap, wb, setWb, wbName: byCode[wbCode]?.name, tiles, mode, setMode, selectCodes, krank: kdata?.names, kranking: kdata?.ranking, ksum: kdata?.summary ? { ...kdata.summary.by_terrain.All, ...kdata.summary } : null, kvis, setKvis, kblocks,
       }} />
       {mode === 'eval' && <div className="eval-wrap"><Eval {...{ results, cutoff, labels, setLabel,

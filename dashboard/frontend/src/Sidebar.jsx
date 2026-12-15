@@ -1,5 +1,5 @@
 import React, { useMemo, useState } from 'react'
-import { ChevronDown, ChevronRight, Eye, EyeOff, Search, Play, Loader2, Check, X, Crosshair, AlertTriangle, Layers, MapPin, BarChart3, Info } from 'lucide-react'
+import { ChevronDown, ChevronRight, Eye, EyeOff, Search, Play, Loader2, Check, X, Crosshair, AlertTriangle, Layers, MapPin, BarChart3, Info, Map as MapIcon } from 'lucide-react'
 import { PRED, TIERS, classOf, tierOf } from './layers.js'
 
 const Section = ({ icon: I, title, right, children, defaultOpen = true }) => {
@@ -31,7 +31,7 @@ const Row = ({ color, title, sub, value, on, onToggle, hollow = true }) => (
 
 const STEP_ORDER = ['p1', 'p2', 'p2c', 'p3a', 'p3b', 'p4', 'p5']
 
-export default function Sidebar({ health, districts, byCode, selected, openDistrict, openDist, toggleVillage, focusVillage, clear,
+export default function Sidebar({ health, districts, byCode, selected, openDistrict, openDist, toggleVillage, focusVillage, focusDistrict, clear,
   cutoff, setCutoff, run, job, results, vis, setVis, err, basemap, setBasemap, wb, setWb, wbName, tiles, mode, setMode, selectCodes, krank, kranking, ksum, kvis, setKvis, kblocks }) {
   const [q, setQ] = useState('')
   const [showTowns, setShowTowns] = useState(true)
@@ -45,6 +45,13 @@ export default function Sidebar({ health, districts, byCode, selected, openDistr
     (!ql || v.name.toLowerCase().includes(ql) || String(v.village_code).includes(ql) || (v.taluk || '').toLowerCase().includes(ql) || (v.district || '').toLowerCase().includes(ql))),
     [kranking, ql, showTowns])
   const [nShow, setNShow] = useState(150)
+  // district ranking: sum of village 300 m grids, rank 1 = most new built-up grids
+  const drank = useMemo(() => {
+    const m = {}
+    ;(kranking || []).forEach(v => { const d = m[v.district] || (m[v.district] = { name: v.district, n: 0, g: 0, b: 0, c: 0 })
+      d.n++; d.g += v.grid_village || 0; d.b += v.grid_builtup || 0; d.c += v.grid_clr || 0 })
+    return Object.values(m).sort((a, b) => b.b - a.b).map((d, i) => ({ ...d, rank: i + 1, gr: d.g ? (100 * d.b / d.g).toFixed(1) : '0.0' }))
+  }, [kranking])
   const kt = k => setKvis(v => ({ ...v, [k]: !v[k] }))
   const selR = selected.map(c => R[c]).filter(Boolean)
   const sumSel = k => selR.reduce((s, v) => s + (v[k] || 0), 0)
@@ -114,6 +121,25 @@ export default function Sidebar({ health, districts, byCode, selected, openDistr
               )
             })}
             {filtered.length > nShow && <button className="more" onClick={() => setNShow(n => n + 300)}>Show more ({(filtered.length - nShow).toLocaleString('en-IN')} left)</button>}
+            {!kranking && <div className="muted small pad">Loading ranking…</div>}
+          </div>
+        </Section>
+
+        {/* ---------------- District ranking ---------------- */}
+        <Section icon={MapIcon} title={`District ranking · ${drank.length}`} right={<span className="muted small">click to zoom</span>}>
+          <div className="rhead small muted"><span>Rank</span><span>District · villages · growth</span><span title="new built-up / CLR 300 m grids">Built-up / CLR grids</span></div>
+          <div className="vlist flat">
+            {drank.map(d => (
+              <div key={d.name} className={`vrow ${openDistrict === d.name ? 'on' : ''}`} onClick={() => focusDistrict(d.name)}>
+                <span className="vrank">#{d.rank}</span>
+                <div className="v-main">
+                  <div className="v-n">{d.name}</div>
+                  <div className="v-s">{d.n} villages · {d.g.toLocaleString('en-IN')} grids · growth {d.gr}%</div>
+                </div>
+                <span className="vgb">{d.b.toLocaleString('en-IN')}<i>/{d.c.toLocaleString('en-IN')}</i></span>
+                <button className="icon" title="Zoom to district" onClick={e => { e.stopPropagation(); focusDistrict(d.name) }}><Crosshair size={13} /></button>
+              </div>
+            ))}
             {!kranking && <div className="muted small pad">Loading ranking…</div>}
           </div>
         </Section>
