@@ -2,7 +2,7 @@ import React, { useMemo, useState } from 'react'
 import { ChevronDown, ChevronRight, Eye, EyeOff, Search, Play, Loader2, Check, X, Crosshair, AlertTriangle, Layers, MapPin, BarChart3, Info, Map as MapIcon } from 'lucide-react'
 import { PRED, TIERS, classOf, tierOf } from './layers.js'
 
-const Section = ({ icon: I, title, right, children, defaultOpen = true }) => {
+const Section = ({ icon: I, title, right, children, defaultOpen = false }) => {
   const [open, setOpen] = useState(defaultOpen)
   return (
     <div className="sec">
@@ -88,7 +88,7 @@ export default function Sidebar({ health, districts, byCode, selected, openDistr
         <div className="sub">2025 → 2026 · new built-up &amp; clear construction (CLR) · 300 m grids · all Kerala terrains</div>
         <div className="status">
           <span className={`led ${health ? (health.gee_project || health.gee_auth === 'key' ? 'ok' : 'warn') : 'bad'}`} />
-          {health ? <>GEE: <b>{health.gee_project || (health.gee_auth === 'key' ? 'service key' : 'not set')}</b></> : 'backend offline'}
+          {health ? <>GEE: <b>Builtup</b></> : 'backend offline'}
         </div>
         <div className="modes">
           <button className={mode === 'map' ? 'on' : ''} onClick={() => setMode('map')}>Map</button>
