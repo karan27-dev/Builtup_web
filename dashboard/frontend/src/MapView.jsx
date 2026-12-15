@@ -171,21 +171,6 @@ export default function MapView({ focus, geoms, selFeatures, outline, results, c
             <TileLayer key={k} pane="sentinel" url={tiles[k]} maxZoom={21} maxNativeZoom={17} />)}
         </Pane>
 
-        {vis.outline && outline && (
-          <GeoJSON key={'ol' + outline.features.length + outline.features[0]?.properties?.code}
-            data={outline}
-            style={f => ({ color: '#ffffff', weight: 0.7, opacity: 0.45, fill: true, fillOpacity: 0.0, dashArray: '2 3' })}
-            onEachFeature={(f, l) => {
-              l.bindTooltip(f.properties.name, { sticky: true, className: 'tt' })
-              l.on('click', () => toggleVillage(f.properties.code))
-            }} />
-        )}
-
-        {vis.boundary && selFeatures.map(f => (
-          <GeoJSON key={'b' + f.properties.VILLAGE_CODE} data={f} interactive={false}
-            style={{ color: '#ffffff', weight: 2.4, opacity: 1, fill: true, fillColor: '#ffffff', fillOpacity: 0.04 }} />
-        ))}
-
         <Pane name="kgrid" style={{ zIndex: 405 }}>
           {kGrid && kGrid.features.length > 0 && (
             <GeoJSON key={'kg' + kGrid.features.length + String(kvis.gridB) + String(kvis.gridC) + (kPatch?.features.length || 0)} data={kGrid}
@@ -202,7 +187,23 @@ export default function MapView({ focus, geoms, selFeatures, outline, results, c
               onEachFeature={(f, l) => l.bindPopup(kPopup(f.properties, kdata?.names), { maxWidth: 280 })} />
           )}
         </Pane>
-        <Pane name="kfocus" style={{ zIndex: 440 }}>
+        {/* white boundaries sit above the grid and patch layers so they are always visible */}
+        <Pane name="vbound" style={{ zIndex: 445 }}>
+          {vis.outline && outline && (
+            <GeoJSON key={'ol' + outline.features.length + outline.features[0]?.properties?.code}
+              data={outline}
+              style={() => ({ color: '#ffffff', weight: 1.4, opacity: 0.95, fill: false })}
+              onEachFeature={(f, l) => {
+                l.bindTooltip(f.properties.name, { sticky: true, className: 'tt' })
+                l.on('click', () => toggleVillage(f.properties.code))
+              }} />
+          )}
+          {vis.boundary && selFeatures.map(f => (
+            <GeoJSON key={'b' + f.properties.VILLAGE_CODE} data={f} interactive={false}
+              style={{ color: '#ffffff', weight: 2.6, opacity: 1, fill: false }} />
+          ))}
+        </Pane>
+        <Pane name="kfocus" style={{ zIndex: 450 }}>
           {kfocus && <GeoJSON key={'kf' + (kfocus.properties?.VILLAGE_CODE || '')} data={kfocus} interactive={false}
             style={{ color: '#ffffff', weight: 2.6, opacity: 1, fill: false }} />}
         </Pane>

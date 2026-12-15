@@ -184,7 +184,7 @@ export default function App() {
       {mode === 'kerala' && <Kerala {...{ kdata, reload: loadKerala, kvis, setKvis, kblocks, loadBlocks, close: () => setMode('map'),
         flyTo: (code) => { setKfocus(code); focusVillage(code) } }} />}
       <MapView {...{ focus, geoms, selFeatures, outline: openDistrict ? outline : null, results, cutoff, vis, basemap, byCode, toggleVillage, selected, wb, setWb, tiles,
-        kdata, kvis, kblocks, wbPoint, kfocus: mode === 'kerala' && kvis.focus ? geoms[kfocus] : null }} />
+        kdata, kvis, kblocks, wbPoint, kfocus: mode === 'kerala' && kvis.focus ? geoms[kfocus] : (focus?.code ? geoms[focus.code] || null : null) }} />
     </div>
   )
 }
