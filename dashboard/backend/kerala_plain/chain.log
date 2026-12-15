@@ -1,0 +1,55 @@
+17:20 running/done/failed: 18 0 0
+17:21 running/done/failed: 18 0 0
+17:22 running/done/failed: 18 0 0
+17:23 running/done/failed: 15 3 0
+17:24 running/done/failed: 13 5 0
+17:25 running/done/failed: 11 7 0
+17:26 running/done/failed: 10 8 0
+17:27 running/done/failed: 8 10 0
+17:28 running/done/failed: 7 11 0
+17:29 running/done/failed: 6 12 0
+17:30 running/done/failed: 5 13 0
+17:31 running/done/failed: 5 13 0
+17:32 running/done/failed: 4 14 0
+17:33 running/done/failed: 2 16 0
+17:34 running/done/failed: 2 16 0
+17:35 running/done/failed: 2 16 0
+17:36 running/done/failed: 2 16 0
+17:37 running/done/failed: 2 16 0
+17:38 running/done/failed: 2 16 0
+17:39 running/done/failed: 1 17 0
+17:40 running/done/failed: 1 17 0
+17:41 running/done/failed: 1 17 0
+17:42 running/done/failed: 1 17 0
+17:43 running/done/failed: 1 17 0
+17:44 running/done/failed: 1 17 0
+17:45 running/done/failed: 0 18 0
+RUNS FINISHED 0 18 0
+units with finished runs 67 / 67
+verifier ('20261215-171519-04e7', 'lr', True)
+verifier ('20261215-171519-10eb', 'lr', True)
+verifier ('20261215-171519-1cfb', 'lr', True)
+verifier ('20261215-171519-56ea', 'lr', True)
+verifier ('20261215-171519-67f8', 'lr', True)
+verifier ('20261215-171519-6ef6', 'lr', True)
+verifier ('20261215-171519-8ae8', 'lr', True)
+verifier ('20261215-171519-a6fc', 'lr', True)
+verifier ('20261215-171519-ac1a', 'lr', True)
+verifier ('20261215-171519-b224', 'lr', True)
+verifier ('20261215-171519-c481', 'lr', True)
+verifier ('20261215-171519-d3f0', 'lr', True)
+verifier ('20261215-171519-d58d', 'lr', True)
+verifier ('20261215-171519-dcf4', 'lr', True)
+verifier ('20261215-171519-faaf', 'lr', True)
+verifier ('20261215-172021-45ce', 'lr', True)
+verifier ('20261215-172021-b35c', 'rf', True)
+verifier ('20261215-172021-b780', 'rf', True)
+kept patches {'CLR': 892, 'NEW_BUILTUP': 1486}
+rows 67 built-up grids 1414 CLR grids 930
+Excel rows now 1539
+POST_OK
+{"map_grid_cells": 69494, "map_grid_builtup": 54833, "map_grid_clr": 18416, "blocks_builtup": 454431, "blocks_clr": 193806, "districts": {"Alappuzha": 8360, "Ernakulam": 59458, "Idukki": 42472, "Kannur": 48240, "Kasaragod": 24240, "Kollam": 54316, "Kottayam": 62363, "Kozhikode": 39336, "Malappuram": 77178, "Palakkad": 51799, "Pathanamthitta": 44293, "Thiruvananthapuram": 51933, "Thrissur": 21998, "Wayanad": 62251}}
+{"villages": 1539, "grid_village": 502930, "grid_builtup": 55829, "grid_clr": 18932, "p300_builtup": 435316, "p300_clr": 185315, "growth_pct": 11.1} Town 803312 602
+BUILD_OK
+✓ built in 2.09s
+CHAIN_DONE

@@ -1,0 +1,77 @@
+[
+ {
+  "i": 0,
+  "images": [
+   {
+    "tag": "before",
+    "file": "wb_0_before.jpg",
+    "release": 20337,
+    "capture": {
+     "date": "2023-03-13",
+     "res": 0.5,
+     "src": "Maxar"
+    }
+   },
+   {
+    "tag": "after",
+    "file": "wb_0_after.jpg",
+    "release": 10842,
+    "capture": {
+     "date": "2025-04-14",
+     "res": 0.34,
+     "src": "Vantor"
+    }
+   }
+  ],
+  "all": [
+   [
+    64776,
+    {
+     "date": "2023-03-13",
+     "res": 0.5,
+     "src": "Maxar"
+    }
+   ],
+   [
+    20337,
+    {
+     "date": "2023-03-13",
+     "res": 0.5,
+     "src": "Maxar"
+    }
+   ],
+   [
+    52304,
+    {
+     "date": "2025-04-14",
+     "res": 0.34,
+     "src": "Maxar"
+    }
+   ],
+   [
+    10842,
+    {
+     "date": "2025-04-14",
+     "res": 0.34,
+     "src": "Vantor"
+    }
+   ]
+  ]
+ },
+ {
+  "i": 1,
+  "images": []
+ },
+ {
+  "i": 2,
+  "images": []
+ },
+ {
+  "i": 3,
+  "images": []
+ },
+ {
+  "i": 4,
+  "images": []
+ }
+]

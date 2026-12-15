@@ -1,0 +1,297 @@
+Kerala New Built-up Detection: Final Methodology (No Model)
+Dec 2, 2026 · @Sneha
+Purpose and scope
+We will find new construction in Kerala's 1,018 villages that appeared between the 2025 and 2026 dry seasons. We will use simple, explainable rules and no trained AI model. The client is Asian Paints. The output is a ranked list of villages with confirmed new building sites.
+	•	Area: all 1,018 village boundaries in Kerala's 14 districts.
+	•	Unit of analysis: a 10 m × 10 m pixel for detection, a site (a group of pixels) for confirmation and a village for ranking.
+	•	Terrain: plain and hilly villages are processed with separate thresholds and ranked separately.
+	•	Approach: six satellite change signals are each tested against that pixel's normal noise from a 2021–2024 baseline. Then false positives are removed (water, coconut, crop cuts, roads), changes must persist over time, and every Tier A and B site is checked by a person on high-resolution imagery.
+	•	Target: about 95% precision on Tier A after the human check.
+	•	Outputs: a ranked village table, a map with circles on new sites and before/after images for every confirmed site.
+What changed from the earlier version
+This version adds five changes Deepti asked for on 1 Dec 2026. The rest of the earlier 18-step plan stays the same.
+Area
+Earlier version
+Final version
+Month selection
+Fixed Dec–Mar
+Chosen from district-level rainfall and cloud data, then narrowed to the months that are good in all districts
+Normal noise (z-score)
+Year-to-year change, not tied to a fixed baseline
+A fixed baseline of four dry seasons, 2021–2024
+Change period
+Dec–Mar 2025 vs Dec–Mar 2026
+Same: season 2025 (Dec 2024–Mar 2025) vs season 2026 (Dec 2025–Mar 2026)
+False positives
+Water, slopes, quarries, existing buildings, plantations
+Adds explicit water body and coconut tree removal
+Persistence
+Only after a change, using radar and greenness
+Used in both the baseline and the change period, and also on Dynamic World built-up probability: once it rises, it must not drop back to very low levels
+Time periods
+Each "season" runs from December of the previous year to March, and is labelled by the year in which it ends. For example, season 2025 = Dec 2024–Mar 2025. The final months may shrink after the rainfall check in Step 2.
+Role
+Season label
+Months
+Baseline
+2021
+Dec 2020 – Mar 2021
+Baseline
+2022
+Dec 2021 – Mar 2022
+Baseline
+2023
+Dec 2022 – Mar 2023
+Baseline
+2024
+Dec 2023 – Mar 2024
+Change: before
+2025
+Dec 2024 – Mar 2025
+Change: after
+2026
+Dec 2025 – Mar 2026
+	•	Baseline (2021–2024) tells us each pixel's normal year-to-year variation, which areas were already built and which areas change with the seasons.
+	•	Change (2025 → 2026) is where we look for new construction.
+	•	Monthly series (Dec 2020 to the latest month, now Nov 2026) is used for the persistence checks and to date each change. Radar (Sentinel-1) gives every month, including the monsoon months. Optical data (Sentinel-2, Dynamic World) gives only the months with few clouds.
+Step-by-step method
+There are 20 steps in six stages. Follow them in order. Every threshold here is a starting value. Tune it in the backtest (Step 17) and record changes in the methodology log.
+Stage A: Set-up
+	•	Village boundaries and terrain. Load the 1,018 village polygons and tag each one with its district. Use the 30 m elevation model to calculate slope. Classify each village by its median slope: plain if < 5°, hilly if ≥ 10°. Villages between 5° and 10° need a decision (see Open points). Every later threshold is set separately for plain and hilly villages.
+	•	Rainfall check per district. For each of the 14 districts and each calendar month, calculate the total monthly rainfall for 2021–2024 from CHIRPS daily rainfall. Also calculate the share of Sentinel-2 pixels that are cloud-free in that month. A month is good for a district if, in at least 3 of the 4 baseline years, rainfall is < 50 mm and at least 60% of pixels are cloud-free.
+	•	Common good months. List the good months for every district in one table. The common good months are those that are good in all 14 districts. Use only these months in every season (baseline and change), so that all villages are compared over the same months. We expect Jan–Mar to pass. December may fail in the southern districts because of north-east monsoon rain. If it does, drop December everywhere rather than using different months for different districts.
+	•	Seasonal and monthly composites. For every season (2021–2026), make a median composite using only the common good months. Also make monthly composites from Dec 2020 to the latest month: radar for every month, and optical data only for months with ≥ 60% cloud-free pixels.
+Stage B: Signals and baseline
+	•	Six change signals per 10 m pixel.
+	•	P: Dynamic World built-up probability, expected to rise
+	•	VV: radar echo, expected to rise
+	•	VV−VH: radar ratio, expected to rise
+	•	NDVI: greenness, expected to fall
+	•	BSI: bare soil, expected to rise
+	•	NDBI: built-up index, expected to rise
+For hilly villages, use terrain-corrected radar and remove radar layover and shadow pixels.
+	•	Baseline noise per pixel. For each signal, take the three year-to-year changes inside the baseline (2022−2021, 2023−2022, 2024−2023). Their standard deviation is that pixel's normal variation, σ. Three values give an unstable σ. So, set a minimum σ (the σ floor) equal to the 25th percentile of σ in the same terrain class. This stops a very quiet pixel from producing a huge z-score.
+	•	Baseline persistence: existing and unstable pixels. Use the baseline's monthly series to tag two kinds of pixel.
+	•	Already built: Dynamic World P ≥ 0.5 in at least 75% of the valid months of 2023–2024. These pixels are added to the existing-buildings mask.
+	•	Seasonally unstable: the pixel shows two or more temporary jumps in the baseline. A temporary jump is a rise in VV, P or a fall in NDVI that returns to normal within 3 months (for example, paddy flooding, crop harvest or palm frond cutting). These pixels are not removed, but they need a stricter z (> 4) in Step 9.
+Stage C: Masks (false positives removed before detection)
+	•	Masks. Remove these areas before detection.
+	•	Water bodies: JRC Global Surface Water occurrence ≥ 50%, plus pixels where Dynamic World's main class is water in most baseline months. This covers rivers, lakes, ponds and backwaters. Paddy land that floods only for some months is not masked, because houses get built there. Persistence handles it.
+	•	Coconut trees and plantations: pixels where, in every baseline year, Dynamic World's trees probability is high (≥ 0.6), NDVI is high (≥ 0.6) and VH is high. Mask only stands of ≥ 1 ha. Small homestead coconut clusters are kept, because Kerala houses often sit under coconut trees. Also mask rubber and other plantations in the same way.
+	•	Steep slopes: > 30°.
+	•	Quarries and mines: from OpenStreetMap plus a manual list.
+	•	Existing buildings: Google Open Buildings plus the "already built" pixels from Step 7.
+Stage D: Change detection
+	•	Noise test (z-score). For each signal: z = (season 2026 − season 2025) ÷ σ. Flip the sign for NDVI so that a fall counts as positive. A signal passes if z > 3 (z > 4 for seasonally unstable pixels). By chance, z > 3 happens only about 1 time in 1,000.
+	•	Vote. Count how many of the six signals pass. Keep pixels where at least 2 pass.
+	•	Sites. Join touching kept pixels into sites. Drop sites smaller than 300 m² (3 pixels), which is about one house plot.
+Stage E: Cleaning and confidence
+	•	Persistence in the change period. Use the monthly series from Apr 2024 to the latest month. All three checks must pass.
+	•	Radar: find the month of the step jump in VV. VV must stay at least 2σ above its level before the jump for 3 or more months in a row, and in at least 80% of all months after that.
+	•	Greenness: in the clear months after the jump, NDVI must not recover to its level before the jump. If it does, the change was a crop cut, a replanting or a frond cut, so reject the site.
+	•	Dynamic World: once P has risen, it must stay ≥ 0.3 in at least 80% of valid months after the rise. It must never fall below 0.2 for 2 clear months in a row. A building's built-up probability should not drop back to very low levels.
+	•	Shape. Drop long, thin sites (length ÷ width > 4 and width < 15 m), which are usually roads. Send very large regular blocks (> 1 ha) to a separate review list rather than ranking them automatically. They may be plantation clearing or a large real development.
+	•	Site score. Score = average votes × share of pixels that agree × months persisted. Cap months persisted at 6, so that early changes are not favoured just because they have had more time.
+	•	Tiers.
+	•	Tier A: radar jump that persists, plus at least 4 signals agreeing
+	•	Tier B: 3 signals agreeing, and passes persistence
+	•	Tier C: 2 signals agreeing (weak, kept only as leads)
+	•	Human confirmation. A person checks every Tier A and B site on the latest Esri Wayback image, compared with an image from before Dec 2024. They record one of: new building, under construction, not a building or unclear.
+Stage F: Validation and outputs
+	•	Backtest. Run the same steps on 2022 → 2023, where Wayback imagery gives the answer. The backtest baseline must not overlap the test years, so use seasons 2019–2021 as its baseline. If Tier A precision is below 95%, make the rules stricter (for example, z > 3.5, or 5 signals for Tier A) and run again.
+	•	Accuracy. Randomly check about 200 sites per tier and report precision with a 95% confidence interval. To measure recall, randomly choose about 100 grid cells of 500 m × 500 m. Find every new building by eye in those cells, then count how many our method found.
+	•	Dating. Date each site by the month of its radar step jump from Step 12.
+	•	Village ranking and delivery. For each village, calculate confirmed new hectares, the number of confirmed sites and recency (the share of sites dated in the last 6 months). Turn each into a percentile within its terrain group (plain with plain, hilly with hilly) and average the three. Deliver the ranked table, a map with circles on confirmed sites (in the style of Karan's sample images) and before/after images for every confirmed site.
+Starting thresholds
+These are the starting values. The backtest may change them, and plain and hilly villages can end up with different values.
+Step
+Parameter
+Starting value
+Tune if
+1
+Plain / hilly slope
+< 5° / ≥ 10°
+Too many villages fall in the 5–10° gap
+2
+Good month: rainfall
+< 50 mm in ≥ 3 of 4 years
+Too few or too many months pass
+2
+Good month: cloud-free share
+≥ 60%
+Same as above
+6
+σ floor
+25th percentile of σ in the terrain class
+Too many false alarms in quiet areas
+7
+Already built
+P ≥ 0.5 in ≥ 75% of months in 2023–2024
+Known buildings are still being detected
+8
+Water mask
+JRC occurrence ≥ 50%
+Ponds or backwaters are still being detected
+8
+Coconut and plantation mask
+Trees probability ≥ 0.6, NDVI ≥ 0.6, stand ≥ 1 ha
+Homestead houses are lost, or palm false alarms stay
+9
+z-score
+> 3 (> 4 for unstable pixels)
+Tier A precision < 95% → 3.5
+10
+Minimum votes
+2 of 6
+
+11
+Minimum site size
+300 m²
+
+12
+Radar persistence
+≥ 3 months in a row, ≥ 80% of months after
+Crop cuts are still getting through
+12
+Dynamic World floor
+P ≥ 0.3 in ≥ 80% of months; never < 0.2 for 2 months in a row
+
+13
+Road shape
+Length ÷ width > 4 and width < 15 m
+
+13
+Large block
+> 1 ha goes to review
+
+15
+Tier A signals
+Radar + ≥ 4
+Tier A precision < 95% → 5
+Data sources
+All sources are free, and all except Esri Wayback can be used in Google Earth Engine. The IDs are the usual Earth Engine IDs. Check them when the scripts are written.
+Data
+Use
+Earth Engine ID
+Village boundaries (1,018)
+Units for analysis and ranking
+Project shapefile
+District boundaries (14)
+Rainfall check
+Project shapefile
+Copernicus DEM 30 m
+Slope, terrain class, steep-slope mask
+COPERNICUS/DEM/GLO30
+CHIRPS daily rainfall
+Good months per district
+UCSB-CHG/CHIRPS/DAILY
+Sentinel-1 radar
+VV, VH, persistence, dating
+COPERNICUS/S1_GRD
+Sentinel-2 surface reflectance
+NDVI, BSI, NDBI
+COPERNICUS/S2_SR_HARMONIZED
+Cloud Score+
+Cloud-free share, cloud masking
+GOOGLE/CLOUD_SCORE_PLUS/V1/S2_HARMONIZED
+Dynamic World
+Built-up, trees and water probability
+GOOGLE/DYNAMICWORLD/V1
+JRC Global Surface Water
+Water mask
+JRC/GSW1_4/GlobalSurfaceWater
+Google Open Buildings
+Existing-buildings mask
+GOOGLE/Research/open-buildings/v3/polygons
+OpenStreetMap
+Quarries, roads (to check the shape rule)
+Imported layer
+Esri World Imagery Wayback
+Human check, backtest answers, before/after images
+Outside Earth Engine (web viewer)
+Sentinel-2 surface reflectance over India starts around late 2018. This affects the 2019 backtest baseline season (see Open points).
+Open points to confirm
+	•	☐ Villages with 5–10° slope: add them to hilly, or create a third "rolling" group?
+	•	☐ December: if it fails the rainfall check in some districts, drop it everywhere (proposed), or allow different months per district?
+	•	☐ Coconut mask size: is masking only stands of ≥ 1 ha acceptable? Masking all coconut would remove many real homestead houses.
+	•	☐ Large blocks (> 1 ha): send them to review (proposed) or drop them automatically, as in the earlier version?
+	•	☐ Backtest baseline: seasons 2019–2021 overlap the start of Sentinel-2 surface reflectance in India. Use top-of-atmosphere data for season 2019, or use a two-season baseline?
+	•	☐ Recency in the ranking: is "last 6 months" the right window, and should the three ranking parts have equal weight?
+Glossary
+Term
+Meaning
+Pixel
+One 10 m × 10 m square of the satellite image
+Season
+Dec of the previous year to Mar (only the common good months), labelled by the year it ends
+Baseline
+Seasons 2021–2024, used to learn each pixel's normal behaviour
+Δ (delta)
+Change: season 2026 value minus season 2025 value
+Good month
+A month with low rainfall and few clouds in a district
+Common good months
+Months that are good in all 14 districts
+P (Dynamic World)
+Google's estimate (0–1) that a pixel is built-up
+Radar (Sentinel-1)
+A satellite that sends its own signal and measures the echo. It works through clouds
+VV / VH
+Radar echo. VV is strong on buildings, VH is strong on trees and leaves
+VV−VH
+Radar ratio. It goes up when trees are replaced by a building
+NDVI
+Greenness. High for trees and crops, low for soil and concrete
+BSI
+Bare Soil Index. High for cleared land and construction sites
+NDBI
+Built-up index. High for roofs and concrete
+σ (sigma)
+A pixel's normal year-to-year variation, from the baseline
+z-score
+Change ÷ σ. z > 3 means the change is very unusual
+Persistence
+The change lasts for months (a building), rather than going back (a crop or a cut)
+Seasonally unstable pixel
+A pixel that often jumps and returns to normal in the baseline, such as paddy or palm
+Mask
+An area we deliberately ignore
+Site
+A group of touching changed pixels, at least 300 m²
+Tier
+Confidence level: A (high), B (medium), C (low)
+Esri Wayback
+A free archive of sharp, dated satellite images, used for checking by eye
+Backtest
+Testing the method on past years where we already know the answer
+Precision
+Of the sites we called new, the share that are really new
+Recall
+Of all real new buildings, the share we found
+Confidence interval
+The likely error range, for example 95% ± 3%
+Percentile
+Rank out of 100. The 90th percentile = the top 10%
+Hectare
+10,000 m² (100 m × 100 m)
+If the client asks
+	•	"Why no AI model?" The rules are easy to explain and need no training data. The human check on Tier A and B still targets about 95% precision. The cost is about 5–10% lower recall and more manual checking.
+	•	"Why these months?" We chose them from four years of district rainfall and cloud data. Every village is compared over the same clear months.
+	•	"What about crop cuts and coconut?" Large coconut and plantation stands are masked. Pixels that keep changing and recovering in the baseline need a stricter test. Any change that recovers within months is rejected by the persistence check (radar, greenness and Dynamic World).
+	•	"What about water?" Permanent water is masked. Seasonal flooding goes back to normal, so the persistence check rejects it.
+	•	"How do you know it works?" We backtest on 2022 → 2023, where the answer is known. We also randomly check about 200 sites per tier and report precision, recall and confidence intervals.
+Methodology log
+Add a row each time something is tried or changed, newest first.
+Date
+Change
+Reason
+2 Dec 2026
+Wrote the final methodology (this document)
+Deepti asked for one complete, detailed version
+1 Dec 2026
+Added: rainfall-based months, 2021–2024 baseline, water and coconut removal, persistence in baseline and change, Dynamic World persistence
+Inputs from the review with Deepti
+Earlier
+First 18-step rule-based plan (Dec–Mar 2025 vs 2026)
+Initial approach
+

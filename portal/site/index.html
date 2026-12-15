@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kerala new construction portal</title>
+<meta name="claude:search" content="Review portal for new-construction patches detected in Kerala villages between the 2025 and 2026 dry seasons. Pick a district and village on the left, compare Wayback 2025 and 2026 images side by side with 10 m change pixels coloured by label, and read the score, rule values and evaluation tag on the right. Works like a labelling and quality-check tool.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<style>
+/* VOICE: clinical, research-paper review tool; numbers first.
+   IDEA: a survey field sheet: patch list | before/after plates | measurement record.
+   PICTURE: the two Wayback plates with square 10 m pixels coloured by label.
+   COLOUR and TYPE: white sheet, ink #111, navy #14365d rules, label colours only on data. Source Sans 3.
+   LAYOUT: three columns (list 300 | plates | record 330); stacks under 1000px. */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1419);--ink:light-dark(#111,#e8eaed);--mut:light-dark(#5d6670,#9aa3ad);--line:light-dark(#dde1e6,#2a323b);--nav:light-dark(#14365d,#8fb4e0);--soft:light-dark(#f4f6f8,#171e26);--on:light-dark(#e6eef8,#1d2a3a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 "Source Sans 3",Helvetica,Arial,sans-serif;overflow-x:clip}
+.app{display:grid;grid-template-columns:300px minmax(0,1fr) 330px;height:100vh;border-top:4px solid var(--nav)}
+aside,.rec{overflow:auto}aside{border-right:1px solid var(--line);display:flex;flex-direction:column}
+.sel{padding:12px;display:grid;gap:8px;border-bottom:1px solid var(--line)}
+select,button{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:8px 10px;min-height:44px}
+button{cursor:pointer}button:hover{background:var(--soft)}:focus-visible{outline:2px solid var(--nav);outline-offset:1px}
+.cnt{padding:8px 12px;font-size:13px;color:var(--mut);border-bottom:1px solid var(--line)}
+ul{list-style:none;margin:0;padding:0;overflow:auto;flex:1}
+li{padding:9px 12px;border-bottom:1px solid var(--line);cursor:pointer;display:flex;gap:8px;align-items:flex-start}
+li:hover{background:var(--soft)}li.on{background:var(--on)}
+li b{font-size:15px}li .m{font-size:13px;color:var(--mut)}li .r{margin-left:auto;text-align:right;display:grid;gap:4px;justify-items:end}
+.chip{display:inline-block;padding:1px 8px;border-radius:10px;color:#fff;font-weight:700;font-size:12px;white-space:nowrap}
+.tg{font-size:12px;font-weight:700;padding:0 6px;border-radius:4px;border:1px solid var(--line);color:var(--mut)}
+main{overflow:auto;padding:14px 18px}
+h1{font-size:22px;line-height:1.15;margin:0;text-wrap:balance}h1 span{color:var(--mut);font-weight:400}
+.sub{font-size:13px;color:var(--mut);margin:4px 0 12px}
+.plates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.pl{position:relative;aspect-ratio:1;background:var(--soft);border:1px solid var(--line)}
+.pl>img,.pl>svg{position:absolute;inset:0;width:100%;height:100%}
+.pl .lmap{position:absolute;inset:0}.leaflet-container img{max-width:none!important}
+.mh{display:flex;gap:8px;align-items:center;margin-bottom:6px;font-weight:600;font-size:14px}.mh select{flex:1}
+.cap{font-size:14px;font-weight:600;margin-top:4px}.cap.out{color:#c0392b}
+.tools{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin:12px 0;font-size:14px}
+.tools label{display:flex;gap:6px;align-items:center;min-height:32px}.tools a{color:var(--nav)}
+.leg{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px}.leg i{display:inline-block;width:12px;height:12px;margin-right:5px;vertical-align:-1px;border:1px solid #0004}
+.note{font-size:13px;color:var(--mut);max-width:70ch}
+.rec{border-left:1px solid var(--line);padding:14px 16px}
+h2{font-size:13px;letter-spacing:0;color:var(--nav);margin:16px 0 6px;font-weight:700}h2:first-child{margin-top:0}
+table{border-collapse:collapse;width:100%;font-size:14px}td,th{padding:3px 4px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}th{font-weight:600;color:var(--mut)}
+.box{border:1px solid var(--line);border-radius:8px;padding:10px 12px;background:var(--soft)}
+.box .big{font-size:18px;font-weight:700}
+.labs{display:grid;gap:6px}.labs button{display:flex;justify-content:space-between;text-align:left}.labs button.cur{outline:2px solid var(--nav)}
+.brush button.cur{outline:3px solid var(--nav);outline-offset:1px;font-weight:700}
+.labs kbd{font:12px "Source Sans 3";color:var(--mut);border:1px solid var(--line);border-radius:4px;padding:0 5px}
+.nav{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}.nav button:last-child{background:var(--nav);color:var(--bg);border-color:var(--nav)}
+.empty{padding:40px;color:var(--mut)}
+@media(max-width:1000px){.app{grid-template-columns:1fr;height:auto}aside{max-height:60vh}.rec{border-left:0;border-top:1px solid var(--line)}}
+@media(max-width:600px){.plates{grid-template-columns:1fr}main{padding:12px}}
+</style></head><body>
+<div class="app">
+<aside>
+ <div class="sel">
+  <select id="fd" aria-label="District"></select>
+  <select id="fv" aria-label="Village"></select>
+  <select id="fb" aria-label="Branch"><option value="">Branch A and B</option><option value="A">Branch A · open land (DW + score)</option><option value="B">Branch B · infill (brightness)</option></select>
+  <select id="fl" aria-label="Label"><option value="">All labels</option><option value="CONS">NEW + CLR · new construction (any score)</option><option value="PAINT">NEW + CLR + RENO · all paint targets</option></select>
+  <select id="ft" aria-label="Tag"><option value="">All tags</option><option>TP</option><option>FP</option><option>FN</option><option>TN</option><option value="kept">Kept by model</option><option value="dropped">Dropped by model</option><option value="B-TOP">B score ≥ 0.60 (B-TOP)</option><option value="B-HIGH">B score 0.50–0.60</option><option value="B-MID">B score 0.40–0.50</option><option value="B-LOW">B score &lt; 0.40 (likely existing roof)</option></select>
+ </div>
+ <div class="cnt" id="cnt">Loading data…</div>
+ <ul id="list"></ul>
+</aside>
+<main id="main"><div class="empty">Loading…</div></main>
+<section class="rec" id="rec"></section>
+</div>
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const LAB={NEW:['New building / roof','#d62020'],CLR:['Cleared site / construction','#ff8c00'],RENO:['Renovation / roof repaint','#2a7fd4'],
+ NC:['No change','#8a8a8a'],VEG:['Trees cut / crop only','#2e8b2e'],NOIMG:['No usable 2026 image','#b9b9b9'],TODO:['Not labelled yet','#6d4bb3']};
+const KEYS=['NEW','CLR','RENO','NC','VEG','NOIMG'];
+const CONS=new Set(['NEW','CLR']);
+let D={villages:[],patches:[]},view=[],cur=null,MY={};
+try{MY=JSON.parse(localStorage.getItem('kp_mylabels')||'{}')}catch(e){MY={}}
+const save=()=>{try{localStorage.setItem('kp_mylabels',JSON.stringify(MY))}catch(e){}};
+const labOf=p=>p.label;
+$('fl').innerHTML+=Object.keys(LAB).map(k=>`<option value="${k}">${k} · ${LAB[k][0]}</option>`).join('');
+function fillSel(){
+ const ds=[...new Set(D.villages.map(v=>v.district))];
+ $('fd').innerHTML=ds.map(d=>`<option>${esc(d)}</option>`).join('');
+ fillVil();
+}
+function fillVil(){
+ const vs=D.villages.filter(v=>v.district==$('fd').value);
+ $('fv').innerHTML=`<option value="">All villages (${vs.length})</option>`+vs.map(v=>{const n=D.patches.filter(p=>p.code==v.code).length;return `<option value="${v.code}">${esc(v.name)} · ${esc(v.abbr)} · ${n}</option>`}).join('');
+}
+function counts(ps){
+ const A=ps.filter(p=>p.br=='A'),B=ps.filter(p=>p.br=='B'),c=(a,t)=>a.filter(p=>p.tag==t).length;
+ const m=a=>{const tp=c(a,'TP'),fp=c(a,'FP'),fn=c(a,'FN'),tn=c(a,'TN');return{tp,fp,fn,tn,P:tp+fp?tp/(tp+fp):null,R:tp+fn?tp/(tp+fn):null}};
+ const ma=m(A),mb=m(B),tp=ma.tp+mb.tp,fp=ma.fp+mb.fp,fn=ma.fn;
+ return{A:ma,B:mb,AB:{tp,fp,fn,tn:ma.tn,P:tp+fp?tp/(tp+fp):null,R:tp+fn?tp/(tp+fn):null},nA:A.length,nB:B.length};
+}
+const f2=v=>v==null||isNaN(v)?'–':(+v).toFixed(2);
+function render(){
+ const d=$('fd').value,v=$('fv').value,b=$('fb').value,l=$('fl').value,t=$('ft').value;
+ view=D.patches.filter(p=>p.district==d&&(!v||p.code==v)&&(!b||p.br==b)&&(!l||(l=='CONS'?CONS.has(labOf(p)):l=='PAINT'?(CONS.has(labOf(p))||labOf(p)=='RENO'):labOf(p)==l))&&
+  (!t||(t=='kept'?p.kept:t=='dropped'?!p.kept:t.startsWith('B-')?p.btier==t:p.tag==t)));
+ $('cnt').textContent=`${view.length} patches shown`;
+ $('list').innerHTML=view.map(p=>{const L=LAB[labOf(p)]||LAB.TODO;return `<li data-n="${esc(p.name)}" class="${cur&&cur.name==p.name?'on':''}">
+  <div><b>${esc(p.name)}</b><div class="m">${esc(p.village)} · ${p.area.toLocaleString()} m²<br>${p.br=='A'?'Branch A · score '+f2(p.score)+' · '+p.tier:'Branch B · '+(p.bscore!=null?'B score '+f2(p.bscore)+' · '+p.btier:'infill')}</div></div>
+  <div class="r"><span class="chip" style="background:${L[1]}">${esc(labOf(p))}</span>${p.tag?`<span class="tg">${p.tag}</span>`:''}</div></li>`}).join('');
+}
+function plate(p,yy){
+ const L=LAB[labOf(p)]||LAB.TODO,h=p.sq/2,showPx=$('cpx')?$('cpx').checked:true,showOl=$('col')?$('col').checked:true,both=$('cboth')&&$('cboth').checked;
+ const px=(showPx&&(yy=='26'||both))?p.px.map(([x,y])=>`<rect x="${(x-h).toFixed(1)}" y="${(y-h).toFixed(1)}" width="${p.sq}" height="${p.sq}"/>`).join(''):'';
+ const ol=showOl?p.outline.map(r=>`<polygon points="${r.map(q=>q.join(',')).join(' ')}"/>`).join(''):'';
+ const pts=p.outline.flat(),xs=pts.map(q=>q[0]),ys=pts.map(q=>q[1]);
+ const side=Math.max(Math.max(...xs)-Math.min(...xs),Math.max(...ys)-Math.min(...ys))+16;
+ const bx=(Math.min(...xs)+Math.max(...xs))/2-side/2,by=(Math.min(...ys)+Math.max(...ys))/2-side/2;
+ const box=($('cbox')?$('cbox').checked:true)?`<rect x="${bx.toFixed(1)}" y="${by.toFixed(1)}" width="${side.toFixed(1)}" height="${side.toFixed(1)}" fill="none" stroke="#ffe600" stroke-width="2.5"/>`:'';
+ const out=p['wb'+yy+'_out'];
+ const src=(PK[packOf(p)]||{})[p.name+'_'+yy]||'';
+ return `<div><div class="pl">${src?`<img src="${src}" alt="Wayback ${yy=='25'?2025:2026} at ${esc(p.name)}">`:'<div class="empty">Loading image…</div>'}
+  <svg viewBox="0 0 360 360" preserveAspectRatio="none"><g fill="${L[1]}" fill-opacity=".55" stroke="#000" stroke-opacity=".55" stroke-width=".6">${px}</g>
+  <g fill="none" stroke="#00e5ff" stroke-width="1.6">${ol}</g>${box}</svg></div>
+  <div class="cap ${out?'out':''}">Wayback ${yy=='25'?'2025':'2026'}: ${esc(p['wb'+yy]||'n/a')}${out?' · outside Dec–Apr window':''}</div></div>`;
+}
+const LIVE=/^(localhost|127\.0\.0\.1)$/.test(location.hostname)&&typeof L!=='undefined';
+const TURL=id=>`https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/${id}/{z}/{y}/{x}`;
+let MAPS=[],OV=[],TL={},CAPS={};
+const R=Math.PI/180;
+function org(p){const n=256*2**p.z;return[Math.floor((p.lon+180)/360*n-180),Math.floor((1-Math.asinh(Math.tan(p.lat*R))/Math.PI)/2*n-180),n]}
+function ll(p,x,y){const[x0,y0,n]=org(p);const gx=x0+x,gy=y0+y;return[Math.atan(Math.sinh(Math.PI*(1-2*gy/n)))/R,gx/n*360-180]}
+function livePlate(yy){return `<div><div class="mh">Wayback ${yy=='25'?'2025':'2026'} <select id="s${yy}" aria-label="Wayback capture ${yy=='25'?'2025':'2026'}"><option>loading captures…</option></select></div>
+ <div class="pl"><div id="m${yy}" class="lmap"></div></div><div class="cap" id="c${yy}"></div></div>`}
+// UTM zone 43N (EPSG:32643, the grid Dynamic World / Sentinel-2 pixels were computed on)
+const UK=0.9996,UA=6378137,UE2=0.00669438,UEP=UE2/(1-UE2),UL0=75*R;
+function toUTM(lat,lon){const f=lat*R,N=UA/Math.sqrt(1-UE2*Math.sin(f)**2),T=Math.tan(f)**2,C=UEP*Math.cos(f)**2,A=Math.cos(f)*(lon*R-UL0);
+ const M=UA*((1-UE2/4-3*UE2**2/64-5*UE2**3/256)*f-(3*UE2/8+3*UE2**2/32+45*UE2**3/1024)*Math.sin(2*f)+(15*UE2**2/256+45*UE2**3/1024)*Math.sin(4*f)-(35*UE2**3/3072)*Math.sin(6*f));
+ return[UK*N*(A+(1-T+C)*A**3/6+(5-18*T+T*T+72*C-58*UEP)*A**5/120)+500000,UK*(M+N*Math.tan(f)*(A*A/2+(5-T+9*C+4*C*C)*A**4/24+(61-58*T+T*T+600*C-330*UEP)*A**6/720))]}
+function fromUTM(E,Nn){const x=E-500000,M=Nn/UK,mu=M/(UA*(1-UE2/4-3*UE2**2/64-5*UE2**3/256)),e1=(1-Math.sqrt(1-UE2))/(1+Math.sqrt(1-UE2));
+ const f1=mu+(3*e1/2-27*e1**3/32)*Math.sin(2*mu)+(21*e1**2/16-55*e1**4/32)*Math.sin(4*mu)+(151*e1**3/96)*Math.sin(6*mu);
+ const N1=UA/Math.sqrt(1-UE2*Math.sin(f1)**2),T1=Math.tan(f1)**2,C1=UEP*Math.cos(f1)**2,R1=UA*(1-UE2)/(1-UE2*Math.sin(f1)**2)**1.5,D=x/(N1*UK);
+ const lat=f1-(N1*Math.tan(f1)/R1)*(D*D/2-(5+3*T1+10*C1-4*C1*C1-9*UEP)*D**4/24+(61+90*T1+298*C1+45*T1*T1-252*UEP-3*C1*C1)*D**6/720);
+ const lon=UL0+(D-(1+2*T1+C1)*D**3/6+(5-2*C1+28*T1-3*C1*C1+8*UEP+24*T1*T1)*D**5/120)/Math.cos(f1);return[lat/R,lon/R]}
+const cellLL=(e,n)=>[fromUTM(e,n),fromUTM(e+10,n),fromUTM(e+10,n+10),fromUTM(e,n+10)];
+function drawOv(p){OV.forEach(l=>l.remove());OV=[];if(MAPS.length<2)return;
+ const col=(LAB[labOf(p)]||LAB.TODO)[1];
+ const pts=p.outline.flat(),xs=pts.map(q=>q[0]),ys=pts.map(q=>q[1]);
+ const side=Math.max(Math.max(...xs)-Math.min(...xs),Math.max(...ys)-Math.min(...ys))+16;
+ const mx=(Math.min(...xs)+Math.max(...xs))/2,my=(Math.min(...ys)+Math.max(...ys))/2;
+ // change pixels snapped to their 10 m UTM cell; whole-box grid around them
+ const hit=new Set(p.px.map(([x,y])=>{const[a,b]=ll(p,x,y),[e,n]=toUTM(a,b);return Math.floor(e/10)*10+','+Math.floor(n/10)*10}));
+ const bc=[ll(p,mx-side/2,my-side/2),ll(p,mx+side/2,my+side/2),ll(p,mx-side/2,my+side/2),ll(p,mx+side/2,my-side/2)].map(([a,b])=>toUTM(a,b));
+ const e0=Math.floor(Math.min(...bc.map(c=>c[0]))/10)*10,e1=Math.ceil(Math.max(...bc.map(c=>c[0]))/10)*10;
+ const n0=Math.floor(Math.min(...bc.map(c=>c[1]))/10)*10,n1=Math.ceil(Math.max(...bc.map(c=>c[1]))/10)*10;
+ const PL=PXL[p.name]||{},PC={};(p.cells||[]).forEach(([ci,cj,pr,sc])=>PC[ci+','+cj]=[pr,sc]);
+ const CS=Math.sqrt(300),i0=Math.floor(e0/CS),i1=Math.ceil(e1/CS),j0=Math.floor(n0/CS),j1=Math.ceil(n1/CS);
+ const PCOL={NEW:'#d62020',CLR:'#ff8c00',NOT:'#9aa0a6'};
+ MAPS.forEach((m,mi)=>{const rd=L.svg({padding:.2}),show=mi==1||$('cboth').checked;
+  // 300 m2 cells (side 17.32 m) on the fixed UTM grid: predicted label per cell, your label on top
+  for(let ci=i0;ci<i1;ci++)for(let cj=j0;cj<j1;cj++){const k=ci+','+cj,lb=PL[k],pc=PC[k];let st,tip='';
+   if(lb&&show){st={color:'#000',weight:1,opacity:.9,fillColor:LAB[lb][1],fillOpacity:.6};tip='your label '+lb}
+   else if(pc&&show){st={color:pc[0]=='NOT'?'#d0d4d8':'#000',weight:pc[0]=='NOT'?1.2:1,opacity:.9,dashArray:pc[0]=='NOT'?'3 3':null,fillColor:PCOL[pc[0]],fillOpacity:pc[0]=='NOT'?.12:.5};
+    tip=`predicted ${pc[0]}${pc[1]!=null?' · score '+(+pc[1]).toFixed(2):''}`}
+   else if($('cgrid').checked){st={color:'#fff',weight:.6,opacity:.5,fillColor:'#fff',fillOpacity:0};tip='not detected'}
+   else continue;
+   const pg=L.polygon([fromUTM(ci*CS,cj*CS),fromUTM((ci+1)*CS,cj*CS),fromUTM((ci+1)*CS,(cj+1)*CS),fromUTM(ci*CS,(cj+1)*CS)],{renderer:rd,...st}).addTo(m);
+   pg.bindTooltip(tip,{sticky:true});pg.on('click',()=>paint(p,k));OV.push(pg)}
+  if($('col').checked)OV.push(L.polygon(p.outline.map(r=>r.map(([x,y])=>ll(p,x,y))),{color:'#00e5ff',weight:2,fill:false}).addTo(m));
+  if($('cbox').checked)OV.push(L.polygon([fromUTM(i0*CS,j0*CS),fromUTM(i1*CS,j0*CS),fromUTM(i1*CS,j1*CS),fromUTM(i0*CS,j1*CS)],{color:'#ffe600',weight:2.5,fill:false,interactive:false}).addTo(m));
+ })}
+function setTile(i,c){const m=MAPS[i];if(!m||!c)return;if(TL[i])TL[i].remove();TL[i]=L.tileLayer(TURL(c.id),{maxZoom:21,maxNativeZoom:19}).addTo(m);TL[i].bringToBack();
+ const yy=i?'26':'25',w=yy=='25'?['2024-12-01','2025-04-30']:['2025-12-01','2026-04-30'],out=c.d<w[0]||c.d>w[1];
+ $('c'+yy).className='cap'+(out?' out':'');$('c'+yy).textContent=`Capture ${c.d} · release ${c.rel}${out?' · outside Dec–Apr window':''}`}
+function pickCap(caps,lo,hi,t){const w=caps.filter(c=>c.d>=lo&&c.d<=hi),T=new Date(t);
+ return w.length?w.reduce((a,c)=>Math.abs(new Date(c.d)-T)<Math.abs(new Date(a.d)-T)?c:a):null}
+function liveMaps(p){MAPS.forEach(m=>m.remove());MAPS=[];OV=[];TL={};
+ const mk=id=>L.map(id,{zoomControl:id=='m25',attributionControl:false}).setView([p.lat,p.lon],p.z);
+ const a=mk('m25'),b=mk('m26');MAPS=[a,b];let s=false;
+ const link=(x,y)=>x.on('move zoom',()=>{if(s)return;s=true;y.setView(x.getCenter(),x.getZoom(),{animate:false});s=false});link(a,b);link(b,a);
+ drawOv(p);
+ const k=p.lon+','+p.lat;(CAPS[k]||(CAPS[k]=fetch(`api/captures?lon=${p.lon}&lat=${p.lat}`).then(r=>r.json()))).then(caps=>{if(cur!==p||!caps.length)return;
+  const opt=(c,lo,hi)=>`<option value="${c.id}">${c.d}${c.d>=lo&&c.d<=hi?' ★':''} · release ${c.rel}</option>`;
+  $('s25').innerHTML=caps.map(c=>opt(c,'2024-12-01','2025-04-30')).join('');$('s26').innerHTML=caps.map(c=>opt(c,'2025-12-01','2026-04-30')).join('');
+  const c25=pickCap(caps,'2024-12-01','2025-04-30','2025-02-15')||caps.filter(c=>c.d<'2025-05-01').pop()||caps[0];
+  const c26=pickCap(caps,'2025-12-01','2026-04-30','2026-02-15')||caps[caps.length-1];
+  $('s25').value=c25.id;$('s26').value=c26.id;setTile(0,c25);setTile(1,c26);
+  $('s25').onchange=e=>setTile(0,caps.find(c=>c.id==e.target.value));$('s26').onchange=e=>setTile(1,caps.find(c=>c.id==e.target.value));
+ }).catch(()=>{$('c25').textContent=$('c26').textContent='Could not load Wayback captures (run portal_build/server.py).'})}
+// pixel-level labels: {patchName: {"E,N": label}}  (E,N = lower-left corner of the 10 m UTM cell)
+let PXL={},BRUSH='NEW';
+try{PXL=JSON.parse(localStorage.getItem('kp_pxlabels')||'{}')}catch(e){PXL={}}
+function savePX(p){try{localStorage.setItem('kp_pxlabels',JSON.stringify(PXL))}catch(e){}
+ if(LIVE)fetch('api/pxlabels',{method:'POST',body:JSON.stringify({name:p.name,id:p.id,cells:PXL[p.name]||{}})}).catch(()=>{})}
+function pxSummary(p){const c={};Object.values(PXL[p.name]||{}).forEach(l=>c[l]=(c[l]||0)+1);
+ const pc={};(p.cells||[]).forEach(x=>pc[x[2]]=(pc[x[2]]||0)+1);
+ const pt=(p.cells||[]).length?`Predicted cells: NEW ${pc.NEW||0} · CLR ${pc.CLR||0} · NOT ${pc.NOT||0} (${((pc.NEW||0)+(pc.CLR||0))*300} m² construction)`:'Cell prediction not run yet';
+ const t=Object.entries(c).map(([k,v])=>`${k} ${v}`).join(' · ');return pt+' | '+(t?`Your cell labels: ${t}`:'Your cell labels: none (pick a brush, click a cell)')}
+function paint(p,k){PXL[p.name]=PXL[p.name]||{};if(BRUSH=='ERASE'||PXL[p.name][k]==BRUSH)delete PXL[p.name][k];else PXL[p.name][k]=BRUSH;
+ if(!Object.keys(PXL[p.name]).length)delete PXL[p.name];savePX(p);drawOv(p);const s=$('pxs');if(s)s.textContent=pxSummary(p)}
+const PK={},PKL={};
+const packOf=p=>p.name.split('-').slice(0,2).join('-');
+function needPack(p){const k=packOf(p);if(PK[k]||PKL[k])return;
+ PKL[k]=fetch('pack/'+k+'.json').then(r=>r.json()).then(d=>{PK[k]=d;if(cur&&packOf(cur)==k){const pl=document.querySelector('.plates');if(pl)pl.innerHTML=plate(cur,'25')+plate(cur,'26')}}).catch(()=>{delete PKL[k]})}
+function show(p){
+ if(p&&!LIVE)needPack(p);
+ if(!p){$('main').innerHTML='<div class="empty">No patch matches these filters.</div>';$('rec').innerHTML='';return}
+ cur=p;render();const L=LAB[labOf(p)]||LAB.TODO;
+ const sub=p.br=='A'?`DW built median Jan–Mar: 2025 ${f2(p.dw.base)} → 2026 ${f2(p.dw.after)} · rise +${f2(p.dw.rise)} · Feb rise +${f2(p.dw.feb)} · trees ${f2(p.dw.t0)} → ${f2(p.dw.t1)}`
+  :`Brightness ${(+p.inf.b0).toFixed(3)} → ${(+p.inf.b1).toFixed(3)} (z ${(+p.inf.z).toFixed(1)}) · ΔNDVI ${(+p.inf.dn).toFixed(3)} · ΔVH ${(+p.inf.dvh).toFixed(2)} dB · DW built ${f2(p.inf.p0)} → ${f2(p.inf.p1)}`;
+ $('main').innerHTML=`<h1>${esc(p.name)} <span>· ${esc(p.village)} · ${esc(p.district)} · ${p.lon.toFixed(6)}, ${p.lat.toFixed(6)} · ${p.area.toLocaleString()} m²</span></h1>
+ <div class="sub">${sub}</div>
+ <div class="plates">${LIVE?livePlate('25')+livePlate('26'):plate(p,'25')+plate(p,'26')}</div>
+ <div class="tools"><label><input type="checkbox" id="cgrid" checked> 300 m² grid (whole box)</label><label><input type="checkbox" id="cboth"> cells on 2025 too</label><label><input type="checkbox" id="cbox" checked> square box</label><label><input type="checkbox" id="col"> exact outline</label>
+  <a href="https://livingatlas.arcgis.com/wayback/#mapCenter=${p.lon}%2C${p.lat}%2C18" target="_blank" rel="noopener">Open in Esri Wayback ↗</a>
+  <a href="https://www.google.com/maps/@${p.lat},${p.lon},120m/data=!3m1!1e3" target="_blank" rel="noopener">Google satellite ↗</a>
+  <button id="cp" type="button">Copy lon, lat</button></div>
+ ${LIVE?`<div class="tools brush"><b>Cell brush</b>${['NEW','CLR','RENO','NC','VEG','ERASE'].map(k=>`<button type="button" data-b="${k}" class="${BRUSH==k?'cur':''}" style="min-height:36px;padding:4px 10px;${k!='ERASE'?'border-left:6px solid '+LAB[k][1]:''}">${k=='ERASE'?'Erase':k}</button>`).join('')}
+  <button type="button" id="pxclr" style="min-height:36px;padding:4px 10px">Clear this patch</button><span id="pxs" class="note">${pxSummary(p)}</span></div>`:''}
+ <div class="leg">${KEYS.map(k=>`<span><i style="background:${LAB[k][1]}"></i>${k} ${LAB[k][0]}</span>`).join('')}<span><i style="background:none;border:2px solid #ffe600"></i>square box around patch</span><span><i style="background:none;border:2px solid #00e5ff"></i>exact outline</span></div>
+ <p class="note">${LIVE?'Cells are 300 m² (17.3 m) squares on a fixed UTM 43N grid. Filled red / orange = pipeline predicts NEW / CLR for that cell; grey dashed = detected but predicted not construction; white = not detected. Hover a cell for its score. Your label: pick a brush and click a cell (click again to remove); saved to portal/pixel_labels.csv.':'Squares are the 10 m change pixels of the patch, filled with the colour of its visual label.'} Images are the Esri Wayback captures closest to 15 Feb 2025 and 15 Feb 2026 (Dec–Apr window); red date = nearest capture is outside the window.</p>`;
+ ['col','cboth','cbox','cgrid'].forEach(i=>$(i).onchange=()=>{if(LIVE)drawOv(p);else document.querySelector('.plates').innerHTML=plate(p,'25')+plate(p,'26')});
+ if(LIVE){liveMaps(p);
+  document.querySelectorAll('.brush button[data-b]').forEach(b=>b.onclick=()=>{BRUSH=b.dataset.b;document.querySelectorAll('.brush button[data-b]').forEach(x=>x.classList.toggle('cur',x==b))});
+  $('pxclr').onclick=()=>{delete PXL[p.name];savePX(p);drawOv(p);$('pxs').textContent=pxSummary(p)}}
+ $('cp').onclick=()=>navigator.clipboard.writeText(`${p.lon}, ${p.lat}`).then(()=>$('cp').textContent='Copied').catch(()=>$('cp').textContent=`${p.lon}, ${p.lat}`);
+ const vp=D.patches.filter(q=>q.code==p.code),C=counts(vp),vil=D.villages.find(v=>v.code==p.code)||{};
+ const row=(k,m)=>`<tr><td>${k}</td><td class="n">${m.tp}</td><td class="n">${m.fp}</td><td class="n">${m.fn}</td><td class="n">${m.tn}</td><td class="n">${f2(m.P)}</td><td class="n">${f2(m.R)}</td></tr>`;
+ const pred=p.br=='A'?`<div class="big">Branch A · open land</div>Score <b>${f2(p.score)}</b> · tier <b>${p.tier}</b> · cut-off ${vil.cutoff??0.48} → <b>${p.kept?'KEPT as new construction':'DROPPED'}</b>`
+  :`<div class="big">Branch B · infill</div>Brightness rule passed (5 checks).${p.bscore!=null?` B score <b>${f2(p.bscore)}</b> · tier <b>${p.btier}</b> (logistic, village-held-out; ≥ 0.60 ≈ precision 0.70, &lt; 0.40 = likely existing roof / repaint). Display only: every Branch B patch is still kept.`:' No score: every Branch B patch is kept.'}`;
+ const my=MY[p.name];
+ $('rec').innerHTML=`<h2>PATCH</h2><table>
+  <tr><td>Name</td><td>${esc(p.name)}</td></tr><tr><td>Pipeline ID</td><td>${esc(p.id)}</td></tr>
+  <tr><td>Village</td><td>${esc(p.village)} (${p.code})</td></tr><tr><td>District</td><td>${esc(p.district)}</td></tr>
+  <tr><td>lon, lat</td><td>${p.lon}, ${p.lat}</td></tr><tr><td>Area</td><td>${p.area.toLocaleString()} m² · ${p.px.length} px</td></tr>
+  <tr><td>Wayback</td><td>${esc(p.wb25)} → ${esc(p.wb26)}</td></tr></table>
+ <h2>PREDICTION</h2><div class="box">${pred}</div>
+ <h2>VISUAL LABEL</h2><div class="box"><span class="chip" style="background:${L[1]}">${esc(labOf(p))}</span> ${L[0]}${p.tag?` · tag <b>${p.tag}</b>`:''}
+  <div class="note" style="margin-top:4px">Construction = NEW + CLR. TP/FP/FN/TN use the model decision (Branch A cut-off, Branch B always kept).</div></div>
+ <h2>VILLAGE RESULT · ${esc(p.village).toUpperCase()}</h2>
+ <table><tr><th></th><th class="n">TP</th><th class="n">FP</th><th class="n">FN</th><th class="n">TN</th><th class="n">Prec.</th><th class="n">Recall</th></tr>
+  ${row('A ('+C.nA+')',C.A)}${row('B ('+C.nB+')',C.B)}${row('A + B',C.AB)}</table>
+ ${(()=>{const f=vp.filter(q=>CONS.has(q.label)),a=f.reduce((s,q)=>s+q.area,0),nb=f.filter(q=>q.label=='NEW').length;
+   const rp=vp.filter(q=>q.label=='RENO'),ra=rp.reduce((s,q)=>s+q.area,0);
+   return `<div class="box" style="margin-top:8px"><div class="big">New construction: ${f.length} sites · ${(a/10000).toFixed(2)} ha</div>NEW ${nb} · CLR ${f.length-nb} · every NEW and CLR from both branches, any score
+   <div class="big" style="margin-top:8px">Repaint: ${rp.length} sites · ${(ra/10000).toFixed(2)} ha</div>RENO · existing roof repainted / re-sheeted (paint opportunity)
+   <div class="big" style="margin-top:8px">All paint targets: ${f.length+rp.length} sites</div></div>`})()}
+ <h2>YOUR LABEL <span style="color:var(--mut);font-weight:400">(saved in this browser)</span></h2>
+ <div class="labs">${KEYS.slice(0,5).map((k,i)=>`<button type="button" data-k="${k}" class="${my==k?'cur':''}">${LAB[k][0]} <kbd>${i+1}</kbd></button>`).join('')}</div>
+ <div class="nav"><button type="button" id="pv">← Prev</button><button type="button" id="nx">Next →</button></div>
+ <h2>MY LABELS</h2><div class="note">${Object.keys(MY).length} saved. <button type="button" id="cpcsv" style="min-height:36px;padding:4px 10px">Copy as CSV</button></div>`;
+ document.querySelectorAll('.labs button').forEach(b=>b.onclick=()=>setMy(b.dataset.k));
+ $('pv').onclick=()=>step(-1);$('nx').onclick=()=>step(1);
+ $('cpcsv').onclick=()=>{const t='name,label\n'+Object.entries(MY).map(([a,b])=>a+','+b).join('\n');navigator.clipboard.writeText(t).then(()=>$('cpcsv').textContent='Copied').catch(()=>{})};
+ const li=document.querySelector(`li[data-n="${CSS.escape(p.name)}"]`);li&&li.scrollIntoView({block:'nearest'});
+ if(location.hash.slice(1)!==p.name)history.replaceState(null,'','#'+p.name);
+}
+function setMy(k){if(!cur)return;if(MY[cur.name]==k)delete MY[cur.name];else MY[cur.name]=k;save();show(cur)}
+function step(d){const i=view.indexOf(cur);const n=view[i+d];if(n)show(n)}
+$('fd').onchange=()=>{fillVil();render();show(view[0])};
+['fv','fb','fl','ft'].forEach(i=>$(i).onchange=()=>{render();show(view.includes(cur)?cur:view[0])});
+$('list').onclick=e=>{const li=e.target.closest('li');if(li)show(D.patches.find(p=>p.name==li.dataset.n))};
+document.addEventListener('keydown',e=>{if(/SELECT|INPUT|TEXTAREA/.test(e.target.tagName))return;
+ if(e.key=='ArrowRight'||e.key=='ArrowDown'){e.preventDefault();step(1)}else if(e.key=='ArrowLeft'||e.key=='ArrowUp'){e.preventDefault();step(-1)}
+ else if(/^[1-5]$/.test(e.key))setMy(KEYS[+e.key-1])});
+(LIVE?fetch('api/pxlabels').then(r=>r.json()).then(x=>{PXL=Object.assign(PXL,x)}).catch(()=>{}):Promise.resolve())
+.then(()=>fetch('data.json')).then(r=>r.json()).then(d=>{D=d;fillSel();
+ const h=decodeURIComponent(location.hash.slice(1)),hp=D.patches.find(p=>p.name==h);
+ if(hp){$('fd').value=hp.district;fillVil();}
+ render();show(hp||view[0])}).catch(()=>{$('main').innerHTML='<div class="empty">Could not load data.json.</div>'});
+}
+</script></body></html>

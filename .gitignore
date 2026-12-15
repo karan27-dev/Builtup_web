@@ -1,0 +1,12 @@
+# build / tooling
+node_modules/
+dashboard/frontend/dist/
+__pycache__/
+*.pyc
+.DS_Store
+~$*
+# secrets (never commit)
+*.pem
+*key*.json
+gee_keys.json
+.env*

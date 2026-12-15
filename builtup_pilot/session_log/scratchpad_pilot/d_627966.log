@@ -1,0 +1,7 @@
+627966 Mookkannoor {'area': 2701.8740398689383, 'built25': 856.1583429866672, 'built26': 968.1126905572363, 'new_conf': 30.464671229717194, 'recent': 23.541912523120203, 'veg_loss': 150.7324123268034} {'elev': 30.49651341094754, 'slope': 4.874309073434911} 8
+0 [(25982, None), (64776, None), (32553, None), (20337, None), (52304, None), (22869, None), (49059, None), (10842, None), (63116, None)]
+1 [(25982, None), (64776, None), (32553, None), (20337, None), (52304, None), (22869, None), (49059, None), (10842, None), (63116, None)]
+2 [(25982, None), (64776, None), (32553, None), (20337, None), (52304, None), (22869, None), (49059, None), (10842, None), (63116, None)]
+3 [(25982, None), (64776, None), (32553, None), (20337, None), (52304, None), (22869, None), (49059, None), (10842, None), (63116, None)]
+4 [(25982, None), (64776, None), (32553, None), (20337, None), (52304, None), (22869, None), (49059, None), (10842, None), (63116, None)]
+done [(0, [('before', None), ('after', None)]), (1, [('before', None), ('after', None)]), (2, [('before', None), ('after', None)]), (3, [('before', None), ('after', None)]), (4, [('before', None), ('after', None)])]

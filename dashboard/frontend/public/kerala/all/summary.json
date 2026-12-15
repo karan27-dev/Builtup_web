@@ -1,0 +1,62 @@
+{
+ "by_terrain": {
+  "Plain": {
+   "villages": 621,
+   "grid_village": 114735,
+   "grid_builtup": 13334,
+   "grid_clr": 2366,
+   "p300_builtup": 41939,
+   "p300_clr": 14933,
+   "growth_pct": 11.62
+  },
+  "All": {
+   "villages": 1539,
+   "grid_village": 502930,
+   "grid_builtup": 55829,
+   "grid_clr": 18932,
+   "p300_builtup": 435316,
+   "p300_clr": 185315,
+   "growth_pct": 11.1
+  },
+  "Rolling": {
+   "villages": 686,
+   "grid_village": 186534,
+   "grid_builtup": 34629,
+   "grid_clr": 12284,
+   "p300_builtup": 303085,
+   "p300_clr": 127066,
+   "growth_pct": 18.56
+  },
+  "Hilly": {
+   "villages": 232,
+   "grid_village": 201661,
+   "grid_builtup": 7866,
+   "grid_clr": 4282,
+   "p300_builtup": 90292,
+   "p300_clr": 43316,
+   "growth_pct": 3.9
+  }
+ },
+ "map_grid_cells": 69494,
+ "map_grid_builtup": 54833,
+ "map_grid_clr": 18416,
+ "blocks_builtup": 454431,
+ "blocks_clr": 193806,
+ "districts": {
+  "Alappuzha": 8360,
+  "Ernakulam": 59458,
+  "Idukki": 42472,
+  "Kannur": 48240,
+  "Kasaragod": 24240,
+  "Kollam": 54316,
+  "Kottayam": 62363,
+  "Kozhikode": 39336,
+  "Malappuram": 77178,
+  "Palakkad": 51799,
+  "Pathanamthitta": 44293,
+  "Thiruvananthapuram": 51933,
+  "Thrissur": 21998,
+  "Wayanad": 62251
+ },
+ "note": "Plain (<5\u00b0): Karan pipeline, Jan\u2013Mar 2025 vs 2026, verifier p \u2265 0.48. Rolling/hilly: Sneha built_pulse (LR 5\u20137.5\u00b0, RF ensemble v3 7.5\u00b0+), Nov\u2013Mar seasons. Grid = 300 m \u00d7 300 m UTM 43N cell with \u2265 100 m\u00b2 of the change."
+}

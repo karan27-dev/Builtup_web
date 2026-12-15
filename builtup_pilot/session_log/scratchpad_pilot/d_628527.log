@@ -1,0 +1,7 @@
+628527 Maranalloor {'area': 3027.0827118377656, 'built25': 786.2724333719073, 'built26': 872.4255934236384, 'new_conf': 24.979485935823735, 'recent': 20.518080224936792, 'veg_loss': 173.12680288754842} {'elev': 64.2492328091254, 'slope': 6.625835929374823} 8
+0 [(25982, None), (64776, None), (52930, None), (20337, None), (25285, None), (52304, None), (10842, None), (32246, None), (63116, None)]
+1 [(25982, None), (64776, None), (52930, None), (20337, None), (25285, None), (52304, None), (10842, None), (32246, None), (63116, None)]
+2 [(25982, None), (64776, None), (52930, None), (20337, None), (25285, None), (52304, None), (10842, None), (32246, None), (63116, None)]
+3 [(25982, None), (64776, None), (52930, None), (20337, None), (25285, None), (52304, None), (10842, None), (32246, None), (63116, None)]
+4 [(25982, None), (64776, None), (52930, None), (20337, None), (25285, None), (52304, None), (10842, None), (32246, None), (63116, None)]
+done [(0, [('before', None), ('after', None)]), (1, [('before', None), ('after', None)]), (2, [('before', None), ('after', None)]), (3, [('before', None), ('after', None)]), (4, [('before', None), ('after', None)])]

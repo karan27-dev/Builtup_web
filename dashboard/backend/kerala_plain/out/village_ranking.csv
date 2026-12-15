@@ -1,0 +1,622 @@
+rank_construction,village_code,name,unit_type,district,taluk,grid_builtup,rank_builtup,grid_clr,rank_clr,grid_total,area_km2,slope_deg,grid_per_km2,patches_builtup,patches_clr,ha_builtup,ha_clr,rank_ntl_in_set,ntl_score,ntl_score_bucket,ntl_cagr_pct,ntl_slope,ntl_2025,ntl_2026,ntl_rank_score,ntl_rank_cagr,ntl_rank_slope
+1,803312,Statutory Town 803312 (Thiruvananthapuram),statutory town,Thiruvananthapuram,Thiruvananthapuram,602,1,145,1,677,162.236,4.12,4.173,683,133,51.47,17.66,,,,,,,,,,
+2,803267,Statutory Town 803267 (Kozhikode),statutory town,Kozhikode,Kozhikode,322,2,30,3,348,127.478,4.37,2.73,340,27,24.47,3.31,,,,,,,,,,
+3,803280,Statutory Town 803280 (Thrissur),statutory town,Thrissur,Thrissur,209,3,15,19,220,102.485,3.13,2.147,218,12,16.5,2.38,,,,,,,,,,
+4,627979,Census Town 627979 (Aluva),census town,Ernakulam,Aluva,118,4,24,8,137,38.897,4.81,3.522,136,19,12.63,3.85,,,,,,,,,,
+5,803258,Statutory Town 803258 (Taliparamba),statutory town,Kannur,Taliparamba,110,5,11,41,116,43.609,4.88,2.66,122,10,8.84,1.44,,,,,,,,,,
+6,803257,Statutory Town 803257 (Taliparamba),statutory town,Kannur,Taliparamba,75,8,28,5,99,52.995,3.06,1.868,76,18,5.37,2.86,,,,,,,,,,
+7,803256,Statutory Town 803256 (Hosdurg),statutory town,Kasaragod,Hosdurg,79,7,16,18,91,62.291,3.13,1.461,75,14,8.31,1.13,,,,,,,,,,
+8,803289,Statutory Town 803289 (Kanayannur),statutory town,Ernakulam,Kanayannur,74,10,24,6,90,23.971,4.06,3.755,97,22,13.04,6.17,,,,,,,,,,
+9,803299,Statutory Town 803299 (Ambalappuzha),statutory town,Alappuzha,Ambalappuzha,80,6,6,129,84,41.793,2.22,2.01,95,5,4.44,0.33,,,,,,,,,,
+10,803309,Statutory Town 803309 (Chirayinkeezhu),statutory town,Thiruvananthapuram,Chirayinkeezhu,75,9,10,50,80,15.237,4.62,5.25,84,8,5.03,1.39,,,,,,,,,,
+11,803275,Statutory Town 803275 (Palakkad),statutory town,Palakkad,Palakkad,72,11,5,142,76,25.807,2.94,2.945,70,5,5.22,1.1,,,,,,,,,,
+12,627137,Panayal,village,Kasaragod,Hosdurg,54,21,29,4,73,28.338,4.37,2.576,50,26,6.86,4.45,184,0.2196,Low,6.74,8.98,1.8448,1.7328,1045,1093,966
+13,628007,Census Town 628007 (Kanayannur),census town,Ernakulam,Kanayannur,52,24,34,2,73,11.43,4.81,6.387,57,27,8.04,5.58,,,,,,,,,,
+14,627221,Census Town 627221 (Kannur),census town,Kannur,Kannur,62,13,13,34,72,31.422,4.18,2.291,62,9,7.71,1.99,,,,,,,,,,
+15,627951,Kizhakkambalam,village,Ernakulam,Kunnathunad,56,17,21,10,71,18.971,4.62,3.743,59,15,6.8,3.45,38,0.346,High,14.46,16.4,5.662,5.566,284,314,244
+16,628449,Census Town 628449 (Kollam),census town,Kollam,Kollam,68,12,0,472,68,17.951,2.94,3.788,70,0,5.86,0.0,,,,,,,,,,
+17,803255,Statutory Town 803255 (Kasaragod),statutory town,Kasaragod,Kasaragod,56,18,15,20,66,16.966,4.06,3.89,50,12,5.07,1.58,,,,,,,,,,
+18,628008,Census Town 628008 (Kanayannur),census town,Ernakulam,Kanayannur,57,15,13,31,64,16.407,3.94,3.901,68,8,7.8,2.53,,,,,,,,,,
+19,627245,Census Town 627245 (Kannur),census town,Kannur,Kannur,57,16,8,78,63,18.94,4.94,3.326,66,6,6.3,1.1,,,,,,,,,,
+20,627284,Census Town 627284 (Thalassery),census town,Kannur,Thalassery,52,25,13,33,61,12.644,4.31,4.824,55,11,6.8,2.08,,,,,,,,,,
+21,627975,Census Town 627975 (Aluva),census town,Ernakulam,Aluva,52,26,13,28,60,24.388,3.06,2.46,56,11,5.15,3.97,,,,,,,,,,
+22,628444,Census Town 628444 (Kollam),census town,Kollam,Kollam,59,14,2,334,59,13.177,4.06,4.477,75,2,6.32,0.23,,,,,,,,,,
+23,628509,Menamkulam,village,Thiruvananthapuram,Thiruvananthapuram,53,23,10,54,59,10.128,2.56,5.825,63,7,3.95,1.05,92,0.2911,Medium,11.46,12.81,4.4903,4.6302,559,585,539
+24,803263,Statutory Town 803263 (Thalassery),statutory town,Kannur,Thalassery,52,27,9,63,59,16.402,3.62,3.597,52,6,3.55,1.46,,,,,,,,,,
+25,627660,Vadakarapathy,village,Palakkad,Chittur,55,20,6,109,57,27.918,3.19,2.042,50,5,12.29,1.06,98,0.2878,Medium,11.83,12.02,2.2654,2.4216,581,543,630
+26,628234,Census Town 628234 (Ambalappuzha),census town,Alappuzha,Ambalappuzha,56,19,0,473,56,14.92,2.91,3.753,68,0,4.95,0.0,,,,,,,,,,
+27,627990,Census Town 627990 (Paravur),census town,Ernakulam,Paravur,48,36,14,25,56,23.164,2.53,2.418,42,9,3.62,3.47,,,,,,,,,,
+28,803303,Statutory Town 803303 (Thiruvalla),statutory town,Pathanamthitta,Thiruvalla,50,30,7,93,55,25.514,4.56,2.156,54,5,4.23,1.33,,,,,,,,,,
+29,628361,Thevalakkara,village,Kollam,Karunagappally,53,22,3,281,54,15.745,3.19,3.43,58,2,5.18,0.16,71,0.3109,Medium,13.19,13.42,4.1108,4.6532,439,418,473
+30,627989,Census Town 627989 (Paravur),census town,Ernakulam,Paravur,50,28,7,88,54,21.303,3.06,2.535,56,8,5.71,1.59,,,,,,,,,,
+31,628286,Vallikunnam,village,Alappuzha,Mavelikkara,44,41,13,32,54,21.911,3.81,2.465,44,7,5.33,2.3,79,0.3037,Medium,11.94,13.86,2.8886,3.0641,482,530,435
+32,627966,Mookkannoor,village,Ernakulam,Aluva,41,50,19,11,54,27.007,4.87,1.999,36,15,5.69,3.85,134,0.2559,Low,9.89,10.14,2.1358,2.3171,811,772,838
+33,628375,Sooranad North,village,Kollam,Kunnathur,40,58,16,17,54,22.946,4.31,2.353,38,13,3.21,1.74,112,0.2739,Medium,11.42,10.74,2.706,3.0412,674,591,769
+34,627357,Census Town 627357 (Vadakara),census town,Kozhikode,Vadakara,38,66,19,12,54,20.314,4.94,2.658,34,15,6.29,3.63,,,,,,,,,,
+35,627090,Bela,village,Kasaragod,Kasaragod,36,86,21,9,54,22.284,3.94,2.423,33,20,2.44,6.72,17,0.3848,High,16.84,18.67,1.7686,1.613,152,174,145
+36,628376,Poruvazhy,village,Kollam,Kunnathur,50,31,3,219,53,19.537,4.69,2.713,50,3,3.32,1.09,125,0.2633,Low,10.47,10.44,2.5422,2.8286,759,697,805
+37,628372,Census Town 628372 (Karunagappally),census town,Kollam,Karunagappally,49,34,5,160,53,12.138,3.19,4.366,54,4,3.33,0.59,,,,,,,,,,
+38,628448,Census Town 628448 (Kollam),census town,Kollam,Kollam,49,33,6,115,52,9.284,3.69,5.601,54,5,3.97,0.91,,,,,,,,,,
+39,627789,Engandiyur,village,Thrissur,Chavakkad,40,59,14,23,52,16.358,3.06,3.179,32,9,2.86,4.86,230,0.1372,Very Low,2.55,3.26,1.831,1.7998,1300,1300,1301
+40,803300,Statutory Town 803300 (Karthikappally),statutory town,Alappuzha,Karthikappally,50,29,2,345,51,18.82,3.28,2.71,54,2,4.49,0.19,,,,,,,,,,
+41,627960,Census Town 627960 (Kunnathunad),census town,Ernakulam,Kunnathunad,44,40,10,56,51,17.073,4.88,2.987,43,5,5.36,0.72,,,,,,,,,,
+42,627279,Census Town 627279 (Thalassery),census town,Kannur,Thalassery,43,44,11,39,51,8.441,4.68,6.042,40,8,5.02,1.85,,,,,,,,,,
+43,628454,Chemmaruthy,village,Thiruvananthapuram,Chirayinkeezhu,41,52,10,52,51,17.862,4.63,2.855,41,10,3.8,1.14,213,0.1888,Very Low,6.07,5.9,3.3112,3.5386,1201,1156,1226
+44,628280,Thekkekara (Part),village,Alappuzha,Mavelikkara,49,32,3,282,50,20.566,3.81,2.431,50,1,4.27,0.16,80,0.3035,Medium,12.52,13.22,2.3508,2.6432,484,480,497
+45,627424,Census Town 627424 (Kozhikode),census town,Kozhikode,Kozhikode,48,35,6,120,50,17.742,4.81,2.818,59,5,3.64,0.72,,,,,,,,,,
+46,628442,Census Town 628442 (Kollam),census town,Kollam,Kollam,47,37,2,295,49,12.603,4.69,3.888,58,2,4.03,0.94,,,,,,,,,,
+47,627875,Census Town 627875 (Kodungallur),census town,Thrissur,Kodungallur,45,39,6,105,49,14.127,2.91,3.469,49,4,2.94,1.38,,,,,,,,,,
+48,803281,Statutory Town 803281 (Kodungallur),statutory town,Thrissur,Kodungallur,44,42,5,146,49,26.668,2.94,1.837,42,4,3.78,1.0,,,,,,,,,,
+49,628285,Thamarakkulam,village,Alappuzha,Mavelikkara,38,69,15,21,49,20.23,4.32,2.422,39,11,3.5,1.44,33,0.3506,High,15.42,15.97,2.46,2.6698,261,255,270
+50,628378,Sasthamkotta,village,Kollam,Kunnathur,45,38,4,195,48,24.54,4.38,1.956,49,3,6.2,0.5,40,0.3443,High,15.9,14.68,2.8564,3.4646,290,223,374
+51,803283,Statutory Town 803283 (Mukundapuram),statutory town,Thrissur,Mukundapuram,41,51,9,58,48,25.357,3.12,1.893,40,7,3.84,3.49,,,,,,,,,,
+52,628181,Kurichy,village,Kottayam,Changanassery,44,43,4,203,47,16.937,3.69,2.775,42,3,2.67,0.36,169,0.2332,Low,8.19,9.13,2.6536,2.5429,966,964,951
+53,627128,Census Town 627128 (Kasaragod),census town,Kasaragod,Kasaragod,36,78,14,26,47,14.321,4.19,3.282,34,14,5.16,2.77,,,,,,,,,,
+54,627292,Census Town 627292 (Thalassery),census town,Kannur,Thalassery,33,101,18,13,47,21.284,4.19,2.208,31,15,2.19,2.32,,,,,,,,,,
+55,627348,Purameri,village,Kozhikode,Vadakara,31,109,16,16,46,19.855,4.63,2.317,25,12,6.08,2.6,109,0.2781,Medium,10.93,11.77,0.8865,0.9611,645,646,656
+56,628364,Census Town 628364 (Karunagappally),census town,Kollam,Karunagappally,42,49,3,257,45,13.731,3.22,3.277,40,3,3.01,0.34,,,,,,,,,,
+57,627653,Census Town 627653 (Palakkad),census town,Palakkad,Palakkad,41,53,4,210,45,22.123,3.62,2.034,43,3,3.22,0.27,,,,,,,,,,
+58,627289,Census Town 627289 (Thalassery),census town,Kannur,Thalassery,39,62,8,74,45,10.569,3.69,4.258,37,7,4.08,1.53,,,,,,,,,,
+59,803277,Statutory Town 803277 (Talappilly),statutory town,Thrissur,Talappilly,39,63,6,114,45,23.817,4.06,1.889,40,6,3.02,0.94,,,,,,,,,,
+60,627291,Census Town 627291 (Thalassery),census town,Kannur,Thalassery,37,75,10,51,45,14.807,4.19,3.039,40,9,3.2,1.2,,,,,,,,,,
+61,628368,Census Town 628368 (Karunagappally),census town,Kollam,Karunagappally,43,45,2,339,44,10.344,3.18,4.254,42,2,2.82,0.21,,,,,,,,,,
+62,803298,Statutory Town 803298 (Cherthala),statutory town,Alappuzha,Cherthala,42,46,4,197,44,18.451,3.03,2.385,38,3,4.48,0.46,,,,,,,,,,
+63,627648,Census Town 627648 (Palakkad),census town,Palakkad,Palakkad,42,48,3,218,44,17.482,3.81,2.517,37,3,3.38,1.19,,,,,,,,,,
+64,627133,Census Town 627133 (Kasaragod),census town,Kasaragod,Kasaragod,38,67,10,47,44,9.959,4.31,4.418,42,12,5.73,2.11,,,,,,,,,,
+65,628379,Sooranad South,village,Kollam,Kunnathur,38,68,9,60,44,18.004,4.06,2.444,35,7,3.68,1.65,37,0.3462,High,16.1,14.71,2.9622,3.5936,283,212,373
+66,627965,Karukutty,village,Ernakulam,Aluva,34,93,13,30,44,21.899,4.43,2.009,34,7,7.84,3.12,175,0.2297,Low,8.07,8.83,3.6684,3.6382,989,982,992
+67,627970,Thuravoor,village,Ernakulam,Aluva,41,54,4,201,43,14.945,4.06,2.877,43,3,3.12,0.42,157,0.2407,Low,8.71,9.5,5.1815,5.3745,917,913,918
+68,803285,Statutory Town 803285 (Aluva),statutory town,Ernakulam,Aluva,40,55,7,82,43,17.944,3.69,2.396,40,5,5.86,5.35,,,,,,,,,,
+69,627543,Census Town 627543 (Tirurangadi),census town,Malappuram,Tirurangadi,40,56,3,216,43,17.648,4.81,2.437,46,3,5.82,2.11,,,,,,,,,,
+70,803276,Statutory Town 803276 (Chittur),statutory town,Palakkad,Chittur,40,60,3,243,43,22.133,3.94,1.943,36,3,2.82,0.46,,,,,,,,,,
+71,627545,Census Town 627545 (Tirurangadi),census town,Malappuram,Tirurangadi,37,72,6,116,43,22.957,4.06,1.873,37,5,5.65,0.86,,,,,,,,,,
+72,628380,Mynagappally,village,Kollam,Kunnathur,37,74,7,90,43,20.016,3.94,2.148,37,4,3.59,1.4,42,0.3378,High,14.81,15.03,3.6176,3.9703,310,292,347
+73,628232,Census Town 628232 (Ambalappuzha),census town,Alappuzha,Ambalappuzha,42,47,0,474,42,10.26,2.91,4.094,39,0,3.44,0.0,,,,,,,,,,
+74,627231,Census Town 627231 (Kannur),census town,Kannur,Kannur,40,61,2,302,42,12.908,3.56,3.254,43,2,2.56,0.76,,,,,,,,,,
+75,627588,Chalissery,village,Palakkad,Ottappalam,35,92,9,64,42,20.59,4.69,2.04,35,8,2.18,1.45,163,0.2371,Low,7.93,9.89,1.775,1.7412,940,996,865
+76,628433,Mulavana,village,Kollam,Kollam,37,77,4,171,41,27.493,4.87,1.491,34,2,2.82,2.22,153,0.2426,Low,9.52,8.9,3.0834,3.4445,902,815,979
+77,627791,Valappad,village,Thrissur,Chavakkad,36,83,5,139,41,16.984,3.06,2.414,33,3,3.52,1.42,136,0.2557,Low,9.45,10.57,2.6106,2.6497,813,824,787
+78,803297,Statutory Town 803297 (Changanassery),statutory town,Kottayam,Changanassery,33,97,9,61,41,14.389,3.19,2.849,38,7,2.84,1.63,,,,,,,,,,
+79,803279,Statutory Town 803279 (Chavakkad),statutory town,Thrissur,Chavakkad,40,57,1,469,40,13.736,2.97,2.912,43,0,3.93,0.0,,,,,,,,,,
+80,803259,Statutory Town 803259 (Kannur),statutory town,Kannur,Kannur,36,82,5,131,40,13.6,3.56,2.941,37,3,3.72,3.84,,,,,,,,,,
+81,627224,Census Town 627224 (Kannur),census town,Kannur,Kannur,31,120,12,37,40,17.365,2.94,2.303,31,11,2.2,1.09,,,,,,,,,,
+82,627196,Pattuvam,village,Kannur,Taliparamba,29,132,13,29,40,15.92,3.62,2.513,32,12,4.74,3.93,206,0.1994,Very Low,5.46,7.85,1.2734,1.1164,1155,1198,1085
+83,628359,Thazhava,village,Kollam,Karunagappally,39,64,0,475,39,11.939,3.16,3.267,43,0,2.55,0.0,168,0.2338,Low,8.6,8.78,3.7395,4.1596,959,926,999
+84,628371,Census Town 628371 (Karunagappally),census town,Kollam,Karunagappally,38,70,3,275,39,9.19,3.16,4.244,41,2,2.37,0.2,,,,,,,,,,
+85,628441,Census Town 628441 (Kollam),census town,Kollam,Kollam,37,73,2,316,39,16.254,3.56,2.399,47,2,3.94,0.43,,,,,,,,,,
+86,628445,Census Town 628445 (Kollam),census town,Kollam,Kollam,35,88,5,155,39,15.322,2.43,2.545,35,5,2.91,0.74,,,,,,,,,,
+87,627964,Parakkadavu,village,Ernakulam,Aluva,32,103,10,48,39,25.046,3.88,1.557,31,9,9.4,1.86,30,0.3534,High,15.57,16.15,2.5318,2.8466,247,249,256
+88,627956,Census Town 627956 (Kunnathunad),census town,Ernakulam,Kunnathunad,31,117,8,72,39,21.934,3.87,1.778,33,6,2.51,1.78,,,,,,,,,,
+89,803284,Statutory Town 803284 (Kunnathunad),statutory town,Ernakulam,Kunnathunad,30,124,10,45,39,13.287,3.88,2.935,29,6,2.8,4.15,,,,,,,,,,
+90,627646,Elappully-I,village,Palakkad,Palakkad,38,65,0,476,38,24.974,2.94,1.522,39,0,6.71,0.0,23,0.3621,High,16.32,16.43,3.0836,3.4968,221,201,241
+91,627650,Census Town 627650 (Palakkad),census town,Palakkad,Palakkad,37,71,8,70,38,23.846,3.06,1.594,35,2,19.97,23.76,,,,,,,,,,
+92,628227,Aryad South  (Part),village,Alappuzha,Ambalappuzha,37,76,1,380,38,12.482,2.66,3.044,41,1,2.89,0.59,,,,,,,,,,
+93,627595,Lakkidi-Perur- II,village,Palakkad,Ottappalam,36,80,3,213,38,18.889,4.32,2.012,35,3,4.66,3.15,29,0.3542,High,15.37,16.46,1.7836,2.0433,246,257,240
+94,627170,Census Town 627170 (Hosdurg),census town,Kasaragod,Hosdurg,36,79,3,268,38,19.677,3.56,1.931,39,4,5.02,0.25,,,,,,,,,,
+95,627586,Pattithara,village,Palakkad,Ottappalam,35,87,5,138,38,26.157,4.94,1.453,33,5,3.76,1.45,22,0.3659,High,16.35,16.86,1.3065,1.5194,204,198,213
+96,628446,Census Town 628446 (Kollam),census town,Kollam,Kollam,35,90,6,106,38,12.722,3.94,2.987,36,4,2.36,1.35,,,,,,,,,,
+97,627169,Census Town 627169 (Hosdurg),census town,Kasaragod,Hosdurg,34,95,6,122,38,16.302,3.94,2.331,42,6,2.49,0.67,,,,,,,,,,
+98,628447,Census Town 628447 (Kollam),census town,Kollam,Kollam,33,99,9,65,38,16.31,3.88,2.33,30,8,2.52,1.44,,,,,,,,,,
+99,628443,Census Town 628443 (Kollam),census town,Kollam,Kollam,30,128,9,62,38,15.209,4.93,2.499,31,6,2.09,1.48,,,,,,,,,,
+100,628511,Census Town 628511 (Thiruvananthapuram),census town,Thiruvananthapuram,Thiruvananthapuram,27,146,13,27,38,9.714,4.18,3.912,31,11,4.06,4.22,,,,,,,,,,
+101,627355,Census Town 627355 (Vadakara),census town,Kozhikode,Vadakara,21,226,24,7,38,15.342,4.13,2.477,19,20,2.45,5.14,,,,,,,,,,
+102,627898,Kodakara,village,Thrissur,Mukundapuram,36,81,1,396,37,21.319,3.62,1.736,38,1,3.9,0.19,191,0.2146,Low,7.37,7.7,3.6904,3.6796,1074,1046,1099
+103,627988,Census Town 627988 (Paravur),census town,Ernakulam,Paravur,36,84,2,342,37,16.608,3.07,2.228,36,2,2.81,0.2,,,,,,,,,,
+104,628177,Census Town 628177 (Kottayam),census town,Kottayam,Kottayam,35,91,3,270,37,21.577,2.56,1.715,39,2,2.35,0.23,,,,,,,,,,
+105,803265,Statutory Town 803265 (Vadakara),statutory town,Kozhikode,Vadakara,32,106,5,167,37,21.046,3.81,1.758,30,5,2.56,0.32,,,,,,,,,,
+106,627164,Udinoor,village,Kasaragod,Hosdurg,32,108,8,81,37,12.204,2.06,3.032,29,9,2.04,0.61,41,0.3402,High,14.56,15.59,1.5174,1.676,302,313,303
+107,627174,Census Town 627174 (Hosdurg),census town,Kasaragod,Hosdurg,31,113,9,66,37,18.344,2.19,2.017,33,7,2.77,1.31,,,,,,,,,,
+108,627126,Census Town 627126 (Kasaragod),census town,Kasaragod,Kasaragod,30,126,11,38,37,8.112,4.44,4.561,33,13,2.42,3.26,,,,,,,,,,
+109,803282,Statutory Town 803282 (Mukundapuram),statutory town,Thrissur,Mukundapuram,36,85,0,477,36,13.976,3.06,2.576,32,0,2.47,0.0,,,,,,,,,,
+110,627229,Census Town 627229 (Kannur),census town,Kannur,Kannur,35,89,1,414,36,16.096,3.31,2.237,34,1,2.82,0.09,,,,,,,,,,
+111,627937,Census Town 627937 (Mukundapuram),census town,Thrissur,Mukundapuram,34,94,7,97,36,11.302,3.93,3.185,34,6,2.96,1.04,,,,,,,,,,
+112,627556,Census Town 627556 (Tirurangadi),census town,Malappuram,Tirurangadi,33,102,3,259,36,22.818,4.94,1.578,31,3,1.95,0.32,,,,,,,,,,
+113,628015,Census Town 628015 (Kanayannur),census town,Ernakulam,Kanayannur,31,121,7,85,36,14.451,2.09,2.491,28,6,2.09,2.66,,,,,,,,,,
+114,628518,Census Town 628518 (Thiruvananthapuram),census town,Thiruvananthapuram,Thiruvananthapuram,29,136,10,49,36,13.425,4.94,2.682,35,8,1.9,1.49,,,,,,,,,,
+115,627436,Census Town 627436 (Kozhikode),census town,Kozhikode,Kozhikode,28,142,9,67,36,12.948,3.44,2.78,28,5,1.68,1.31,,,,,,,,,,
+116,628366,Census Town 628366 (Karunagappally),census town,Kollam,Karunagappally,32,107,3,271,35,11.847,3.03,2.954,31,2,2.17,0.23,,,,,,,,,,
+117,803302,Statutory Town 803302 (Mavelikkara),statutory town,Alappuzha,Mavelikkara,31,112,5,151,35,11.288,3.81,3.101,32,3,3.3,0.84,,,,,,,,,,
+118,628283,Noornad,village,Alappuzha,Mavelikkara,31,119,5,140,35,20.92,4.19,1.673,27,4,2.24,1.41,12,0.4194,Very High,19.22,20.42,2.7995,2.9337,107,108,105
+119,803308,Statutory Town 803308 (Kollam),statutory town,Kollam,Kollam,30,130,5,132,35,17.849,2.63,1.961,33,4,1.98,3.23,,,,,,,,,,
+120,628536,Karumkulam,village,Thiruvananthapuram,Neyyattinkara,28,139,10,55,35,13.935,4.62,2.512,32,9,1.95,0.98,15,0.3891,High,17.2,18.83,6.5668,6.939,144,157,137
+121,628224,Census Town 628224 (Cherthala),census town,Alappuzha,Cherthala,33,96,3,277,34,12.37,3.19,2.749,31,1,6.53,0.19,,,,,,,,,,
+122,803287,Statutory Town 803287 (Paravur),statutory town,Ernakulam,Paravur,33,98,3,285,34,13.984,2.97,2.431,33,2,2.64,0.1,,,,,,,,,,
+123,803290,Statutory Town 803290 (Kanayannur),statutory town,Ernakulam,Kanayannur,33,100,2,335,34,16.667,2.47,2.04,33,2,2.38,0.23,,,,,,,,,,
+124,628193,Census Town 628193 (Changanassery),census town,Kottayam,Changanassery,32,104,3,229,34,11.602,4.44,2.931,31,3,2.86,0.68,,,,,,,,,,
+125,627921,Census Town 627921 (Mukundapuram),census town,Thrissur,Mukundapuram,32,105,2,320,34,17.779,4.69,1.912,28,2,2.66,0.37,,,,,,,,,,
+126,627642,Kodumba,village,Palakkad,Palakkad,31,114,4,200,34,18.604,3.19,1.828,37,2,2.73,0.44,218,0.1812,Very Low,5.16,5.93,3.6626,3.5424,1221,1211,1223
+127,627285,Census Town 627285 (Thalassery),census town,Kannur,Thalassery,30,122,5,144,34,12.753,4.81,2.666,25,5,3.61,1.08,,,,,,,,,,
+128,627561,Nannamukku,village,Malappuram,Ponnani,30,123,6,117,34,17.454,2.69,1.948,32,5,3.0,0.86,188,0.2184,Low,8.11,7.4,1.4586,1.7154,1056,977,1123
+129,803272,Statutory Town 803272 (Ponnani),statutory town,Malappuram,Ponnani,29,133,5,161,34,22.764,3.19,1.494,27,4,2.77,0.56,,,,,,,,,,
+130,628450,Census Town 628450 (Kollam),census town,Kollam,Kollam,28,138,8,76,34,17.095,4.63,1.989,29,5,2.46,1.11,,,,,,,,,,
+131,627362,Census Town 627362 (Vadakara),census town,Kozhikode,Vadakara,27,145,7,91,34,20.107,4.31,1.691,20,6,6.57,1.4,,,,,,,,,,
+132,628282,Chunakkara,village,Alappuzha,Mavelikkara,25,166,11,42,34,18.307,4.06,1.857,23,9,2.28,1.38,133,0.2572,Low,9.87,10.31,2.1008,2.1584,802,775,820
+133,627598,Census Town 627598 (Ottappalam),census town,Palakkad,Ottappalam,24,181,10,46,34,16.377,4.87,2.076,26,7,2.67,2.45,,,,,,,,,,
+134,627130,Census Town 627130 (Kasaragod),census town,Kasaragod,Kasaragod,22,214,18,14,34,9.662,4.19,3.519,21,16,1.98,1.18,,,,,,,,,,
+135,627976,Census Town 627976 (Aluva),census town,Ernakulam,Aluva,31,111,3,278,33,13.088,3.06,2.521,34,2,3.91,0.19,,,,,,,,,,
+136,628291,Census Town 628291 (Mavelikkara),census town,Alappuzha,Mavelikkara,30,127,5,141,33,14.481,3.56,2.279,29,5,2.37,1.33,,,,,,,,,,
+137,627290,Census Town 627290 (Thalassery),census town,Kannur,Thalassery,28,144,7,96,33,10.145,4.56,3.253,28,6,1.48,1.1,,,,,,,,,,
+138,803266,Statutory Town 803266 (Quilandy),statutory town,Kozhikode,Quilandy,26,153,7,99,33,29.23,3.94,1.129,27,5,3.2,0.76,,,,,,,,,,
+139,627280,Census Town 627280 (Thalassery),census town,Kannur,Thalassery,26,154,7,101,33,9.957,4.44,3.314,27,6,2.81,0.72,,,,,,,,,,
+140,627165,Census Town 627165 (Hosdurg),census town,Kasaragod,Hosdurg,25,165,12,36,33,12.899,4.69,2.558,25,11,2.5,1.34,,,,,,,,,,
+141,628451,Census Town 628451 (Kollam),census town,Kollam,Kollam,31,116,2,305,32,15.957,3.19,2.005,32,2,2.55,0.61,,,,,,,,,,
+142,628266,Census Town 628266 (Karthikappally),census town,Alappuzha,Karthikappally,31,118,1,401,32,9.834,3.28,3.254,30,1,2.26,0.14,,,,,,,,,,
+143,627223,Census Town 627223 (Kannur),census town,Kannur,Kannur,30,125,6,126,32,18.785,3.69,1.703,29,6,2.77,0.43,,,,,,,,,,
+144,627616,Mannarkad-II,village,Palakkad,Mannarkad,30,129,2,328,32,17.677,4.37,1.81,27,2,2.0,0.29,24,0.3621,High,16.28,16.47,2.2052,2.3332,222,203,239
+145,628255,Arattupuzha,village,Alappuzha,Karthikappally,27,149,5,156,32,22.494,1.41,1.423,27,5,2.15,0.73,229,0.1503,Very Low,2.84,4.55,1.9044,1.9093,1291,1296,1275
+146,627219,Mattool,village,Kannur,Kannur,26,160,8,73,32,13.942,2.44,2.295,28,7,1.74,1.56,130,0.2589,Low,9.43,10.99,1.4246,1.4033,787,827,747
+147,803286,Statutory Town 803286 (Aluva),statutory town,Ernakulam,Aluva,25,175,7,83,32,12.726,3.62,2.515,29,4,1.64,3.48,,,,,,,,,,
+148,628222,Census Town 628222 (Cherthala),census town,Alappuzha,Cherthala,31,110,0,478,31,15.735,2.84,1.97,27,0,4.45,0.0,,,,,,,,,,
+149,628363,Census Town 628363 (Karunagappally),census town,Kollam,Karunagappally,31,115,0,479,31,13.665,3.41,2.269,28,0,2.62,0.0,,,,,,,,,,
+150,627713,Census Town 627713 (Alathur),census town,Palakkad,Alathur,29,135,2,346,31,18.884,4.88,1.642,25,2,2.03,0.19,,,,,,,,,,
+151,627121,Census Town 627121 (Kasaragod),census town,Kasaragod,Kasaragod,23,205,9,69,31,7.844,4.06,3.952,26,8,1.53,0.66,,,,,,,,,,
+152,628538,Vizhinjam (Part),village,Thiruvananthapuram,Neyyattinkara,22,211,13,35,31,8.627,4.63,3.593,27,8,2.43,1.45,,,,,,,,,,
+153,628370,Census Town 628370 (Karunagappally),census town,Kollam,Karunagappally,30,131,0,480,30,6.938,3.06,4.324,31,0,1.87,0.0,,,,,,,,,,
+154,628144,Vadayar,village,Kottayam,Vaikom,29,134,2,317,30,19.939,2.94,1.505,28,2,2.5,0.42,124,0.2638,Low,10.26,10.72,1.9022,1.8962,757,726,771
+155,627163,Padne,village,Kasaragod,Hosdurg,27,148,6,118,30,14.427,2.06,2.079,29,6,2.92,0.8,59,0.3209,High,13.31,14.53,1.5394,1.6543,388,402,386
+156,803295,Statutory Town 803295 (Vaikom),statutory town,Kottayam,Vaikom,27,151,3,246,30,14.51,2.57,2.068,28,2,1.46,0.41,,,,,,,,,,
+157,627958,Census Town 627958 (Kunnathunad),census town,Ernakulam,Kunnathunad,25,177,7,89,30,9.48,3.81,3.165,20,4,1.45,1.48,,,,,,,,,,
+158,627564,Census Town 627564 (Ponnani),census town,Malappuram,Ponnani,24,188,6,108,30,20.622,4.06,1.455,25,5,2.11,1.12,,,,,,,,,,
+159,627138,Chithari,village,Kasaragod,Hosdurg,23,197,11,40,30,14.742,4.19,2.035,21,9,2.88,1.53,105,0.2832,Medium,11,12.32,1.54,1.6304,613,636,585
+160,627341,Onchiam,village,Kozhikode,Vadakara,23,196,8,79,30,9.207,3.56,3.258,24,7,3.04,0.95,226,0.1551,Very Low,3.92,4.02,1.8088,1.7244,1285,1273,1288
+161,627363,Census Town 627363 (Vadakara),census town,Kozhikode,Vadakara,19,256,14,24,30,16.153,4.94,1.857,18,12,4.63,3.74,,,,,,,,,,
+162,627125,Census Town 627125 (Kasaragod),census town,Kasaragod,Kasaragod,28,137,3,276,29,4.264,3.94,6.801,33,2,3.06,0.2,,,,,,,,,,
+163,628260,Census Town 628260 (Karthikappally),census town,Alappuzha,Karthikappally,28,140,1,457,29,13.004,3.03,2.23,27,1,1.92,0.03,,,,,,,,,,
+164,628274,Cheriyanad,village,Alappuzha,Chengannur,27,147,2,358,29,14.164,4.31,2.047,24,2,3.0,0.12,167,0.2344,Low,8.96,8.47,2.2662,2.6382,954,881,1029
+165,627553,Census Town 627553 (Tirurangadi),census town,Malappuram,Tirurangadi,27,150,2,311,29,18.151,4.13,1.598,26,2,1.82,0.44,,,,,,,,,,
+166,627987,Census Town 627987 (Paravur),census town,Ernakulam,Paravur,26,155,4,188,29,18.022,2.94,1.609,29,3,2.66,0.71,,,,,,,,,,
+167,627914,Kizhakkummuri,village,Thrissur,Mukundapuram,25,163,6,111,29,13.752,4.44,2.109,30,7,5.39,1.0,,,,,,,,,,
+168,627617,Pottassery- I,village,Palakkad,Mannarkad,25,176,4,169,29,21.04,4.88,1.378,25,2,1.63,3.45,7,0.4538,Very High,20.55,23.26,1.3752,1.5376,68,77,67
+169,627550,Census Town 627550 (Tirurangadi),census town,Malappuram,Tirurangadi,25,169,5,163,29,15.123,4.87,1.918,26,4,2.13,0.47,,,,,,,,,,
+170,628452,Edava,village,Thiruvananthapuram,Chirayinkeezhu,24,182,7,102,29,8.382,3.93,3.46,22,4,2.47,0.53,221,0.1667,Very Low,4.17,5.18,3.4343,3.4216,1255,1262,1249
+171,628257,Census Town 628257 (Karthikappally),census town,Alappuzha,Karthikappally,24,190,5,149,29,14.396,3.22,2.014,24,4,1.95,0.91,,,,,,,,,,
+172,627672,Nemmara,village,Palakkad,Chittur,24,193,7,87,29,17.161,3.88,1.69,23,3,1.12,1.62,70,0.312,Medium,13.41,13.33,1.906,1.9926,434,394,483
+173,628265,Census Town 628265 (Karthikappally),census town,Alappuzha,Karthikappally,28,141,0,481,28,14.612,2.47,1.916,25,0,1.71,0.0,,,,,,,,,,
+174,628358,Clappana,village,Kollam,Karunagappally,28,143,0,482,28,10.705,3.16,2.616,26,0,1.61,0.0,234,0.104,Very Low,0.9,0.91,4.0286,4.0924,1326,1320,1327
+175,627810,Census Town 627810 (Chavakkad),census town,Thrissur,Chavakkad,26,152,2,349,28,13.873,3.06,2.018,27,2,3.68,0.17,,,,,,,,,,
+176,628369,Census Town 628369 (Karunagappally),census town,Kollam,Karunagappally,26,161,3,240,28,7.442,2.84,3.762,19,3,1.64,0.51,,,,,,,,,,
+177,628279,Vettiyar,village,Alappuzha,Mavelikkara,26,162,4,206,28,14.688,4.44,1.906,27,3,1.56,0.33,51,0.3318,High,15.32,13.76,2.9543,3.1066,339,261,446
+178,627905,Alur,village,Thrissur,Mukundapuram,25,174,5,134,28,17.677,3.81,1.584,23,4,1.66,1.99,54,0.3289,High,14.37,14.4,2.5245,3.1234,356,319,391
+179,803271,Statutory Town 803271 (Tirur),statutory town,Malappuram,Tirur,25,164,5,152,28,16.582,4.19,1.689,25,4,2.81,0.82,,,,,,,,,,
+180,627645,Elappully-II,village,Palakkad,Palakkad,25,167,3,235,28,23.901,2.81,1.171,24,3,2.25,0.56,,,,,,,,,,
+181,627226,Census Town 627226 (Kannur),census town,Kannur,Kannur,25,168,3,260,28,14.751,3.31,1.898,25,2,2.23,0.31,,,,,,,,,,
+182,628229,Ambalappuzha,village,Alappuzha,Ambalappuzha,24,194,4,212,28,7.92,2.72,3.535,23,3,1.0,0.19,232,0.1186,Very Low,1.13,2.46,5.8494,5.1954,1318,1319,1313
+183,627906,Thazhekkad,village,Thrissur,Mukundapuram,23,198,5,157,28,13.268,3.81,2.11,23,4,2.53,0.62,67,0.3134,Medium,13.68,13.22,2.3052,2.6764,428,372,498
+184,628535,Thirupuram,village,Thiruvananthapuram,Neyyattinkara,23,208,6,113,28,16.895,3.56,1.657,21,6,1.43,0.95,47,0.3338,High,14.73,14.63,4.0136,3.9298,330,295,379
+185,627281,Census Town 627281 (Thalassery),census town,Kannur,Thalassery,21,221,10,53,28,10.039,3.81,2.789,23,7,4.72,1.09,,,,,,,,,,
+186,627537,Census Town 627537 (Tirur),census town,Malappuram,Tirur,21,223,8,77,28,17.525,4.62,1.598,19,5,3.09,1.11,,,,,,,,,,
+187,628019,Census Town 628019 (Kanayannur),census town,Ernakulam,Kanayannur,21,227,7,92,28,11.781,4.06,2.377,25,4,2.26,1.39,,,,,,,,,,
+188,627968,Manjapra,village,Ernakulam,Aluva,21,230,7,98,28,22.459,4.12,1.247,19,5,1.78,0.88,162,0.2379,Low,8.24,9.66,2.2954,2.3304,935,959,898
+189,627359,Census Town 627359 (Vadakara),census town,Kozhikode,Vadakara,18,278,11,44,28,18.291,3.69,1.531,17,9,1.53,0.84,,,,,,,,,,
+190,627790,Nattika,village,Thrissur,Chavakkad,26,157,3,284,27,9.532,2.94,2.833,20,2,2.02,0.11,76,0.3062,Medium,12.85,13.21,3.3891,3.5609,468,446,501
+191,628276,Census Town 628276 (Chengannur),census town,Alappuzha,Chengannur,26,156,1,424,27,8.542,3.68,3.161,26,1,2.03,0.07,,,,,,,,,,
+192,627907,Kottanellur,village,Thrissur,Mukundapuram,24,178,5,135,27,11.301,3.69,2.389,24,2,3.64,1.86,108,0.2791,Medium,11.28,11.53,2.0329,2.2564,636,606,684
+193,627248,Census Town 627248 (Kannur),census town,Kannur,Kannur,24,187,5,150,27,11.103,4.94,2.432,20,6,2.14,0.91,,,,,,,,,,
+194,628155,Arpookara,village,Kottayam,Kottayam,24,184,3,261,27,24.571,2.19,1.099,23,3,2.33,0.3,55,0.3284,High,14.82,13.87,2.1906,2.4025,361,289,434
+195,628213,Mararikkulam North,village,Alappuzha,Cherthala,23,202,6,104,27,17.193,3.19,1.57,22,4,1.76,1.76,127,0.2616,Low,7.95,12.87,4.5264,3.4118,770,994,533
+196,627551,Census Town 627551 (Tirurangadi),census town,Malappuram,Tirurangadi,23,207,6,124,27,18.348,4.44,1.472,23,4,1.47,0.55,,,,,,,,,,
+197,627167,Census Town 627167 (Hosdurg),census town,Kasaragod,Hosdurg,23,206,5,168,27,5.754,3.81,4.692,29,4,1.53,0.28,,,,,,,,,,
+198,627661,Ozhalapathy,village,Palakkad,Chittur,20,241,8,71,27,21.472,3.31,1.257,21,3,2.88,2.96,101,0.2862,Medium,11.26,12.42,1.5282,1.6644,590,609,573
+199,627999,Census Town 627999 (Kochi),census town,Ernakulam,Kochi,18,271,9,59,27,16.444,1.94,1.642,19,7,2.21,2.4,,,,,,,,,,
+200,628367,Census Town 628367 (Karunagappally),census town,Kollam,Karunagappally,26,158,0,483,26,8.467,3.19,3.071,28,0,1.85,0.0,,,,,,,,,,
+201,627439,Census Town 627439 (Kozhikode),census town,Kozhikode,Kozhikode,26,159,0,484,26,6.526,3.69,3.984,26,0,1.76,0.0,,,,,,,,,,
+202,627972,Census Town 627972 (Aluva),census town,Ernakulam,Aluva,25,172,2,300,26,10.732,3.44,2.423,20,2,1.74,0.78,,,,,,,,,,
+203,627228,Census Town 627228 (Kannur),census town,Kannur,Kannur,25,173,1,385,26,15.244,2.81,1.706,29,1,1.67,0.33,,,,,,,,,,
+204,627940,Census Town 627940 (Mukundapuram),census town,Thrissur,Mukundapuram,24,179,4,175,26,12.006,3.56,2.166,18,2,2.97,1.28,,,,,,,,,,
+205,628287,Census Town 628287 (Mavelikkara),census town,Alappuzha,Mavelikkara,24,192,2,373,26,12.231,3.35,2.126,21,1,1.64,0.06,,,,,,,,,,
+206,628472,Sarkara-Chirayinkeezhu,village,Thiruvananthapuram,Chirayinkeezhu,23,201,4,198,26,10.526,3.19,2.47,26,3,2.25,0.45,,,,,,,,,,
+207,628231,Purakkad,village,Alappuzha,Ambalappuzha,22,215,4,199,26,24.586,1.28,1.058,29,3,1.76,0.45,195,0.207,Very Low,7.1,7.06,1.9018,1.8642,1109,1071,1153
+208,628275,Venmony,village,Alappuzha,Chengannur,21,222,6,130,26,19.248,4.81,1.351,24,4,3.34,0.21,69,0.3127,Medium,13.49,13.34,2.1434,2.4349,432,387,481
+209,628453,Ayiroor,village,Thiruvananthapuram,Chirayinkeezhu,21,234,5,165,26,17.958,4.18,1.448,15,5,1.49,0.44,189,0.2182,Low,7.85,7.65,3.2688,3.5776,1057,1007,1105
+210,627886,Karalam (Part),village,Thrissur,Mukundapuram,20,245,7,95,26,13.458,3.06,1.932,19,3,1.91,1.12,,,,,,,,,,
+211,627237,Census Town 627237 (Kannur),census town,Kannur,Kannur,20,255,6,128,26,9.799,4.31,2.653,21,5,1.15,0.36,,,,,,,,,,
+212,627361,Census Town 627361 (Vadakara),census town,Kozhikode,Vadakara,19,269,7,94,26,13.688,4.06,1.899,15,4,1.25,1.13,,,,,,,,,,
+213,627664,Valiyavallampathy,village,Palakkad,Chittur,25,170,0,485,25,15.699,4.06,1.592,20,0,2.01,0.0,90,0.2927,Medium,12.05,12.39,1.7476,1.8658,551,520,575
+214,628017,Census Town 628017 (Kanayannur),census town,Ernakulam,Kanayannur,25,171,0,486,25,24.58,1.19,1.017,26,0,1.77,0.0,,,,,,,,,,
+215,627892,Chengallur,village,Thrissur,Mukundapuram,24,191,3,222,25,9.184,4.06,2.722,22,2,1.92,0.92,171,0.2321,Low,8.56,8.61,2.9101,3.1943,973,932,1017
+216,627659,Kozhinjampara,village,Palakkad,Chittur,24,183,1,405,25,11.519,3.69,2.17,28,1,2.36,0.13,88,0.2933,Medium,12.42,12.09,2.7854,2.9566,543,489,619
+217,627435,Census Town 627435 (Kozhikode),census town,Kozhikode,Kozhikode,22,212,3,237,25,12.223,4.19,2.045,24,3,2.24,0.54,,,,,,,,,,
+218,627530,Census Town 627530 (Tirur),census town,Malappuram,Tirur,22,218,3,254,25,16.063,3.44,1.556,23,3,1.66,0.35,,,,,,,,,,
+219,627565,Census Town 627565 (Ponnani),census town,Malappuram,Ponnani,21,228,4,177,25,20.87,3.07,1.198,15,4,2.17,1.17,,,,,,,,,,
+220,627913,Melur,village,Thrissur,Mukundapuram,20,250,6,103,25,22.368,4.12,1.118,16,6,1.49,2.18,72,0.3109,Medium,13.35,13.26,2.7788,3.1538,438,399,491
+221,627974,Census Town 627974 (Aluva),census town,Ernakulam,Aluva,19,268,6,107,25,8.724,2.94,2.866,15,4,1.43,1.31,,,,,,,,,,
+222,628432,Kizhakkekallada,village,Kollam,Kollam,24,180,0,487,24,13.352,3.82,1.797,22,0,2.76,0.0,193,0.2112,Very Low,7.29,7.37,2.7501,3.0522,1093,1054,1126
+223,628439,Census Town 628439 (Kollam),census town,Kollam,Kollam,24,185,0,488,24,17.409,0.0,1.379,22,0,2.3,0.0,,,,,,,,,,
+224,627864,Census Town 627864 (Thrissur),census town,Thrissur,Thrissur,24,186,0,489,24,6.194,3.56,3.875,20,0,2.2,0.0,,,,,,,,,,
+225,627882,Census Town 627882 (Kodungallur),census town,Thrissur,Kodungallur,24,189,0,490,24,12.063,2.81,1.99,21,0,1.97,0.0,,,,,,,,,,
+226,627778,Census Town 627778 (Talappilly),census town,Thrissur,Talappilly,23,195,1,415,24,12.438,4.38,1.93,24,1,3.18,0.09,,,,,,,,,,
+227,627636,Parli-II,village,Palakkad,Palakkad,23,203,2,304,24,14.949,4.62,1.605,24,2,1.65,0.72,45,0.3363,High,14.04,15.65,2.0498,2.0825,318,344,297
+228,627238,Census Town 627238 (Kannur),census town,Kannur,Kannur,23,204,1,417,24,8.241,3.94,2.912,28,1,1.55,0.08,,,,,,,,,,
+229,628209,Pattanakkad,village,Alappuzha,Cherthala,22,216,4,190,24,15.244,2.84,1.574,20,3,1.73,0.65,117,0.2702,Medium,10.51,11.24,2.6656,2.6306,708,693,718
+230,627992,Census Town 627992 (Paravur),census town,Ernakulam,Paravur,21,232,4,174,24,10.738,3.44,2.235,18,2,1.63,1.33,,,,,,,,,,
+231,628544,Census Town 628544 (Neyyattinkara),census town,Thiruvananthapuram,Neyyattinkara,21,231,6,125,24,11.648,4.56,2.06,23,5,1.71,0.46,,,,,,,,,,
+232,627700,Melarcode,village,Palakkad,Alathur,20,247,5,136,24,25.131,4.87,0.955,19,3,1.76,1.84,77,0.3041,Medium,11.68,14.18,2.179,2.1244,478,561,408
+233,627563,Census Town 627563 (Ponnani),census town,Malappuram,Ponnani,20,248,4,207,24,21.628,2.19,1.11,24,3,1.68,0.3,,,,,,,,,,
+234,627524,Vettom,village,Malappuram,Tirur,16,317,8,80,24,15.908,3.44,1.509,17,7,1.4,0.64,107,0.2799,Medium,10.42,12.52,1.5722,1.5774,629,706,565
+235,627179,Kankole,village,Kannur,Taliparamba,10,456,16,15,24,16.94,4.06,1.417,7,10,1.61,3.6,197,0.2055,Very Low,6.37,7.65,1.4399,1.3147,1118,1134,1107
+236,627926,Census Town 627926 (Mukundapuram),census town,Thrissur,Mukundapuram,23,199,0,491,23,14.088,2.81,1.633,25,0,2.48,0.0,,,,,,,,,,
+237,627122,Census Town 627122 (Kasaragod),census town,Kasaragod,Kasaragod,23,200,1,470,23,3.697,3.93,6.221,26,0,2.31,0.0,,,,,,,,,,
+238,628254,Thrikkunnapuzha,village,Alappuzha,Karthikappally,22,213,1,386,23,11.896,2.59,1.933,18,1,2.19,0.31,200,0.2037,Very Low,6.96,6.8,1.9614,2.0465,1125,1080,1175
+239,628440,Census Town 628440 (Kollam),census town,Kollam,Kollam,22,217,1,432,23,9.376,3.32,2.453,21,1,1.7,0.05,,,,,,,,,,
+240,627511,Pariyapuram,village,Malappuram,Tirur,21,224,2,326,23,12.308,3.82,1.869,20,2,2.48,0.31,,,,,,,,,,
+241,627899,Mattathur,village,Thrissur,Mukundapuram,21,229,3,258,23,22.031,4.37,1.044,19,2,1.89,0.33,181,0.2243,Low,7.82,8.42,1.9165,2.0694,1021,1013,1035
+242,627930,Census Town 627930 (Mukundapuram),census town,Thrissur,Mukundapuram,21,233,3,239,23,9.695,2.84,2.372,19,3,1.62,0.52,,,,,,,,,,
+243,627283,Census Town 627283 (Thalassery),census town,Kannur,Thalassery,21,237,3,288,23,10.278,4.32,2.238,21,1,1.25,0.07,,,,,,,,,,
+244,627971,Census Town 627971 (Aluva),census town,Ernakulam,Aluva,20,242,3,233,23,9.946,3.44,2.312,19,3,2.6,0.59,,,,,,,,,,
+245,627552,Census Town 627552 (Tirurangadi),census town,Malappuram,Tirurangadi,20,254,4,172,23,14.375,4.06,1.6,17,1,1.19,1.56,,,,,,,,,,
+246,627220,Census Town 627220 (Kannur),census town,Kannur,Kannur,20,246,4,185,23,15.439,3.06,1.49,22,4,1.84,0.78,,,,,,,,,,
+247,628016,Census Town 628016 (Kanayannur),census town,Ernakulam,Kanayannur,18,276,7,86,23,21.424,0.34,1.074,17,5,1.66,2.37,,,,,,,,,,
+248,628357,Alappad,village,Kollam,Karunagappally,17,294,9,68,23,8.603,3.06,2.673,17,6,1.49,1.25,233,0.1135,Very Low,1.6,1.36,3.3005,3.3777,1320,1317,1325
+249,628012,Census Town 628012 (Kanayannur),census town,Ernakulam,Kanayannur,17,304,6,119,23,10.816,2.81,2.126,16,5,0.84,0.75,,,,,,,,,,
+250,627663,Kozhipathy,village,Palakkad,Chittur,22,209,1,429,22,28.575,4.19,0.77,17,1,4.37,0.06,126,0.2625,Low,10.11,10.72,1.2702,1.36,764,743,772
+251,627980,Census Town 627980 (Aluva),census town,Ernakulam,Aluva,22,210,0,492,22,7.467,3.07,2.946,29,0,2.56,0.0,,,,,,,,,,
+252,803278,Statutory Town 803278 (Chavakkad),statutory town,Thrissur,Chavakkad,22,219,0,493,22,6.38,3.78,3.448,26,0,1.63,0.0,,,,,,,,,,
+253,628253,Pallippad,village,Alappuzha,Karthikappally,22,220,0,494,22,11.281,2.72,1.95,22,0,1.38,0.0,187,0.2185,Low,7.12,8.45,2.7674,2.6341,1055,1068,1030
+254,803296,Statutory Town 803296 (Kottayam),statutory town,Kottayam,Kottayam,21,236,1,458,22,15.11,4.44,1.456,20,1,1.42,0.03,,,,,,,,,,
+255,628226,Kalavoor,village,Alappuzha,Ambalappuzha,21,239,1,418,22,13.135,3.03,1.675,21,1,1.16,0.08,73,0.3091,Medium,12.99,13.43,3.3796,3.5228,451,435,472
+256,628157,Onamthuruth,village,Kottayam,Kottayam,20,240,2,347,22,12.355,2.94,1.781,18,2,2.99,0.18,65,0.3161,Medium,13.33,13.93,1.8382,1.9146,418,400,427
+257,627693,Kuzhalmannam-I,village,Palakkad,Alathur,19,267,3,214,22,18.124,3.69,1.214,18,2,1.69,2.55,140,0.2523,Low,9.52,10.08,2.6341,2.8347,837,816,845
+258,627714,Perumpilavu,village,Thrissur,Talappilly,19,266,3,221,22,9.96,4.81,2.209,17,2,1.73,0.95,32,0.3528,High,14.82,16.87,1.9064,2.1178,253,290,212
+259,628221,Census Town 628221 (Cherthala),census town,Alappuzha,Cherthala,18,270,4,179,22,18.125,2.81,1.214,18,3,2.67,1.1,,,,,,,,,,
+260,627911,Vadakkumbhagom,village,Thrissur,Mukundapuram,17,290,6,121,22,5.84,3.68,3.767,16,4,1.94,0.69,160,0.24,Low,9.29,8.82,2.3252,2.5704,921,840,993
+261,628258,Census Town 628258 (Karthikappally),census town,Alappuzha,Karthikappally,17,292,5,162,22,8.175,2.91,2.691,15,3,1.66,0.48,,,,,,,,,,
+262,627092,Edanad,village,Kasaragod,Kasaragod,12,409,11,43,22,7.899,4.44,2.785,11,14,0.75,1.1,75,0.3072,Medium,12.68,13.5,1.6179,1.5831,462,459,466
+263,628290,Census Town 628290 (Mavelikkara),census town,Alappuzha,Mavelikkara,21,225,0,495,21,10.257,3.47,2.047,19,0,2.46,0.0,,,,,,,,,,
+264,628365,Census Town 628365 (Karunagappally),census town,Kollam,Karunagappally,21,235,0,496,21,3.53,3.47,5.949,21,0,1.44,0.0,,,,,,,,,,
+265,628225,Census Town 628225 (Cherthala),census town,Alappuzha,Cherthala,21,238,1,433,21,11.345,3.03,1.851,21,1,1.18,0.05,,,,,,,,,,
+266,628259,Census Town 628259 (Karthikappally),census town,Alappuzha,Karthikappally,20,243,2,329,21,7.636,3.28,2.75,23,2,2.48,0.29,,,,,,,,,,
+267,627877,Census Town 627877 (Kodungallur),census town,Thrissur,Kodungallur,20,244,3,251,21,6.005,3.09,3.497,23,2,2.39,0.36,,,,,,,,,,
+268,627811,Census Town 627811 (Chavakkad),census town,Thrissur,Chavakkad,20,249,2,364,21,10.48,2.81,2.004,20,1,1.5,0.1,,,,,,,,,,
+269,627792,Census Town 627792 (Chavakkad),census town,Thrissur,Chavakkad,19,259,2,351,21,9.771,3.22,2.149,16,1,2.37,0.15,,,,,,,,,,
+270,627544,Census Town 627544 (Tirurangadi),census town,Malappuram,Tirurangadi,18,277,3,236,21,11.824,3.43,1.776,16,3,1.6,0.55,,,,,,,,,,
+271,628293,Kadapra,village,Pathanamthitta,Thiruvalla,18,275,3,286,21,17.168,4.31,1.223,17,3,1.71,0.1,27,0.3572,High,16.08,16.07,2.5764,2.8007,237,217,263
+272,628150,Vechoor,village,Kottayam,Vaikom,18,286,3,255,21,29.94,0.97,0.701,16,3,0.93,0.35,219,0.1799,Very Low,4.81,6.13,1.501,1.4448,1226,1230,1214
+273,628250,Karuvatta,village,Alappuzha,Karthikappally,17,297,5,158,21,14.28,2.34,1.471,16,5,1.33,0.61,158,0.2407,Low,9.59,8.59,1.7578,1.8632,916,807,1019
+274,627216,Census Town 627216 (Taliparamba),census town,Kannur,Taliparamba,17,296,5,166,21,8.345,4.44,2.516,17,6,1.36,0.4,,,,,,,,,,
+275,627100,Kalnad,village,Kasaragod,Kasaragod,16,315,6,127,21,8.59,4.37,2.445,13,5,1.5,0.42,61,0.3202,High,12.87,14.9,2.7798,2.6248,395,444,356
+276,627382,Chengottukavu,village,Kozhikode,Quilandy,15,349,6,110,21,14.416,4.06,1.457,13,4,0.79,1.02,224,0.1602,Very Low,3.47,5.12,1.627,1.5644,1275,1281,1255
+277,627129,Census Town 627129 (Kasaragod),census town,Kasaragod,Kasaragod,13,392,15,22,21,3.995,4.05,5.257,18,11,0.74,1.21,,,,,,,,,,
+278,627865,Census Town 627865 (Thrissur),census town,Thrissur,Thrissur,20,251,0,497,20,6.096,4.06,3.281,22,0,1.37,0.0,,,,,,,,,,
+279,627239,Census Town 627239 (Kannur),census town,Kannur,Kannur,20,252,0,498,20,7.746,3.44,2.582,23,0,1.29,0.0,,,,,,,,,,
+280,627854,Census Town 627854 (Thrissur),census town,Thrissur,Thrissur,20,253,0,499,20,5.031,3.94,3.975,22,0,1.25,0.0,,,,,,,,,,
+281,627895,Muriyad,village,Thrissur,Mukundapuram,19,257,3,226,20,8.449,2.94,2.367,20,3,2.9,0.75,56,0.3229,High,13.7,14.37,2.1916,2.5317,376,370,396
+282,628281,Perungala,village,Alappuzha,Mavelikkara,19,258,1,442,20,7.454,3.59,2.683,21,1,2.59,0.04,81,0.3007,Medium,12.52,12.88,2.9808,3.397,502,479,531
+283,627559,Veliyankode,village,Malappuram,Ponnani,19,260,1,399,20,17.29,2.94,1.157,17,1,2.3,0.15,1,0.6893,Very High,38.21,33.65,1.6745,3.9322,16,13,22
+284,627994,Pallippuram,village,Ernakulam,Kochi,18,279,2,327,20,11.941,2.55,1.675,16,2,1.46,0.3,196,0.2058,Very Low,6.36,7.69,3.1532,3.2486,1116,1135,1101
+285,628014,Census Town 628014 (Kanayannur),census town,Ernakulam,Kanayannur,18,282,2,348,20,5.758,4.44,3.473,17,1,1.25,0.18,,,,,,,,,,
+286,628149,Thalayazham,village,Kottayam,Vaikom,18,287,2,336,20,22.783,2.31,0.878,18,2,0.88,0.22,228,0.1523,Very Low,3.71,3.9,1.5398,1.5406,1289,1276,1291
+287,627423,Census Town 627423 (Kozhikode),census town,Kozhikode,Kozhikode,17,300,4,191,20,17.262,4.87,1.159,12,4,1.24,0.64,,,,,,,,,,
+288,628264,Census Town 628264 (Karthikappally),census town,Alappuzha,Karthikappally,17,301,3,262,20,10.222,3.09,1.957,17,2,1.03,0.3,,,,,,,,,,
+289,627567,Parudur,village,Palakkad,Ottappalam,16,310,5,143,20,23.191,4.19,0.862,12,4,2.01,1.09,25,0.3621,High,15.78,16.99,1.2138,1.4572,220,234,205
+290,627983,Census Town 627983 (Paravur),census town,Ernakulam,Paravur,16,318,4,180,20,23.684,3.06,0.844,13,3,1.31,1.06,,,,,,,,,,
+291,627631,Mankara,village,Palakkad,Palakkad,14,364,7,84,20,21.318,4.88,0.938,13,3,0.91,3.31,174,0.2301,Low,8.08,8.86,1.2784,1.365,986,981,985
+292,627512,Tanur,village,Malappuram,Tirur,14,352,6,112,20,8.079,3.44,2.476,13,5,3.19,0.98,,,,,,,,,,
+293,627679,Kollengode-I,village,Palakkad,Chittur,13,384,7,100,20,17.461,3.19,1.145,13,3,1.2,0.73,95,0.2904,Medium,11.02,13.18,2.5986,2.555,568,634,502
+294,627358,Census Town 627358 (Vadakara),census town,Kozhikode,Vadakara,12,398,8,75,20,16.728,3.81,1.196,11,7,1.48,1.39,,,,,,,,,,
+295,627924,Census Town 627924 (Mukundapuram),census town,Thrissur,Mukundapuram,19,262,1,443,19,11.049,3.44,1.72,19,1,2.06,0.04,,,,,,,,,,
+296,628262,Census Town 628262 (Karthikappally),census town,Alappuzha,Karthikappally,19,261,0,500,19,7.194,3.41,2.641,20,0,2.07,0.0,,,,,,,,,,
+297,627669,Vadavannur,village,Palakkad,Chittur,19,263,0,501,19,16.978,3.19,1.119,17,0,1.88,0.0,131,0.2588,Low,9.71,10.68,2.2173,2.262,788,792,775
+298,628431,Mundrothuruth,village,Kollam,Kollam,19,264,0,502,19,13.21,1.07,1.438,12,0,1.88,0.0,170,0.2325,Low,9.13,8.06,2.1695,2.699,969,863,1067
+299,627701,Kavasseri-I,village,Palakkad,Alathur,19,265,0,503,19,14.345,4.81,1.325,19,0,1.85,0.0,31,0.3534,High,14.95,16.8,2.0303,2.2442,250,281,218
+300,627873,Census Town 627873 (Kodungallur),census town,Thrissur,Kodungallur,18,272,1,402,19,9.162,3.44,2.074,19,1,1.87,0.14,,,,,,,,,,
+301,628263,Census Town 628263 (Karthikappally),census town,Alappuzha,Karthikappally,18,280,2,337,19,12.33,3.22,1.541,18,2,1.37,0.22,,,,,,,,,,
+302,627796,Census Town 627796 (Chavakkad),census town,Thrissur,Chavakkad,18,281,2,330,19,8.993,2.81,2.113,21,2,1.28,0.28,,,,,,,,,,
+303,627437,Census Town 627437 (Kozhikode),census town,Kozhikode,Kozhikode,18,283,1,425,19,8.152,3.07,2.331,21,1,1.24,0.07,,,,,,,,,,
+304,627590,Thirumittacode-I,village,Palakkad,Ottappalam,18,285,1,388,19,11.892,4.63,1.598,18,1,1.04,0.27,46,0.3344,High,13.77,15.7,1.2843,1.4646,326,365,289
+305,628289,Census Town 628289 (Mavelikkara),census town,Alappuzha,Mavelikkara,18,284,2,361,19,10.678,4.07,1.779,18,1,1.06,0.11,,,,,,,,,,
+306,627692,Thenkurissi-II,village,Palakkad,Alathur,17,288,2,297,19,15.614,4.81,1.217,18,1,2.8,0.92,14,0.3938,High,16.92,19.69,2.2563,2.2504,136,171,115
+307,627774,Census Town 627774 (Talappilly),census town,Thrissur,Talappilly,17,295,2,312,19,5.065,4.44,3.751,15,2,1.49,0.44,,,,,,,,,,
+308,627777,Census Town 627777 (Talappilly),census town,Thrissur,Talappilly,17,293,3,273,19,7.022,4.31,2.706,22,1,1.51,0.21,,,,,,,,,,
+309,627957,Census Town 627957 (Kunnathunad),census town,Ernakulam,Kunnathunad,16,307,3,256,19,9.362,3.31,2.029,17,2,3.24,0.35,,,,,,,,,,
+310,627641,Kannadi-II,village,Palakkad,Palakkad,16,322,3,245,19,11.374,2.56,1.67,15,3,1.15,0.42,102,0.285,Medium,11.47,12.06,3.2745,3.4484,600,583,627
+311,627852,Census Town 627852 (Thrissur),census town,Thrissur,Thrissur,15,331,4,176,19,6.678,3.32,2.845,13,3,2.21,1.19,,,,,,,,,,
+312,628505,Kadinamkulam,village,Thiruvananthapuram,Thiruvananthapuram,15,345,4,173,19,11.831,2.18,1.606,16,4,0.96,1.4,148,0.2481,Low,9.34,9.76,3.7452,3.9304,865,834,884
+313,627249,Census Town 627249 (Kannur),census town,Kannur,Kannur,15,351,4,178,19,8.288,2.81,2.292,13,3,0.55,1.16,,,,,,,,,,
+314,627928,Census Town 627928 (Mukundapuram),census town,Thrissur,Mukundapuram,14,365,5,145,19,8.949,3.44,2.123,14,3,0.91,1.08,,,,,,,,,,
+315,627871,Padinjare Vemballur,village,Thrissur,Kodungallur,14,362,5,164,19,6.554,2.91,2.899,13,4,0.98,0.46,183,0.2241,Low,7.9,8.33,1.3296,1.347,1022,1002,1045
+316,627555,Census Town 627555 (Tirurangadi),census town,Malappuram,Tirurangadi,18,273,1,444,18,17.938,3.68,1.003,16,1,1.87,0.04,,,,,,,,,,
+317,627916,Kuruvilassery,village,Thrissur,Mukundapuram,18,274,0,504,18,6.337,4.19,2.84,14,0,1.81,0.0,210,0.1915,Very Low,5.68,6.65,2.8948,3.0277,1190,1188,1184
+318,627560,Perumpadappa,village,Malappuram,Ponnani,17,289,2,310,18,14.145,2.81,1.273,15,1,2.26,0.46,3,0.6263,Very High,33.5,30.86,1.4544,2.945,25,25,28
+319,627938,Census Town 627938 (Mukundapuram),census town,Thrissur,Mukundapuram,17,291,1,398,18,15.617,3.44,1.153,16,1,1.85,0.16,,,,,,,,,,
+320,627282,Census Town 627282 (Thalassery),census town,Kannur,Thalassery,17,302,1,445,18,11.014,3.06,1.634,17,1,1.03,0.04,,,,,,,,,,
+321,627812,Velappaya,village,Thrissur,Thrissur,16,309,4,205,18,4.23,3.81,4.255,18,4,2.92,0.34,87,0.2959,Medium,11.64,13.21,4.8465,4.5741,527,567,500
+322,627699,Erimayur-II,village,Palakkad,Alathur,16,312,2,303,18,16.68,3.69,1.079,15,1,1.61,0.73,83,0.2982,Medium,11.56,13.58,2.4566,2.5355,518,572,456
+323,627360,Census Town 627360 (Vadakara),census town,Kozhikode,Vadakara,16,320,3,244,18,10.884,3.37,1.654,18,3,1.25,0.46,,,,,,,,,,
+324,627515,Valavannur,village,Malappuram,Tirur,16,314,2,365,18,15.338,4.94,1.174,18,2,1.51,0.1,74,0.3073,Medium,12.86,13.32,1.3487,1.6445,461,445,484
+325,627651,Census Town 627651 (Palakkad),census town,Palakkad,Palakkad,16,329,2,313,18,17.893,3.31,1.006,15,3,0.7,0.44,,,,,,,,,,
+326,627910,Puthenchira,village,Thrissur,Mukundapuram,16,324,2,368,18,21.928,3.06,0.821,14,2,0.97,0.08,156,0.241,Low,9.2,9.03,1.8402,2.0978,912,858,964
+327,627919,Census Town 627919 (Mukundapuram),census town,Thrissur,Mukundapuram,15,336,3,263,18,8.476,4.81,2.124,13,2,1.19,0.29,,,,,,,,,,
+328,627848,Census Town 627848 (Thrissur),census town,Thrissur,Thrissur,15,350,4,208,18,10.446,2.06,1.723,14,3,0.76,0.29,,,,,,,,,,
+329,628478,Census Town 628478 (Chirayinkeezhu),census town,Thiruvananthapuram,Chirayinkeezhu,14,368,5,147,18,6.166,4.69,2.919,15,4,0.85,0.93,,,,,,,,,,
+330,627795,Census Town 627795 (Chavakkad),census town,Thrissur,Chavakkad,17,298,1,446,17,10.692,2.94,1.59,16,1,1.32,0.04,,,,,,,,,,
+331,627829,Census Town 627829 (Thrissur),census town,Thrissur,Thrissur,17,299,0,505,17,8.646,3.31,1.966,17,0,1.3,0.0,,,,,,,,,,
+332,627677,Elavancherry,village,Palakkad,Chittur,17,303,0,506,17,32.442,4.38,0.524,17,0,0.87,0.0,120,0.2671,Medium,9.71,11.7,1.5272,1.8482,731,793,666
+333,627832,Census Town 627832 (Thrissur),census town,Thrissur,Thrissur,17,305,0,507,17,8.725,3.19,1.948,20,0,0.82,0.0,,,,,,,,,,
+334,627665,Moolathara,village,Palakkad,Chittur,16,306,1,381,17,27.777,3.81,0.612,11,1,3.32,0.58,161,0.2397,Low,8.82,9.27,1.0354,1.0456,925,895,937
+335,627738,Kanipayyur (Part),village,Thrissur,Talappilly,16,308,1,459,17,4.884,3.81,3.481,17,1,3.07,0.03,,,,,,,,,,
+336,627652,Census Town 627652 (Palakkad),census town,Palakkad,Palakkad,16,313,2,293,17,9.369,3.19,1.814,18,1,1.58,1.17,,,,,,,,,,
+337,627096,Bombrana,village,Kasaragod,Kasaragod,16,323,3,264,17,3.781,4.56,4.496,18,4,1.12,0.29,43,0.3365,High,14.08,15.64,2.2206,2.6172,317,339,299
+338,627761,Census Town 627761 (Talappilly),census town,Thrissur,Talappilly,16,319,2,352,17,9.088,2.06,1.871,13,2,1.26,0.15,,,,,,,,,,
+339,627878,Census Town 627878 (Kodungallur),census town,Thrissur,Kodungallur,16,325,1,412,17,7.314,3.06,2.324,15,1,0.94,0.1,,,,,,,,,,
+340,628360,Pavumba,village,Kollam,Karunagappally,16,326,1,434,17,11.624,3.31,1.462,15,1,0.93,0.05,182,0.2243,Low,8.04,8.2,2.7998,3.1568,1020,985,1054
+341,628173,Census Town 628173 (Kottayam),census town,Kottayam,Kottayam,16,327,1,430,17,27.84,1.69,0.611,14,1,0.86,0.06,,,,,,,,,,
+342,627227,Census Town 627227 (Kannur),census town,Kannur,Kannur,15,330,3,234,17,8.238,3.19,2.064,15,3,3.52,0.57,,,,,,,,,,
+343,627801,Census Town 627801 (Chavakkad),census town,Thrissur,Chavakkad,15,346,3,227,17,7.248,2.69,2.345,13,3,0.91,0.74,,,,,,,,,,
+344,627776,Census Town 627776 (Talappilly),census town,Thrissur,Talappilly,15,341,2,321,17,8.323,3.56,2.043,15,1,1.03,0.37,,,,,,,,,,
+345,627554,Census Town 627554 (Tirurangadi),census town,Malappuram,Tirurangadi,15,337,2,362,17,15.267,3.31,1.114,14,1,1.18,0.11,,,,,,,,,,
+346,627173,Census Town 627173 (Hosdurg),census town,Kasaragod,Hosdurg,15,344,2,343,17,7.797,2.47,2.18,15,3,1.0,0.2,,,,,,,,,,
+347,627809,Census Town 627809 (Chavakkad),census town,Thrissur,Chavakkad,15,342,2,374,17,7.574,1.94,2.245,17,1,1.01,0.04,,,,,,,,,,
+348,628343,Pandalam,village,Pathanamthitta,Adoor,14,366,5,137,17,16.461,4.37,1.033,14,5,0.88,1.54,,,,,,,,,,
+349,627162,Kodakkad,village,Kasaragod,Hosdurg,14,355,3,241,17,17.01,4.31,0.999,12,3,1.68,0.5,159,0.2402,Low,8.29,9.88,1.2538,1.3187,920,952,868
+350,627991,Census Town 627991 (Paravur),census town,Ernakulam,Paravur,14,361,4,204,17,9.571,2.31,1.776,15,2,1.11,0.36,,,,,,,,,,
+351,627124,Census Town 627124 (Kasaragod),census town,Kasaragod,Kasaragod,12,401,9,57,17,3.839,3.94,4.428,14,6,1.03,4.65,,,,,,,,,,
+352,627643,Peruvemba,village,Palakkad,Palakkad,16,311,0,508,16,20.178,3.44,0.793,17,0,1.9,0.0,128,0.2604,Low,9.87,10.71,2.2553,2.3555,779,774,774
+353,627804,Census Town 627804 (Chavakkad),census town,Thrissur,Chavakkad,16,316,0,509,16,5.773,3.69,2.772,18,0,1.42,0.0,,,,,,,,,,
+354,627879,Census Town 627879 (Kodungallur),census town,Thrissur,Kodungallur,16,321,0,510,16,7.046,2.97,2.271,18,0,1.22,0.0,,,,,,,,,,
+355,628210,Kadakkarappally,village,Alappuzha,Cherthala,16,328,0,511,16,9.105,2.97,1.757,15,0,0.8,0.0,62,0.3189,High,13.29,14.31,2.4666,2.3909,401,405,402
+356,628269,Thiruvanvandoor,village,Alappuzha,Chengannur,15,334,2,324,16,9.102,3.56,1.758,18,2,1.67,0.32,194,0.2109,Very Low,7.26,7.38,2.3956,2.5752,1094,1059,1124
+357,628288,Census Town 628288 (Mavelikkara),census town,Alappuzha,Mavelikkara,15,340,2,298,16,6.141,3.69,2.605,13,1,1.05,0.92,,,,,,,,,,
+358,627860,Census Town 627860 (Thrissur),census town,Thrissur,Thrissur,15,332,1,419,16,5.177,3.44,3.091,16,1,1.8,0.08,,,,,,,,,,
+359,628256,Census Town 628256 (Karthikappally),census town,Alappuzha,Karthikappally,15,335,1,383,16,9.496,2.22,1.685,14,1,1.3,0.41,,,,,,,,,,
+360,627640,Kannadi-I,village,Palakkad,Palakkad,15,348,1,426,16,12.98,2.44,1.233,14,1,0.81,0.07,115,0.2706,Medium,10.85,10.94,3.6113,3.8528,705,659,751
+361,627539,Vallikkunnu,village,Malappuram,Tirurangadi,14,359,3,228,16,11.962,4.18,1.338,13,2,1.22,0.73,,,,,,,,,,
+362,628223,Census Town 628223 (Cherthala),census town,Alappuzha,Cherthala,14,357,2,309,16,7.153,2.78,2.237,12,2,1.41,0.5,,,,,,,,,,
+363,627973,Census Town 627973 (Aluva),census town,Ernakulam,Aluva,14,360,2,354,16,7.007,2.68,2.283,13,1,1.19,0.14,,,,,,,,,,
+364,627847,Census Town 627847 (Thrissur),census town,Thrissur,Thrissur,14,371,2,353,16,7.398,3.44,2.163,12,2,0.74,0.15,,,,,,,,,,
+365,627533,Census Town 627533 (Tirur),census town,Malappuram,Tirur,13,383,4,192,16,15.919,3.81,1.005,12,3,1.24,0.62,,,,,,,,,,
+366,627513,Ozhur,village,Malappuram,Tirur,13,380,3,247,16,15.613,4.81,1.025,11,2,1.42,0.38,214,0.1887,Very Low,5.47,6.52,1.8396,1.8518,1202,1197,1192
+367,628435,Chirakkara,village,Kollam,Kollam,13,386,4,209,16,11.347,4.94,1.41,15,2,1.11,0.29,185,0.2192,Low,8.25,7.35,2.7619,3.0374,1047,955,1128
+368,628216,Census Town 628216 (Cherthala),census town,Alappuzha,Cherthala,13,393,4,187,16,11.365,2.53,1.408,11,1,0.57,0.76,,,,,,,,,,
+369,628166,Kumarakam,village,Kottayam,Kottayam,13,387,3,280,16,54.866,0.0,0.292,14,3,1.05,0.17,154,0.2425,Low,8.99,9.45,1.2745,1.291,904,878,923
+370,627702,Kavasseri-II,village,Palakkad,Alathur,12,395,4,202,16,15.748,4.81,1.016,12,4,3.31,0.39,53,0.3309,High,13.63,15.42,1.6082,1.7104,345,375,317
+371,627557,Tavanur,village,Malappuram,Ponnani,12,396,5,148,16,25.342,3.62,0.631,12,5,2.01,0.93,2,0.6835,Very High,36.46,34.78,1.7624,3.4617,17,19,18
+372,628381,West Kallada,village,Kollam,Kunnathur,12,406,5,159,16,11.865,3.44,1.349,12,5,0.9,0.6,119,0.2674,Medium,10.56,10.85,2.3681,2.7853,729,689,762
+373,627399,Census Town 627399 (Quilandy),census town,Kozhikode,Quilandy,11,425,5,154,16,16.888,3.69,0.947,12,5,1.09,0.8,,,,,,,,,,
+374,627839,Census Town 627839 (Thrissur),census town,Thrissur,Thrissur,15,333,0,512,15,4.876,3.31,3.076,16,0,1.74,0.0,,,,,,,,,,
+375,627168,Census Town 627168 (Hosdurg),census town,Kasaragod,Hosdurg,15,338,1,447,15,4.829,3.69,3.106,19,1,1.16,0.04,,,,,,,,,,
+376,627763,Census Town 627763 (Talappilly),census town,Thrissur,Talappilly,15,339,1,448,15,6.476,4.44,2.316,16,1,1.09,0.04,,,,,,,,,,
+377,628219,Census Town 628219 (Cherthala),census town,Alappuzha,Cherthala,15,343,0,513,15,8.986,2.34,1.669,16,0,1.01,0.0,,,,,,,,,,
+378,627773,Census Town 627773 (Talappilly),census town,Thrissur,Talappilly,15,347,0,514,15,7.699,4.43,1.948,18,0,0.91,0.0,,,,,,,,,,
+379,627917,Kakkulissery,village,Thrissur,Mukundapuram,14,356,1,449,15,8.766,3.56,1.711,15,1,1.42,0.04,149,0.2453,Low,9.18,9.58,2.3614,2.6601,884,859,909
+380,627838,Census Town 627838 (Thrissur),census town,Thrissur,Thrissur,14,369,1,379,15,6.914,2.94,2.17,13,1,0.79,0.63,,,,,,,,,,
+381,627785,Kadappuram,village,Thrissur,Chavakkad,14,358,1,403,15,7.782,2.82,1.928,16,1,1.27,0.14,236,0.064,Very Low,-2.42,-0.51,1.848,1.6684,1341,1341,1339
+382,627870,Koolimuttam,village,Thrissur,Kodungallur,13,381,3,248,15,6.889,2.91,2.177,14,3,1.38,0.38,207,0.1984,Very Low,6.61,6.52,1.7094,1.7796,1159,1108,1191
+383,627127,Census Town 627127 (Kasaragod),census town,Kasaragod,Kasaragod,13,391,4,186,15,4.672,3.19,3.211,15,4,0.79,0.78,,,,,,,,,,
+384,627799,Census Town 627799 (Chavakkad),census town,Thrissur,Chavakkad,13,390,3,287,15,5.155,3.41,2.91,16,2,0.88,0.09,,,,,,,,,,
+385,627234,Census Town 627234 (Kannur),census town,Kannur,Kannur,12,404,3,225,15,8.955,2.93,1.675,12,3,0.95,0.78,,,,,,,,,,
+386,627912,Annallur,village,Thrissur,Mukundapuram,11,429,4,189,15,5.992,4.06,2.503,10,3,0.9,0.7,190,0.2177,Low,7.92,7.52,2.4324,2.7183,1061,999,1116
+387,628267,Ennakkad,village,Alappuzha,Chengannur,11,432,4,193,15,12.624,4.19,1.188,10,4,0.82,0.56,89,0.2928,Medium,11.67,12.8,1.9938,2.2772,550,564,542
+388,627978,Census Town 627978 (Aluva),census town,Ernakulam,Aluva,11,439,4,211,15,7.445,3.18,2.015,11,3,0.76,0.23,,,,,,,,,,
+389,627698,Erimayur-I,village,Palakkad,Alathur,14,354,1,435,14,16.864,4.69,0.83,13,1,1.75,0.05,209,0.1918,Very Low,5.94,6.41,2.706,2.5838,1187,1168,1199
+390,627662,Eruthempathy,village,Palakkad,Chittur,14,353,0,515,14,19.479,3.44,0.719,12,0,1.77,0.0,137,0.2556,Low,9.58,10.43,1.5284,1.6495,814,810,806
+391,627708,Vandazhi-II,village,Palakkad,Alathur,14,363,0,516,14,10.344,4.44,1.353,15,0,0.98,0.0,11,0.4204,Very High,19.47,20.29,2.211,2.804,105,100,107
+392,628230,Karumady,village,Alappuzha,Ambalappuzha,14,367,0,517,14,14.578,2.03,0.96,11,0,0.86,0.0,179,0.2265,Low,7.85,8.67,2.3243,2.5282,1007,1009,1009
+393,628207,Panavally,village,Alappuzha,Cherthala,14,370,0,518,14,12.521,2.97,1.118,13,0,0.75,0.0,222,0.1654,Very Low,4.62,4.56,2.6448,2.6093,1257,1241,1273
+394,628145,Kulasekharamangalam,village,Kottayam,Vaikom,14,372,0,519,14,15.91,3.06,0.88,12,0,0.74,0.0,103,0.2843,Medium,11.51,11.93,1.8269,1.8764,604,577,644
+395,627808,Census Town 627808 (Chavakkad),census town,Thrissur,Chavakkad,14,373,0,520,14,7.181,3.57,1.95,12,0,0.58,0.0,,,,,,,,,,
+396,627897,Kaduppassery,village,Thrissur,Mukundapuram,13,374,2,301,14,7.722,3.69,1.813,11,2,2.86,0.77,99,0.2871,Medium,11.68,12.09,2.6026,2.7678,585,562,618
+397,627827,Census Town 627827 (Thrissur),census town,Thrissur,Thrissur,13,376,1,420,14,5.107,3.44,2.741,14,1,1.88,0.08,,,,,,,,,,
+398,627977,Census Town 627977 (Aluva),census town,Ernakulam,Aluva,13,388,2,296,14,6.993,3.87,2.002,13,2,1.02,0.94,,,,,,,,,,
+399,627876,Census Town 627876 (Kodungallur),census town,Thrissur,Kodungallur,13,378,1,450,14,8.616,3.09,1.625,13,1,1.5,0.04,,,,,,,,,,
+400,627670,Pallassana,village,Palakkad,Chittur,13,379,1,451,14,29.804,3.88,0.47,12,1,1.46,0.04,28,0.3551,High,14.88,17.08,1.9811,2.1312,242,286,203
+401,627639,Malampuzha-II,village,Palakkad,Palakkad,13,389,1,384,14,16.164,3.81,0.866,12,1,1.0,0.4,172,0.2319,Low,8.42,8.73,2.6528,2.7448,974,944,1006
+402,628009,Census Town 628009 (Kanayannur),census town,Ernakulam,Kanayannur,13,385,1,452,14,9.35,2.19,1.497,12,1,1.12,0.04,,,,,,,,,,
+403,628214,Census Town 628214 (Cherthala),census town,Alappuzha,Cherthala,13,394,1,408,14,6.066,3.03,2.308,11,1,0.54,0.11,,,,,,,,,,
+404,627286,Census Town 627286 (Thalassery),census town,Kannur,Thalassery,12,412,3,232,14,9.269,4.38,1.51,11,2,0.65,0.61,,,,,,,,,,
+405,627535,Census Town 627535 (Tirur),census town,Malappuram,Tirur,12,410,2,314,14,10.915,3.31,1.283,11,2,0.75,0.44,,,,,,,,,,
+406,627562,Census Town 627562 (Ponnani),census town,Malappuram,Ponnani,12,402,2,369,14,16.548,3.56,0.846,15,2,1.03,0.08,,,,,,,,,,
+407,628545,Census Town 628545 (Neyyattinkara),census town,Thiruvananthapuram,Neyyattinkara,12,414,2,340,14,8.322,3.93,1.682,11,2,0.59,0.21,,,,,,,,,,
+408,628220,Census Town 628220 (Cherthala),census town,Alappuzha,Cherthala,11,419,3,269,14,12.503,2.91,1.12,9,2,1.62,0.25,,,,,,,,,,
+409,627658,Nalleppilly,village,Palakkad,Chittur,11,440,3,230,14,14.141,3.53,0.99,10,2,0.75,0.66,104,0.2835,Medium,11.41,11.94,1.6928,1.8093,610,593,643
+410,628156,Kaipuzha,village,Kottayam,Kottayam,11,434,3,249,14,16.344,0.81,0.857,13,2,0.8,0.37,26,0.3619,High,16.32,16.41,1.1886,1.4006,224,202,243
+411,628471,Kadakkavoor,village,Thiruvananthapuram,Chirayinkeezhu,11,445,3,265,14,7.438,3.32,1.882,10,2,0.7,0.28,231,0.1303,Very Low,1.98,3.01,3.8272,3.908,1307,1311,1307
+412,627288,Census Town 627288 (Thalassery),census town,Kannur,Thalassery,9,496,6,123,14,7.366,4.06,1.901,8,5,0.34,0.62,,,,,,,,,,
+413,627935,Census Town 627935 (Mukundapuram),census town,Thrissur,Mukundapuram,13,382,1,378,13,8.835,3.94,1.471,11,1,1.33,0.67,,,,,,,,,,
+414,627828,Census Town 627828 (Thrissur),census town,Thrissur,Thrissur,13,375,0,521,13,5.942,4.07,2.188,15,0,1.95,0.0,,,,,,,,,,
+415,627667,Vandithavalam,village,Palakkad,Chittur,13,377,0,522,13,16.081,4.06,0.808,10,0,1.56,0.0,64,0.3163,Medium,13.42,13.85,1.786,1.9614,417,393,437
+416,627939,Census Town 627939 (Mukundapuram),census town,Thrissur,Mukundapuram,12,397,4,184,13,10.299,3.44,1.262,12,4,1.51,0.85,,,,,,,,,,
+417,627705,Kannambra-II,village,Palakkad,Alathur,12,403,1,377,13,7.817,4.32,1.663,14,1,1.03,0.9,198,0.205,Very Low,6.57,7.37,2.7614,2.6554,1119,1115,1125
+418,627874,Census Town 627874 (Kodungallur),census town,Thrissur,Kodungallur,12,399,1,421,13,7.391,2.97,1.759,11,1,1.11,0.08,,,,,,,,,,
+419,628294,Nedumpuram,village,Pathanamthitta,Thiruvalla,12,407,1,389,13,9.113,4.06,1.427,11,1,0.81,0.26,91,0.2912,Medium,11.83,12.43,2.6822,2.7821,558,542,570
+420,627644,Polpully,village,Palakkad,Palakkad,12,405,1,406,13,19.716,3.44,0.659,10,1,0.95,0.12,178,0.2273,Low,7.69,8.93,1.7744,1.7914,1005,1026,974
+421,627802,Census Town 627802 (Chavakkad),census town,Thrissur,Chavakkad,12,411,2,355,13,4.388,3.28,2.963,10,1,0.69,0.14,,,,,,,,,,
+422,803306,Statutory Town 803306 (Karunagappally),statutory town,Kollam,Karunagappally,11,420,2,294,13,6.626,2.56,1.962,16,2,1.49,1.03,,,,,,,,,,
+423,627805,Census Town 627805 (Chavakkad),census town,Thrissur,Chavakkad,11,433,2,299,13,10.941,3.19,1.188,12,2,0.82,0.79,,,,,,,,,,
+424,627097,Arikady,village,Kasaragod,Kasaragod,11,447,5,153,13,4.375,4.31,2.971,9,4,0.67,0.81,4,0.4911,Very High,23.33,24.91,2.68,4.0484,50,53,49
+425,627136,Pallikkara II,village,Kasaragod,Hosdurg,11,437,2,322,13,6.444,3.81,2.017,10,1,0.78,0.36,220,0.17,Very Low,2.49,7.35,4.1546,2.6939,1248,1302,1129
+426,627784,Census Town 627784 (Talappilly),census town,Thrissur,Talappilly,11,430,2,350,13,8.276,3.81,1.571,15,2,0.87,0.17,,,,,,,,,,
+427,627675,Thiruvazhiyad,village,Palakkad,Chittur,11,431,2,375,13,15.644,4.87,0.831,10,1,0.86,0.04,9,0.427,Very High,19.7,20.85,1.3573,1.472,96,93,99
+428,627694,Kuthannur-I,village,Palakkad,Alathur,11,454,2,359,13,24.582,4.69,0.529,12,2,0.53,0.12,94,0.2906,Medium,11.35,12.86,1.5312,1.4094,565,598,534
+429,627869,Census Town 627869 (Thrissur),census town,Thrissur,Thrissur,12,400,0,523,12,4.315,3.57,2.781,11,0,1.11,0.0,,,,,,,,,,
+430,628278,Thriperumthura,village,Alappuzha,Mavelikkara,12,408,0,524,12,15.881,1.31,0.756,11,0,0.78,0.0,93,0.291,Medium,10.61,13.69,1.9792,1.9944,561,686,450
+431,628151,Kallara,village,Kottayam,Vaikom,12,413,0,525,12,27.397,1.19,0.438,12,0,0.6,0.0,135,0.2558,Low,9.02,11.04,1.1456,1.1852,812,873,738
+432,628212,Cherthala South (Part),village,Alappuzha,Cherthala,12,415,0,526,12,11.906,3.22,1.008,12,0,0.56,0.0,215,0.1839,Very Low,4.21,7.24,3.2766,3.5068,1210,1260,1134
+433,627872,Azhikode,village,Thrissur,Kodungallur,12,416,0,527,12,6.062,2.72,1.98,11,0,0.53,0.0,97,0.2893,Medium,11.8,12.24,2.238,2.3204,575,548,601
+434,627123,Census Town 627123 (Kasaragod),census town,Kasaragod,Kasaragod,11,423,3,220,12,2.925,4.93,4.103,13,3,1.24,0.98,,,,,,,,,,
+435,627691,Thenkurissi-I,village,Palakkad,Alathur,11,424,1,436,12,13.187,3.69,0.91,9,1,1.17,0.05,16,0.3883,High,16.51,19.44,2.731,2.8838,145,188,119
+436,628475,Census Town 628475 (Chirayinkeezhu),census town,Thiruvananthapuram,Chirayinkeezhu,11,435,1,390,12,4.529,3.29,2.65,11,1,0.8,0.26,,,,,,,,,,
+437,628268,Pandanad (Part),village,Alappuzha,Chengannur,11,448,1,395,12,11.114,3.81,1.08,7,1,0.64,0.22,48,0.3338,High,14.69,14.67,1.7681,2.1428,329,298,375
+438,628261,Census Town 628261 (Karthikappally),census town,Alappuzha,Karthikappally,11,452,1,404,12,10.591,3.28,1.133,10,1,0.59,0.14,,,,,,,,,,
+439,627833,Census Town 627833 (Thrissur),census town,Thrissur,Thrissur,11,453,2,363,12,3.634,3.43,3.302,12,2,0.59,0.11,,,,,,,,,,
+440,628148,Vaikom (Part),village,Kottayam,Vaikom,11,451,1,431,12,14.285,1.28,0.84,9,1,0.6,0.06,,,,,,,,,,
+441,627540,Parappanangadi,village,Malappuram,Tirurangadi,10,465,3,215,12,6.415,3.69,1.871,11,2,0.96,2.28,,,,,,,,,,
+442,627657,Thekkedesom,village,Palakkad,Chittur,10,457,2,308,12,21.357,3.81,0.562,10,1,1.31,0.51,141,0.2514,Low,9.06,10.45,1.279,1.3348,841,870,802
+443,627894,Anandapuram,village,Thrissur,Mukundapuram,10,468,3,231,12,6.892,2.44,1.741,7,2,0.72,0.63,63,0.3175,Medium,13.6,13.8,1.6623,1.9458,409,378,443
+444,628182,Vazhappally Padinjaru (Part),village,Kottayam,Changanassery,10,466,2,318,12,13.139,1.34,0.913,10,1,0.85,0.42,,,,,,,,,,
+445,627526,Mangalam,village,Malappuram,Tirur,9,477,4,196,12,12.347,3.43,0.972,5,3,2.36,0.49,34,0.3478,High,15.05,16,1.5738,1.664,268,274,268
+446,627375,Moodadi,village,Kozhikode,Quilandy,9,479,3,283,12,17.769,3.62,0.675,7,2,1.21,0.13,235,0.0851,Very Low,-1.03,0.62,1.736,1.6912,1332,1335,1330
+447,627367,Payyoli,village,Kozhikode,Quilandy,9,494,3,242,12,9.193,3.06,1.305,9,2,0.38,0.49,,,,,,,,,,
+448,628217,Census Town 628217 (Cherthala),census town,Alappuzha,Cherthala,11,417,0,528,11,12.373,2.09,0.889,9,0,2.62,0.0,,,,,,,,,,
+449,628273,Puliyoor(Part),village,Alappuzha,Chengannur,11,418,0,529,11,11.357,3.81,0.969,10,0,1.7,0.0,173,0.2304,Low,8.78,8.17,2.146,2.5105,983,900,1058
+450,628215,Census Town 628215 (Cherthala),census town,Alappuzha,Cherthala,11,421,0,530,11,9.537,2.78,1.153,11,0,1.29,0.0,,,,,,,,,,
+451,627837,Census Town 627837 (Thrissur),census town,Thrissur,Thrissur,11,422,0,531,11,4.592,3.94,2.395,12,0,1.27,0.0,,,,,,,,,,
+452,627782,Census Town 627782 (Talappilly),census town,Thrissur,Talappilly,11,427,1,400,11,6.357,3.44,1.73,12,1,0.98,0.15,,,,,,,,,,
+453,628249,Thalavady,village,Alappuzha,Kuttanad,11,426,0,532,11,13.893,3.19,0.792,11,0,1.02,0.0,19,0.3765,High,17.13,17.35,1.8448,2.1566,172,163,195
+454,627393,Census Town 627393 (Quilandy),census town,Kozhikode,Quilandy,11,428,0,533,11,14.771,2.81,0.745,11,0,0.98,0.0,,,,,,,,,,
+455,627867,Census Town 627867 (Thrissur),census town,Thrissur,Thrissur,11,436,0,534,11,7.872,3.06,1.397,11,0,0.79,0.0,,,,,,,,,,
+456,627998,Census Town 627998 (Kochi),census town,Ernakulam,Kochi,11,438,0,535,11,7.143,1.78,1.54,10,0,0.78,0.0,,,,,,,,,,
+457,627806,Census Town 627806 (Chavakkad),census town,Thrissur,Chavakkad,11,441,0,536,11,4.273,3.59,2.574,9,0,0.75,0.0,,,,,,,,,,
+458,628277,Census Town 628277 (Chengannur),census town,Alappuzha,Chengannur,11,442,0,537,11,10.946,1.31,1.005,8,0,0.74,0.0,,,,,,,,,,
+459,627922,Census Town 627922 (Mukundapuram),census town,Thrissur,Mukundapuram,11,443,0,538,11,6.67,4.19,1.649,10,0,0.73,0.0,,,,,,,,,,
+460,627723,Mayannur,village,Thrissur,Talappilly,11,444,0,539,11,8.308,4.31,1.324,10,0,0.72,0.0,10,0.4242,Very High,18.7,21.55,1.6708,1.8042,99,118,86
+461,627835,Census Town 627835 (Thrissur),census town,Thrissur,Thrissur,11,446,0,540,11,5.564,3.69,1.977,12,0,0.7,0.0,,,,,,,,,,
+462,627984,Census Town 627984 (Paravur),census town,Ernakulam,Paravur,11,449,0,541,11,9.642,3.06,1.141,11,0,0.63,0.0,,,,,,,,,,
+463,627840,Census Town 627840 (Thrissur),census town,Thrissur,Thrissur,11,450,0,542,11,6.266,2.18,1.756,12,0,0.62,0.0,,,,,,,,,,
+464,627514,Niramaruthur,village,Malappuram,Tirur,10,455,1,460,11,9.992,3.19,1.101,8,1,2.07,0.03,201,0.2031,Very Low,6.08,7.65,2.0208,1.9799,1133,1155,1106
+465,627932,Census Town 627932 (Mukundapuram),census town,Thrissur,Mukundapuram,10,462,3,224,11,7.252,3.69,1.517,10,1,1.11,0.81,,,,,,,,,,
+466,627794,Census Town 627794 (Chavakkad),census town,Thrissur,Chavakkad,10,460,1,397,11,7.74,3.31,1.421,10,1,1.17,0.19,,,,,,,,,,
+467,627920,Census Town 627920 (Mukundapuram),census town,Thrissur,Mukundapuram,10,459,1,437,11,10.375,3.43,1.06,12,1,1.25,0.05,,,,,,,,,,
+468,627178,Peralam,village,Kannur,Taliparamba,10,463,1,461,11,11.857,4.44,0.928,9,1,1.05,0.03,216,0.1837,Very Low,5.81,5.55,1.2425,1.2558,1211,1179,1238
+469,627225,Census Town 627225 (Kannur),census town,Kannur,Kannur,10,474,4,194,11,15.82,2.06,0.695,9,3,0.47,0.54,,,,,,,,,,
+470,627915,Alathur,village,Thrissur,Mukundapuram,10,467,3,289,11,12.417,3.19,0.886,6,1,0.84,0.04,114,0.2709,Medium,10.92,10.9,2.376,2.5862,699,648,755
+471,627654,Koduvayur-II,village,Palakkad,Chittur,10,471,2,333,11,11.002,4.44,1.0,10,2,0.48,0.24,35,0.3469,High,14.12,16.86,2.1472,2.2174,276,336,214
+472,627736,Chowwannur(Part),village,Thrissur,Talappilly,10,472,1,407,11,7.235,4.19,1.52,8,1,0.48,0.12,,,,,,,,,,
+473,628218,Census Town 628218 (Cherthala),census town,Alappuzha,Cherthala,9,490,2,323,11,12.25,2.84,0.898,8,2,0.59,0.33,,,,,,,,,,
+474,628001,Census Town 628001 (Kochi),census town,Ernakulam,Kochi,9,495,2,315,11,19.157,1.07,0.574,8,2,0.38,0.44,,,,,,,,,,
+475,627392,Census Town 627392 (Quilandy),census town,Kozhikode,Quilandy,9,492,2,332,11,10.019,3.82,1.098,8,3,0.51,0.25,,,,,,,,,,
+476,627668,Pattanchery,village,Palakkad,Chittur,8,497,3,223,11,19.345,4.06,0.569,9,3,1.06,0.92,113,0.2724,Medium,10.65,11.37,1.7208,1.8826,685,680,705
+477,627858,Census Town 627858 (Thrissur),census town,Thrissur,Thrissur,8,511,3,238,11,7.494,2.03,1.468,7,2,0.36,0.54,,,,,,,,,,
+478,627793,Census Town 627793 (Chavakkad),census town,Thrissur,Chavakkad,8,503,3,274,11,9.702,2.31,1.134,7,2,0.53,0.21,,,,,,,,,,
+479,627981,Kunnukara,village,Ernakulam,Paravur,7,526,4,183,11,12.995,2.94,0.846,8,3,0.43,0.92,176,0.2286,Low,7.93,8.84,2.6735,2.8598,997,997,989
+480,628292,Niranam,village,Pathanamthitta,Thiruvalla,10,458,0,543,10,9.839,2.81,1.016,12,0,1.27,0.0,5,0.4822,Very High,23.24,23.91,1.7063,1.9275,54,55,59
+481,627735,Vellarakkad,village,Thrissur,Talappilly,10,461,0,544,10,6.385,4.69,1.566,9,0,1.17,0.0,21,0.3669,High,15.43,17.95,1.7564,1.9582,202,253,167
+482,627788,Kundazhiyur,village,Thrissur,Chavakkad,10,464,0,545,10,6.923,2.81,1.444,12,0,1.02,0.0,212,0.1905,Very Low,5.73,6.47,1.7354,1.7488,1194,1186,1197
+483,628252,Veeyapuram,village,Alappuzha,Karthikappally,10,469,0,546,10,20.541,1.06,0.487,9,0,0.58,0.0,85,0.2973,Medium,11.94,13.08,1.5551,1.5785,521,529,514
+484,627904,Elanjipra,village,Thrissur,Mukundapuram,10,470,0,547,10,2.637,3.59,3.792,12,0,0.54,0.0,145,0.2494,Low,10.42,8.78,3.3824,4.1439,856,705,1000
+485,627762,Census Town 627762 (Talappilly),census town,Thrissur,Talappilly,10,473,1,471,10,7.938,3.69,1.26,10,0,0.48,0.0,,,,,,,,,,
+486,627772,Census Town 627772 (Talappilly),census town,Thrissur,Talappilly,10,475,0,548,10,6.565,2.56,1.523,10,0,0.46,0.0,,,,,,,,,,
+487,628233,Census Town 628233 (Ambalappuzha),census town,Alappuzha,Ambalappuzha,10,476,0,549,10,5.905,2.97,1.693,9,0,0.4,0.0,,,,,,,,,,
+488,627066,Moodambail,village,Kasaragod,Kasaragod,9,488,3,267,10,7.884,4.69,1.268,10,3,0.63,0.26,6,0.4745,Very High,22.35,23.91,1.5602,1.7672,59,61,58
+489,627740,Vellattanjur,village,Thrissur,Talappilly,9,484,1,409,10,5.782,3.82,1.73,11,2,0.72,0.11,13,0.4175,Very High,18.76,20.67,1.6126,1.775,108,115,101
+490,627931,Census Town 627931 (Mukundapuram),census town,Thrissur,Mukundapuram,9,486,1,410,10,6.102,3.19,1.639,10,1,0.71,0.11,,,,,,,,,,
+491,627233,Census Town 627233 (Kannur),census town,Kannur,Kannur,9,489,2,360,10,3.771,2.94,2.652,10,1,0.63,0.12,,,,,,,,,,
+492,627688,Mathur -I,village,Palakkad,Alathur,8,505,3,217,10,12.401,4.18,0.806,8,2,0.45,1.49,66,0.3137,Medium,12.43,14.56,1.9603,2.0772,427,487,382
+493,627995,Edavanakkad,village,Ernakulam,Kochi,8,504,3,272,10,10.054,1.72,0.995,8,2,0.48,0.22,211,0.1907,Very Low,5.85,6.37,1.861,1.939,1193,1176,1205
+494,628436,Paravoor (Part),village,Kollam,Kollam,7,520,4,181,10,2.171,3.43,4.606,5,3,0.65,1.06,118,0.2701,Medium,10.66,11.07,3.0848,3.1441,710,678,733
+495,627836,Census Town 627836 (Thrissur),census town,Thrissur,Thrissur,7,521,3,279,10,3.468,4.63,2.884,7,2,0.62,0.19,,,,,,,,,,
+496,627884,Census Town 627884 (Kodungallur),census town,Thrissur,Kodungallur,5,553,5,133,10,3.826,4.44,2.614,6,3,0.42,2.06,,,,,,,,,,
+497,627866,Census Town 627866 (Thrissur),census town,Thrissur,Thrissur,9,478,0,550,9,6.968,3.31,1.292,7,0,1.3,0.0,,,,,,,,,,
+498,627843,Census Town 627843 (Thrissur),census town,Thrissur,Thrissur,9,480,0,551,9,4.302,4.18,2.092,10,0,1.14,0.0,,,,,,,,,,
+499,627690,Kuzhalmannam-II,village,Palakkad,Alathur,9,481,0,552,9,11.48,3.31,0.784,8,0,0.94,0.0,50,0.332,High,13.65,15.53,2.8106,2.8736,337,374,306
+500,627760,Census Town 627760 (Talappilly),census town,Thrissur,Talappilly,9,482,1,438,9,8.568,3.81,1.05,10,1,0.83,0.05,,,,,,,,,,
+501,627925,Census Town 627925 (Mukundapuram),census town,Thrissur,Mukundapuram,9,483,0,553,9,6.648,2.8,1.354,9,0,0.81,0.0,,,,,,,,,,
+502,627797,Census Town 627797 (Chavakkad),census town,Thrissur,Chavakkad,9,485,0,554,9,4.793,3.44,1.878,8,0,0.72,0.0,,,,,,,,,,
+503,627689,Mathur -II,village,Palakkad,Alathur,9,487,0,555,9,11.098,3.69,0.811,6,0,0.66,0.0,52,0.3317,High,13.82,15.33,1.9605,2.1802,340,362,320
+504,627673,Ayiloor,village,Palakkad,Chittur,9,491,0,556,9,7.244,4.31,1.242,9,0,0.53,0.0,8,0.4322,Very High,20.01,21.17,2.0156,2.3304,92,85,91
+505,627771,Census Town 627771 (Talappilly),census town,Thrissur,Talappilly,9,493,0,557,9,6.15,4.63,1.463,7,0,0.49,0.0,,,,,,,,,,
+506,627386,Census Town 627386 (Quilandy),census town,Kozhikode,Quilandy,8,509,1,376,9,11.811,3.06,0.762,8,1,0.4,1.72,,,,,,,,,,
+507,627996,Nayarambalam,village,Ernakulam,Kochi,8,507,1,392,9,11.373,1.47,0.791,8,1,0.42,0.23,138,0.2544,Low,9.24,10.64,2.3183,2.2116,823,849,779
+508,627841,Census Town 627841 (Thrissur),census town,Thrissur,Thrissur,8,506,1,462,9,4.559,2.81,1.974,9,1,0.44,0.03,,,,,,,,,,
+509,628246,Thakazhy,village,Alappuzha,Kuttanad,8,510,1,439,9,26.06,1.81,0.345,8,1,0.4,0.05,106,0.2802,Medium,10.72,12.25,1.192,1.2487,628,673,600
+510,627525,Purathur,village,Malappuram,Tirur,7,513,2,291,9,21.128,2.56,0.426,7,2,1.37,1.6,57,0.322,High,13.21,14.77,1.3656,1.3982,381,415,368
+511,627927,Census Town 627927 (Mukundapuram),census town,Thrissur,Mukundapuram,7,514,2,319,9,4.789,3.72,1.879,7,1,0.89,0.39,,,,,,,,,,
+512,627883,Census Town 627883 (Kodungallur),census town,Thrissur,Kodungallur,7,515,2,338,9,8.94,3.56,1.007,8,1,0.82,0.22,,,,,,,,,,
+513,627985,Census Town 627985 (Paravur),census town,Ernakulam,Paravur,7,525,2,307,9,8.831,2.72,1.019,8,2,0.45,0.54,,,,,,,,,,
+514,627929,Census Town 627929 (Mukundapuram),census town,Thrissur,Mukundapuram,7,522,2,325,9,5.245,2.56,1.716,7,1,0.61,0.32,,,,,,,,,,
+515,627786,Annakara,village,Thrissur,Chavakkad,6,539,4,182,9,10.78,1.56,0.835,6,2,0.33,1.03,142,0.2501,Low,9.24,10.11,1.3921,1.4593,848,850,842
+516,627868,Census Town 627868 (Thrissur),census town,Thrissur,Thrissur,8,498,0,558,8,3.949,3.31,2.026,8,0,0.84,0.0,,,,,,,,,,
+517,628211,Cherthala North (Part),village,Alappuzha,Cherthala,8,499,0,559,8,5.5,3.09,1.455,7,0,0.7,0.0,208,0.1936,Very Low,5.82,6.75,2.2605,2.6043,1178,1177,1179
+518,627682,Census Town 627682 (Chittur),census town,Palakkad,Chittur,8,500,0,560,8,6.896,4.07,1.16,7,0,0.69,0.0,,,,,,,,,,
+519,627687,Kottayi-II,village,Palakkad,Alathur,8,501,0,561,8,10.195,4.44,0.785,8,0,0.69,0.0,132,0.2587,Low,9.07,11.34,2.0806,2.1068,789,869,708
+520,628208,Thuravoor Thekku,village,Alappuzha,Cherthala,8,502,0,562,8,17.743,2.09,0.451,10,0,0.55,0.0,223,0.1604,Very Low,4.42,4.15,2.6918,2.3872,1273,1251,1285
+521,627834,Census Town 627834 (Thrissur),census town,Thrissur,Thrissur,8,508,0,563,8,3.69,3.31,2.168,6,0,0.41,0.0,,,,,,,,,,
+522,627232,Census Town 627232 (Kannur),census town,Kannur,Kannur,7,516,1,440,8,4.823,3.43,1.659,7,1,0.76,0.05,,,,,,,,,,
+523,627171,Census Town 627171 (Hosdurg),census town,Kasaragod,Hosdurg,6,543,2,344,8,7.53,3.18,1.062,5,2,0.21,0.2,,,,,,,,,,
+524,627166,Census Town 627166 (Hosdurg),census town,Kasaragod,Hosdurg,5,551,3,252,8,4.903,3.56,1.632,4,2,0.47,0.36,,,,,,,,,,
+525,628247,Edathua,village,Alappuzha,Kuttanad,5,556,3,253,8,27.821,2.22,0.288,4,3,0.37,0.36,44,0.3365,High,14.82,14.87,1.2374,1.4532,316,291,358
+526,628251,Cheruthana,village,Alappuzha,Karthikappally,5,563,3,266,8,14.19,2.22,0.564,3,3,0.14,0.27,116,0.2705,Medium,10.79,10.99,1.1875,1.3076,706,666,744
+527,627923,Census Town 627923 (Mukundapuram),census town,Thrissur,Mukundapuram,4,565,4,170,8,7.379,3.19,1.084,3,2,0.32,2.63,,,,,,,,,,
+528,627666,Perumatty,village,Palakkad,Chittur,7,512,0,564,7,18.819,3.94,0.372,5,0,1.96,0.0,60,0.3209,High,13.23,14.61,1.2357,1.3362,390,413,381
+529,627803,Census Town 627803 (Chavakkad),census town,Thrissur,Chavakkad,7,517,0,565,7,2.678,3.47,2.614,8,0,0.74,0.0,,,,,,,,,,
+530,627851,Census Town 627851 (Thrissur),census town,Thrissur,Thrissur,7,518,0,566,7,5.526,1.56,1.267,8,0,0.69,0.0,,,,,,,,,,
+531,627934,Census Town 627934 (Mukundapuram),census town,Thrissur,Mukundapuram,7,519,0,567,7,7.761,2.9,0.902,8,0,0.66,0.0,,,,,,,,,,
+532,627780,Census Town 627780 (Talappilly),census town,Thrissur,Talappilly,7,523,0,568,7,4.152,3.81,1.686,7,0,0.49,0.0,,,,,,,,,,
+533,627850,Census Town 627850 (Thrissur),census town,Thrissur,Thrissur,7,524,0,569,7,5.751,1.18,1.217,9,0,0.46,0.0,,,,,,,,,,
+534,627826,Census Town 627826 (Thrissur),census town,Thrissur,Thrissur,7,527,0,570,7,4.421,3.94,1.583,4,0,0.32,0.0,,,,,,,,,,
+535,627209,Census Town 627209 (Taliparamba),census town,Kannur,Taliparamba,7,528,0,571,7,10.386,2.94,0.674,7,0,0.31,0.0,,,,,,,,,,
+536,627986,Census Town 627986 (Paravur),census town,Ernakulam,Paravur,6,533,2,341,7,6.697,2.78,1.045,5,2,0.41,0.21,,,,,,,,,,
+537,627857,Census Town 627857 (Thrissur),census town,Thrissur,Thrissur,6,532,2,372,7,5.028,2.32,1.392,6,1,0.44,0.07,,,,,,,,,,
+538,627685,Peringottukurissi-I,village,Palakkad,Alathur,6,541,1,393,7,10.468,3.93,0.669,5,1,0.27,0.23,86,0.2964,Medium,8.51,16.55,2.9894,1.6802,526,936,236
+539,627821,Alappad,village,Thrissur,Thrissur,6,535,1,422,7,5.88,1.46,1.19,5,1,0.37,0.08,20,0.3725,High,16.7,17.31,1.6374,1.8616,187,179,198
+540,627775,Census Town 627775 (Talappilly),census town,Thrissur,Talappilly,6,534,1,463,7,4.487,4.31,1.56,7,1,0.4,0.03,,,,,,,,,,
+541,627807,Census Town 627807 (Chavakkad),census town,Thrissur,Chavakkad,6,538,1,427,7,5.22,2.78,1.341,6,1,0.34,0.07,,,,,,,,,,
+542,627862,Census Town 627862 (Thrissur),census town,Thrissur,Thrissur,6,542,1,453,7,9.251,0.94,0.757,5,1,0.22,0.04,,,,,,,,,,
+543,627845,Census Town 627845 (Thrissur),census town,Thrissur,Thrissur,5,557,2,292,7,2.007,3.81,3.488,7,2,0.36,1.47,,,,,,,,,,
+544,627918,Thirumukkulam,village,Thrissur,Mukundapuram,5,548,2,356,7,10.462,2.69,0.669,5,2,0.63,0.13,180,0.2256,Low,7.97,8.43,2.0178,2.2055,1012,990,1031
+545,627933,Census Town 627933 (Mukundapuram),census town,Thrissur,Mukundapuram,5,560,3,250,7,8.77,2.81,0.798,4,2,0.28,0.37,,,,,,,,,,
+546,628362,Thekkumbhagom,village,Kollam,Karunagappally,5,561,3,290,7,13.708,0.0,0.511,5,1,0.27,0.03,225,0.1568,Very Low,3.61,4.56,2.985,3.0555,1282,1278,1274
+547,628237,Kainakary South,village,Alappuzha,Kuttanad,5,564,2,370,7,21.423,1.66,0.327,3,2,0.12,0.08,202,0.2029,Very Low,6.01,7.7,1.568,1.5816,1135,1164,1098
+548,628139,Chempu,village,Kottayam,Vaikom,6,529,1,428,6,18.667,2.81,0.321,7,1,0.56,0.07,177,0.2275,Low,8.05,8.59,1.6659,1.671,1002,983,1020
+549,628296,Kavumbhagom (Part),village,Pathanamthitta,Thiruvalla,6,530,0,572,6,9.818,2.56,0.611,7,0,0.52,0.0,205,0.2,Very Low,6.36,6.99,3.067,2.922,1151,1137,1161
+550,628295,Peringara,village,Pathanamthitta,Thiruvalla,6,531,0,573,6,11.347,2.94,0.529,5,0,0.46,0.0,,,,,,,,,,
+551,627686,Kottayi-I,village,Palakkad,Alathur,6,536,0,574,6,10.275,3.81,0.584,7,0,0.37,0.0,110,0.2769,Medium,10.58,12,1.833,1.9354,653,687,633
+552,627842,Census Town 627842 (Thrissur),census town,Thrissur,Thrissur,6,537,0,575,6,7.179,1.19,0.836,7,0,0.36,0.0,,,,,,,,,,
+553,628147,Naduvile (Part),village,Kottayam,Vaikom,6,540,0,576,6,6.413,2.72,0.936,5,0,0.32,0.0,,,,,,,,,,
+554,627896,Irinjalakuda (Part),village,Thrissur,Mukundapuram,6,544,0,577,6,1.705,3.31,3.519,5,0,0.2,0.0,,,,,,,,,,
+555,627742,Kiralur,village,Thrissur,Talappilly,5,545,1,454,6,3.082,4.06,1.947,5,1,0.98,0.04,58,0.3211,High,13.58,14.27,2.1906,2.4068,385,381,405
+556,627534,Census Town 627534 (Tirur),census town,Malappuram,Tirur,5,547,1,441,6,19.537,3.31,0.307,6,1,0.76,0.05,,,,,,,,,,
+557,627800,Census Town 627800 (Chavakkad),census town,Thrissur,Chavakkad,5,549,1,411,6,4.51,3.69,1.33,6,1,0.61,0.11,,,,,,,,,,
+558,627908,Vallivattom,village,Thrissur,Mukundapuram,5,558,2,331,6,7.571,2.91,0.792,4,1,0.33,0.27,82,0.2989,Medium,12.82,12.35,1.8234,2.0756,511,450,583
+559,627880,Census Town 627880 (Kodungallur),census town,Thrissur,Kodungallur,5,546,0,578,5,5.183,3.07,0.965,4,0,0.87,0.0,,,,,,,,,,
+560,627881,Census Town 627881 (Kodungallur),census town,Thrissur,Kodungallur,5,554,1,387,5,6.559,2.56,0.762,6,1,0.4,0.29,,,,,,,,,,
+561,628167,Thiruvarpu,village,Kottayam,Kottayam,5,550,0,579,5,25.826,0.91,0.194,4,0,0.53,0.0,100,0.287,Medium,11.46,12.3,0.9929,1.1248,586,584,588
+562,627855,Census Town 627855 (Thrissur),census town,Thrissur,Thrissur,5,552,0,580,5,2.295,3.69,2.179,5,0,0.47,0.0,,,,,,,,,,
+563,628242,Veliyanad,village,Alappuzha,Kuttanad,5,555,0,581,5,17.177,1.94,0.291,5,0,0.39,0.0,227,0.1538,Very Low,3.29,4.52,1.1948,1.1353,1286,1286,1276
+564,627859,Census Town 627859 (Thrissur),census town,Thrissur,Thrissur,5,559,0,582,5,5.277,3.32,0.948,4,0,0.3,0.0,,,,,,,,,,
+565,627787,Irimbranallur,village,Thrissur,Chavakkad,5,562,0,583,5,6.509,0.68,0.768,5,0,0.23,0.0,151,0.2443,Low,8.64,10.03,1.2668,1.3176,892,921,853
+566,627893,Nellayi,village,Thrissur,Mukundapuram,4,567,1,464,5,6.724,3.44,0.744,4,1,0.26,0.03,186,0.219,Low,7.54,8.07,3.1829,3.2483,1050,1037,1066
+567,628248,Muttar,village,Alappuzha,Kuttanad,4,571,1,465,5,10.591,2.44,0.472,3,1,0.2,0.03,96,0.2901,Medium,12.14,11.97,1.1894,1.2576,572,510,635
+568,628244,Champakkulam,village,Alappuzha,Kuttanad,4,573,1,466,5,23.04,1.81,0.217,3,1,0.11,0.03,204,0.2003,Very Low,6.1,7.28,1.1172,1.1809,1150,1151,1133
+569,627438,Census Town 627438 (Kozhikode),census town,Kozhikode,Kozhikode,3,578,2,306,5,7.092,3.31,0.705,4,2,0.28,0.58,,,,,,,,,,
+570,627823,Inchamudi,village,Thrissur,Thrissur,3,576,2,367,5,3.046,2.9,1.641,4,1,0.42,0.09,36,0.3463,High,15.16,15.7,2.0888,2.3706,281,268,291
+571,628239,Kunnumma,village,Alappuzha,Kuttanad,3,582,2,357,5,15.121,1.81,0.331,3,1,0.19,0.13,111,0.276,Medium,10.95,11.5,0.9425,1.0472,660,644,687
+572,627830,Census Town 627830 (Thrissur),census town,Thrissur,Thrissur,4,566,0,584,4,3.841,3.19,1.041,4,0,0.31,0.0,,,,,,,,,,
+573,628238,Pulinkunnu,village,Alappuzha,Kuttanad,4,568,0,585,4,30.917,0.84,0.129,4,0,0.23,0.0,150,0.2444,Low,8.55,10.13,0.9243,0.9886,890,935,841
+574,627737,Mangad (Part),village,Thrissur,Talappilly,4,572,1,467,4,2.82,3.57,1.418,4,1,0.18,0.03,121,0.2667,Medium,9.98,11.38,1.8036,1.8126,736,759,704
+575,627779,Census Town 627779 (Talappilly),census town,Thrissur,Talappilly,4,569,0,586,4,6.665,4.56,0.6,4,0,0.21,0.0,,,,,,,,,,
+576,627861,Census Town 627861 (Thrissur),census town,Thrissur,Thrissur,4,570,0,587,4,2.159,3.34,1.853,4,0,0.21,0.0,,,,,,,,,,
+577,627768,Census Town 627768 (Talappilly),census town,Thrissur,Talappilly,3,583,1,382,4,4.13,4.44,0.969,4,1,0.19,0.57,,,,,,,,,,
+578,627739,Chemmanthatta,village,Thrissur,Talappilly,3,589,1,391,4,4.888,2.19,0.818,3,1,0.15,0.24,39,0.3454,High,15.52,15.22,2.2318,2.7993,286,250,328
+579,628176,Census Town 628176 (Kottayam),census town,Kottayam,Kottayam,3,579,1,455,4,8.666,2.94,0.462,3,1,0.26,0.04,,,,,,,,,,
+580,627655,Thathamangalam (Part),village,Palakkad,Chittur,3,585,1,416,4,6.067,3.69,0.659,3,1,0.18,0.09,122,0.2665,Medium,10.29,11.02,1.9215,2.0226,737,721,740
+581,627831,Census Town 627831 (Thrissur),census town,Thrissur,Thrissur,2,599,2,371,4,3.284,3.22,1.218,2,1,0.09,0.08,,,,,,,,,,
+582,627683,Census Town 627683 (Chittur),census town,Palakkad,Chittur,3,574,0,588,3,13.253,4.19,0.226,3,0,1.01,0.0,,,,,,,,,,
+583,627746,Karumathara,village,Thrissur,Talappilly,3,575,0,589,3,2.127,4.19,1.41,2,0,0.69,0.0,18,0.3829,High,16.72,18.57,2.7692,2.776,155,178,147
+584,627230,Census Town 627230 (Kannur),census town,Kannur,Kannur,3,577,0,590,3,9.715,2.56,0.309,3,0,0.3,0.0,,,,,,,,,,
+585,627172,Census Town 627172 (Hosdurg),census town,Kasaragod,Hosdurg,3,580,0,591,3,3.103,2.66,0.967,3,0,0.23,0.0,,,,,,,,,,
+586,627822,Chazhoor,village,Thrissur,Thrissur,3,581,0,592,3,4.608,2.44,0.651,3,0,0.21,0.0,78,0.3041,Medium,12.48,13.34,2.1144,2.2024,479,482,482
+587,627993,Kuzhuppilly,village,Ernakulam,Kochi,3,584,0,593,3,6.173,1.53,0.486,2,0,0.19,0.0,,,,,,,,,,
+588,627863,Census Town 627863 (Thrissur),census town,Thrissur,Thrissur,3,586,0,594,3,3.423,3.44,0.876,3,0,0.17,0.0,,,,,,,,,,
+589,627798,Census Town 627798 (Chavakkad),census town,Thrissur,Chavakkad,3,587,0,595,3,5.307,3.56,0.565,3,0,0.16,0.0,,,,,,,,,,
+590,627824,Arattupuzha,village,Thrissur,Thrissur,3,588,0,596,3,3.585,3.81,0.837,3,0,0.16,0.0,199,0.2044,Very Low,6.56,7.31,2.8448,3.0316,1122,1117,1131
+591,627656,Chittur (Part),village,Palakkad,Chittur,3,590,0,597,3,6.056,3.69,0.495,3,0,0.15,0.0,164,0.2368,Low,8.15,9.62,1.637,1.7326,942,968,902
+592,627856,Census Town 627856 (Thrissur),census town,Thrissur,Thrissur,3,591,0,598,3,2.791,4.68,1.075,4,0,0.14,0.0,,,,,,,,,,
+593,627095,Ujarulvar,village,Kasaragod,Kasaragod,3,592,0,599,3,1.335,4.34,2.247,3,0,0.13,0.0,192,0.2131,Very Low,6.1,8.86,1.9045,2.028,1085,1152,986
+594,628245,Nedumudi,village,Alappuzha,Kuttanad,3,593,0,600,3,21.434,2.19,0.14,3,0,0.11,0.0,49,0.3338,High,14.29,15.09,1.4996,1.5962,328,325,341
+595,628165,Muttampalam (Part),village,Kottayam,Kottayam,2,595,1,394,3,1.141,4.05,2.629,1,1,0.15,0.23,143,0.2501,Low,8.76,10.61,4.7216,4.5872,847,907,783
+596,628243,Ramankary,village,Alappuzha,Kuttanad,2,598,2,366,3,13.653,2.03,0.22,2,1,0.12,0.1,152,0.2436,Low,8.83,9.74,1.3569,1.3828,897,894,887
+597,628241,Neelamperoor,village,Alappuzha,Kuttanad,2,596,1,456,3,10.044,1.34,0.299,2,1,0.15,0.04,84,0.2974,Medium,12.71,12.28,1.0476,1.2101,520,457,595
+598,627846,Census Town 627846 (Thrissur),census town,Thrissur,Thrissur,2,601,1,468,3,5.808,1.31,0.517,2,1,0.08,0.03,,,,,,,,,,
+599,628011,Census Town 628011 (Kanayannur),census town,Ernakulam,Kanayannur,2,594,0,601,2,8.439,0.0,0.237,2,0,0.53,0.0,,,,,,,,,,
+600,628146,Vadakkemuri (Part),village,Kottayam,Vaikom,2,597,0,602,2,10.512,3.06,0.19,2,0,0.14,0.0,139,0.2535,Low,9.57,10.18,1.8904,1.9702,825,811,834
+601,628183,Changanassery (Part),village,Kottayam,Changanassery,2,600,0,603,2,10.707,0.59,0.187,2,0,0.09,0.0,,,,,,,,,,
+602,628240,Kavalam,village,Alappuzha,Kuttanad,2,602,0,604,2,43.294,1.28,0.046,1,0,0.05,0.0,129,0.2603,Low,9.96,10.6,0.6886,0.7284,781,761,785
+603,628228,Mullakkal (Part),village,Alappuzha,Ambalappuzha,1,603,0,605,1,2.526,1.78,0.396,1,0,0.08,0.0,,,,,,,,,,
+604,627814,Chalakkal,village,Thrissur,Thrissur,1,604,0,606,1,6.012,1.06,0.166,1,0,0.06,0.0,155,0.2413,Low,8.48,9.82,1.4828,1.4628,910,939,877
+605,627936,Census Town 627936 (Mukundapuram),census town,Thrissur,Mukundapuram,1,605,0,607,1,3.488,3.69,0.287,1,0,0.06,0.0,,,,,,,,,,
+606,627820,Pallippuram,village,Thrissur,Thrissur,1,606,0,608,1,3.867,1.06,0.259,1,0,0.05,0.0,,,,,,,,,,
+607,627887,Thottippal,village,Thrissur,Mukundapuram,1,607,0,609,1,6.702,2.31,0.149,1,0,0.05,0.0,147,0.2492,Low,9.16,10.08,1.9839,2.1049,858,861,846
+608,627982,Ezhikkara,village,Ernakulam,Paravur,1,608,0,610,1,7.035,0.41,0.142,1,0,0.05,0.0,144,0.2495,Low,9.3,9.97,1.7392,1.861,853,838,860
+609,627997,Chellanam,village,Ernakulam,Kochi,1,609,0,611,1,7.129,1.65,0.14,1,0,0.04,0.0,203,0.2021,Very Low,6.62,6.97,1.7498,1.7999,1139,1106,1162
+610,627819,Pullu,village,Thrissur,Thrissur,1,610,0,612,1,3.634,0.78,0.275,1,0,0.03,0.0,68,0.3134,Medium,13.07,13.85,1.0924,1.2348,429,428,436
+611,628236,Kainakary North,village,Alappuzha,Kuttanad,1,611,0,613,1,11.914,0.56,0.084,1,0,0.03,0.0,123,0.2639,Low,9.95,11.06,1.4429,1.5554,755,764,736
+612,628206,Perumbalam,village,Alappuzha,Cherthala,0,612,1,413,1,15.792,0.0,0.063,0,1,0.0,0.1,146,0.2494,Low,9.6,9.64,1.5354,1.6237,854,805,899
+613,803260,Statutory Town 803260 (Kannur),statutory town,Kannur,Kannur,0,613,1,423,1,1.268,4.19,0.789,0,1,0.0,0.08,,,,,,,,,,
+614,627849,Census Town 627849 (Thrissur),census town,Thrissur,Thrissur,0,614,0,614,0,5.005,0.68,0.0,0,0,0.0,0.0,,,,,,,,,,
+615,627891,Nandipulam,village,Thrissur,Mukundapuram,0,615,0,615,0,4.106,3.69,0.0,0,0,0.0,0.0,166,0.2364,Low,9.08,8.6,2.0157,2.3704,944,868,1018
+616,627909,Karumathra,village,Thrissur,Mukundapuram,0,616,0,616,0,2.5,3.44,0.0,0,0,0.0,0.0,165,0.2366,Low,8.81,8.9,1.9197,2.1208,943,897,980
+617,628000,Census Town 628000 (Kochi),census town,Ernakulam,Kochi,0,617,0,617,0,1.386,0.53,0.0,0,0,0.0,0.0,,,,,,,,,,
+618,628010,Census Town 628010 (Kanayannur),census town,Ernakulam,Kanayannur,0,618,0,618,0,1.126,1.47,0.0,0,0,0.0,0.0,,,,,,,,,,
+619,628168,Veloor  (Part),village,Kottayam,Kottayam,0,619,0,619,0,3.223,0.66,0.0,0,0,0.0,0.0,,,,,,,,,,
+620,628270,Chengannur  (Part),village,Alappuzha,Chengannur,0,620,0,620,0,1.061,4.65,0.0,0,0,0.0,0.0,217,0.182,Very Low,5.56,5.61,3.3962,3.5721,1217,1195,1235
+621,803288,Statutory Town 803288 (Paravur),statutory town,Ernakulam,Paravur,0,621,0,621,0,6.815,1.31,0.0,0,0,0.0,0.0,,,,,,,,,,

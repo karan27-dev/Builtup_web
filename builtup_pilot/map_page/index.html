@@ -1,0 +1,212 @@
+<title>Kerala Build-up Pilot</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: an analyst's field atlas for a paint-market targeting pilot
+   IDEA an atlas plate: satellite map large, readings beside it, hotspot plates below
+   PICTURE the village map with before/after swipe, red new-built pixels, numbered rings
+   COLOUR deep sea ground, sky for radar, signal pink for new built-up
+   TYPE Hanken Grotesk light display + Hanken Grotesk text
+   LAYOUT finding + figures strip, then map left with readings right; phone stacks map first */
+:root{color-scheme:dark;--bg:#0a2540;--bg2:#0f2e4f;--line:#24466b;--ink:#f3f7fb;--mute:#a9bdd3;--sky:#8fd3ff;--pink:#ff5c8a;--sun:#ffd166}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Hanken Grotesk",system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(24px,3.5vw,52px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-weight:300;font-size:clamp(34px,5vw,52px);line-height:1.05;letter-spacing:-.02em;margin:0 0 12px}
+h2{font-weight:500;font-size:28px;line-height:1.15;letter-spacing:-.01em;margin:0 0 10px}
+h3{font-weight:600;font-size:17px;margin:0 0 4px}
+p{margin:0 0 12px}
+.lede{font-size:18px;color:var(--mute);max-width:62ch}
+.lede b{color:var(--ink);font-weight:600}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));gap:12px;margin-top:22px}
+.fig1{border-top:1px solid var(--line);padding-top:10px}
+.fig1 .n{font-size:34px;font-weight:300;line-height:1.1;white-space:nowrap}
+.fig1 .l{color:var(--mute);font-size:14px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:right;padding:9px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+th{color:var(--mute);font-weight:500;font-size:13px}
+th:first-child,td:first-child{text-align:left}
+tbody tr{cursor:pointer}
+tbody tr:hover,tbody tr.on{background:var(--bg2)}
+.bar{display:inline-block;height:8px;background:var(--pink);border-radius:2px;vertical-align:middle;margin-right:8px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+button{font:inherit;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:6px;padding:8px 12px;min-height:40px;cursor:pointer}
+button:hover{border-color:var(--sky)}
+button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.viewer{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(0,1fr);gap:24px;align-items:start}
+.mapbox{position:relative;background:#000;border-radius:6px;overflow:hidden;touch-action:pan-y}
+.mapbox img{display:block;width:100%;height:auto;max-width:none}
+.mapbox .layer{position:absolute;inset:0;width:100%;height:100%}
+.mapbox svg{position:absolute;inset:0;width:100%;height:100%}
+.swipe-line{position:absolute;top:0;bottom:0;width:2px;background:var(--sun);pointer-events:none}
+.tagl{position:absolute;top:8px;padding:3px 8px;font-size:13px;background:rgba(10,37,64,.85);border-radius:4px}
+.ctrl{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.ctrl label{display:flex;align-items:center;gap:6px;font-size:14px;color:var(--mute);cursor:pointer}
+input[type=range]{width:100%;accent-color:var(--sun)}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;color:var(--mute)}
+.sw{display:inline-block;width:12px;height:12px;border-radius:2px;vertical-align:-1px;margin-right:5px}
+.read dl{display:grid;grid-template-columns:auto auto;gap:6px 16px;margin:0 0 14px}
+.read dt{color:var(--mute);font-size:14px}
+.read dd{margin:0;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.note{font-size:14px;color:var(--mute);border-left:2px solid var(--line);padding-left:10px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:18px;margin-top:16px}
+.card{background:var(--bg2);border:1px solid var(--line);border-radius:8px;padding:12px}
+.card.hl{border-color:var(--sun)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:8px 0}
+.pair figure{margin:0}
+.pair img{width:100%;border-radius:4px;display:block}
+.pair figcaption{font-size:13px;color:var(--mute);margin-top:3px}
+.pill{display:inline-block;font-size:13px;padding:2px 8px;border-radius:10px;background:var(--line);margin-left:6px;vertical-align:1px}
+.pill.ok{background:var(--pink);color:#2a0012}
+.pill.pre{background:var(--sun);color:#2a1d00}
+.pill.no{background:#3a4c63}
+.mets{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;font-size:13px;color:var(--mute)}
+.mets b{display:block;color:var(--ink);font-size:15px;font-weight:600}
+.spark{height:92px;position:relative;margin-top:8px}
+.spark svg{position:absolute;inset:0;width:100%;height:100%}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:22px}
+.steps div{border-top:2px solid var(--sky);padding-top:10px}
+code{font-family:ui-monospace,Menlo,monospace;font-size:14px;background:var(--bg2);padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
+.math{background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:12px 14px;font-family:ui-monospace,Menlo,monospace;font-size:14px;overflow-x:auto;white-space:pre;line-height:1.7}
+a{color:var(--sky)}
+svg text{paint-order:stroke;stroke:var(--bg2);stroke-width:4px}
+@media(max-width:860px){.viewer{grid-template-columns:1fr}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.mets{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+
+<section class="band"><div class="wrap">
+  <h1>Kerala build-up pilot: five villages, 2025 → 2026</h1>
+  <p class="lede">Comparing the dry seasons (Dec–Mar) of 2025 and 2026 flags <b id="tot">131 ha</b> of new built-up land across five villages. High-resolution checks at 19 hotspots found <b>12 new buildings or prepared building sites</b>, 3 cleared plots and 4 false alarms or unclear spots.</p>
+  <div class="figs" id="figs"></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>Village ranking</h2>
+  <div class="scroll"><table id="rank"><thead><tr><th>Village</th><th>New built-up</th><th>Share of village</th><th>Built-up 2025 → 2026</th><th>Radar activity Jul–Nov 2026</th><th>Vegetation loss</th><th>Terrain</th></tr></thead><tbody></tbody></table></div>
+  <p class="note" style="margin-top:10px">New built-up counts pixels where the Dynamic World built probability rose by more than 0.15 <i>and</i> radar backscatter rose by more than 2 dB or NDVI fell by more than 0.15, in clusters of at least 4 pixels (400 m²). Pick a row to open that village on the map.</p>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <div class="tabs" id="tabs"></div>
+  <div class="viewer">
+    <div>
+      <div class="mapbox" id="map"></div>
+      <div class="ctrl" id="layers"></div>
+      <input type="range" id="swipe" min="0" max="100" value="50" aria-label="Swipe between 2025 and 2026">
+      <div class="ctrl">
+        <label><input type="checkbox" id="oNew" checked> New built-up (red)</label>
+        <label><input type="checkbox" id="oRec"> Radar activity Jul–Nov 2026 (cyan)</label>
+        <label><input type="checkbox" id="oRing" checked> Hotspot rings</label>
+      </div>
+      <div class="legend"><span><i class="sw" style="background:var(--pink)"></i>new built-up 2025→26</span><span><i class="sw" style="background:#00e5ff"></i>recent radar rise</span><span><i class="sw" style="background:var(--sun)"></i>hotspot checked on high-res</span><span><i class="sw" style="background:linear-gradient(90deg,#0b0f14,#8a3b5c,#f7b23b,#fff2a8)"></i>built probability 0 → 0.8</span><span><i class="sw" style="background:linear-gradient(90deg,#2166ac,#f7f7f7,#b2182b)"></i>radar ΔVV −6 → +6 dB</span></div>
+    </div>
+    <div class="read" id="read"></div>
+  </div>
+  <h2 style="margin-top:34px">Hotspots, checked on high-resolution imagery</h2>
+  <p class="note">The left image is the last Esri Wayback capture before April 2025 and the right image is the newest available (to May 2026). Rings mark the detected cluster. The chart shows the monthly Dynamic World built probability (pink) and Sentinel-1 VV backscatter (sky) at that spot. The shaded bands are the two comparison windows.</p>
+  <div class="cards" id="cards"></div>
+</div></section>
+
+<section class="band" style="background:var(--bg2)"><div class="wrap">
+  <h2>How the detection works</h2>
+  <div class="steps">
+    <div><h3>1. Same season, two years</h3><p>Kerala is clearest from December to March, and the monsoon (June–November) hides the ground from optical satellites. Both periods are Dec–Mar, so seasonal greening can't look like change: T1 = Dec 2024–Mar 2025 and T2 = Dec 2025–Mar 2026. Clouds are removed per pixel with Cloud Score+ (keep pixels with cs_cdf ≥ 0.6).</p></div>
+    <div><h3>2. Dynamic World probability, not the label</h3><p>Dynamic World gives every Sentinel-2 pixel a probability of being "built". Under coconut and homestead canopy that probability rarely reaches 0.5, so the class label misses most rural houses. I use the <i>mean probability</i> in each period and its rise (ΔP).</p></div>
+    <div><h3>3. Radar sees under the trees</h3><p>Sentinel-1 C-band radar passes through cloud and partly through canopy. A new wall and the ground beside it form a corner reflector, so VV backscatter jumps several dB and VH changes less. A VV rise above 2 dB backs up the optical signal and works in any weather, including the monsoon.</p></div>
+    <div><h3>4. Vegetation drop</h3><p>Clearing a plot before building cuts NDVI sharply. A drop above 0.15 catches sites being prepared months before a roof appears, which is the earliest warning you can get for paint demand.</p></div>
+  </div>
+  <div class="math" style="margin-top:20px">ΔP   = mean(DW_built, T2) − mean(DW_built, T1)
+ΔVV  = median(S1_VV_dB, T2) − median(S1_VV_dB, T1)        (descending orbit only)
+ΔNDVI= NDVI(median S2, T2) − NDVI(median S2, T1)
+
+new_builtup = ΔP &gt; 0.15  AND  ( ΔVV &gt; 2 dB  OR  ΔNDVI &lt; −0.15 )   cluster ≥ 4 px (400 m²)
+recent      = median(VV, Jul–Nov 2026) − median(VV, T2) &gt; 3 dB  AND  P(T2) &lt; 0.35
+village score (pilot) = new built-up ha, then share of area, radar activity, vegetation loss</div>
+  <div class="steps" style="margin-top:24px">
+    <div><h3>Reading the result</h3><p>Every high-res check fell into one of four types: <b>new building</b> (roof present), <b>site preparation</b> (cleared, levelled plot), <b>land clearing</b> (trees gone, purpose unclear) and <b>plantation replanting</b> (false alarm). For paint demand, site preparation is the best lead because the house usually follows in 6–18 months.</p></div>
+    <div><h3>Known limits</h3><p>At 10 m one Kerala house is only 1–2 pixels, so single houses fully under canopy are missed. Rubber replanting and laterite quarries cause false alarms. The Jul–Nov 2026 radar layer compares the wet season with the dry season, and wet soil raises VV, which explains Mananthavady's high value. Treat it as a lead until it's confirmed with Dec 2026–Mar 2027 data.</p></div>
+    <div><h3>Next steps</h3><p>Run the scoring on all 1,018 villages (the screening is already done), rank by percentile within plain and hilly zones, and drop false alarms with a plantation mask. Check a stratified sample on high-res imagery to report accuracy with confidence intervals. After March 2027, add the third dry season to confirm the 2026 leads.</p></div>
+  </div>
+  <p class="note" style="margin-top:18px">Data: Google Dynamic World V1, Copernicus Sentinel-2 SR and Sentinel-1 GRD, Cloud Score+, Copernicus DEM GLO-30 (all through Earth Engine); Esri World Imagery Wayback for high-resolution captures; Census village boundaries. Pilot villages were picked from the first 150 villages screened. Labels on the hotspots are an analyst's visual reading.</p>
+</div></section>
+
+<script>
+{
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=(n,d=0)=>Number(n).toLocaleString('en-IN',{maximumFractionDigits:d,minimumFractionDigits:d});
+const LAYERS=[['s2','Sentinel-2 true colour (swipe)'],['dw','Built probability (swipe)'],['s1','Radar change ΔVV']];
+const KIND={'New building':'ok','Construction site':'ok','Plot development':'pre','Site preparation':'pre','Land clearing':'pre'};
+let D=[],cur=0,layer='s2';
+const $=id=>document.getElementById(id);
+fetch('data.json').then(r=>r.json()).then(d=>{D=d.sort((a,b)=>b.new-a.new);init()}).catch(()=>{$('map').textContent='Could not load data.json'});
+function terrain(v){return v.elev>150||v.slope>9?'Hilly':'Plain'}
+function init(){
+  const tot=D.reduce((s,v)=>s+v.new,0);$('tot').textContent=fmt(tot)+' ha';
+  const g=D.reduce((s,v)=>s+v.built26-v.built25,0);
+  $('figs').innerHTML=[[fmt(tot)+' ha','new built-up, 5 villages'],['+'+fmt(g)+' ha','net built-up growth'],['19','hotspots checked on high-res'],['12','show buildings or prepared sites'],['10 m','Sentinel pixel; checks at ~0.5 m']].map(([n,l])=>`<div class="fig1"><div class="n">${n}</div><div class="l">${l}</div></div>`).join('');
+  const mx=Math.max(...D.map(v=>v.new));
+  $('rank').tBodies[0].innerHTML=D.map((v,i)=>`<tr data-i="${i}"><td><b>${esc(v.name)}</b><br><span style="color:var(--mute);font-size:13px">${esc(v.taluk)}, ${esc(v.district)}</span></td><td><span class="bar" style="width:${(v.new/mx*70).toFixed(0)}px"></span>${fmt(v.new,1)} ha</td><td>${fmt(v.new/v.area_ha*100,2)}%</td><td>${fmt(v.built25)} → ${fmt(v.built26)} ha</td><td>${fmt(v.recent,1)} ha</td><td>${fmt(v.veg)} ha</td><td>${terrain(v)} · ${fmt(v.elev)} m</td></tr>`).join('');
+  [...$('rank').tBodies[0].rows].forEach(r=>r.onclick=()=>{show(+r.dataset.i);$('tabs').scrollIntoView({behavior:'smooth'})});
+  $('tabs').innerHTML=D.map((v,i)=>`<button data-i="${i}">${esc(v.name)}</button>`).join('');
+  [...$('tabs').children].forEach(b=>b.onclick=()=>show(+b.dataset.i));
+  $('layers').innerHTML=LAYERS.map(([k,l])=>`<button data-k="${k}">${l}</button>`).join('');
+  [...$('layers').children].forEach(b=>b.onclick=()=>{layer=b.dataset.k;render()});
+  ['oNew','oRec','oRing'].forEach(id=>$(id).onchange=render);
+  $('swipe').oninput=clip;
+  show(0);
+}
+function show(i){cur=i;render();cards()}
+function img(c,n,ext='jpg'){return `img/${c}_${n}.${ext}`}
+function render(){
+  const v=D[cur];
+  [...$('tabs').children].forEach((b,i)=>b.classList.toggle('on',i===cur));
+  [...$('rank').tBodies[0].rows].forEach((r,i)=>r.classList.toggle('on',i===cur));
+  [...$('layers').children].forEach(b=>b.classList.toggle('on',b.dataset.k===layer));
+  const swipe=layer!=='s1';$('swipe').hidden=!swipe;
+  const base=layer==='s1'?img(v.code,'s1_dvv'):img(v.code,layer==='s2'?'s2_2026':'dw_2026');
+  const top=layer==='s2'?img(v.code,'s2_2025'):img(v.code,'dw_2025');
+  const [W,S,E,N]=v.bbox;
+  const rings=v.hotspots.map((h,k)=>{const x=(h.lon-W)/(E-W)*v.w,y=(N-h.lat)/(N-S)*v.h,ck=!!h.wb;return `<g data-k="${k}" style="cursor:pointer"><circle cx="${x}" cy="${y}" r="${v.w/45}" fill="none" stroke="${ck?'#ffd166':'#ffffff'}" stroke-width="${v.w/350}"/><text x="${x+v.w/38}" y="${y-v.w/50}" font-size="${v.w/40}" fill="${ck?'#ffd166':'#fff'}" style="stroke:#0a2540;stroke-width:${v.w/250}px">${k+1}</text></g>`}).join('');
+  $('map').innerHTML=`<img src="${base}" alt="${esc(v.name)} map" width="${v.w}" height="${v.h}">`+
+    (swipe?`<img class="layer" id="topimg" src="${top}" alt=""><div class="swipe-line" id="sl"></div><span class="tagl" style="left:8px">Jan–Mar 2025</span><span class="tagl" style="right:8px">Jan–Mar 2026</span>`:`<span class="tagl" style="left:8px">Radar ΔVV, 2025 → 2026</span>`)+
+    ($('oNew').checked?`<img class="layer" src="${img(v.code,'ov_confirm','png')}" alt="">`:'')+
+    ($('oRec').checked?`<img class="layer" src="${img(v.code,'ov_recent','png')}" alt="">`:'')+
+    ($('oRing').checked?`<svg viewBox="0 0 ${v.w} ${v.h}">${rings}</svg>`:'');
+  $('map').querySelectorAll('g[data-k]').forEach(g=>g.onclick=()=>{const c=document.getElementById('hs'+g.dataset.k);if(c){c.scrollIntoView({behavior:'smooth',block:'center'});c.classList.add('hl');setTimeout(()=>c.classList.remove('hl'),2000)}});
+  clip();
+  const chk=v.hotspots.filter(h=>h.wb),good=chk.filter(h=>KIND[h.label]).length;
+  $('read').innerHTML=`<h2>${esc(v.name)}</h2><p style="color:var(--mute)">${esc(v.taluk)} taluk, ${esc(v.district)} · census code ${esc(v.code)}</p>
+  <dl><dt>Village area</dt><dd>${fmt(v.area_ha/100,1)} km²</dd><dt>New built-up 2025→26</dt><dd>${fmt(v.new,1)} ha</dd>
+  <dt>Built-up (P&gt;0.35) 2025</dt><dd>${fmt(v.built25)} ha</dd><dt>Built-up (P&gt;0.35) 2026</dt><dd>${fmt(v.built26)} ha</dd>
+  <dt>Vegetation loss (ΔNDVI&lt;−0.15)</dt><dd>${fmt(v.veg)} ha</dd><dt>Radar activity Jul–Nov 2026</dt><dd>${fmt(v.recent,1)} ha</dd>
+  <dt>Median elevation · slope</dt><dd>${fmt(v.elev)} m · ${v.slope}°</dd><dt>Terrain class</dt><dd>${terrain(v)}</dd>
+  <dt>Hotspots checked</dt><dd>${good} of ${chk.length} confirmed</dd></dl>
+  <p class="note">Drag the slider to compare the two dry seasons. Click a numbered ring to jump to its high-res check. Yellow rings have a before/after pair.</p>`;
+}
+function clip(){const t=$('topimg'),l=$('sl');if(!t)return;const p=$('swipe').value;t.style.clipPath=`inset(0 ${100-p}% 0 0)`;l.style.left=p+'%'}
+function spark(ts){
+  const n=ts.length,bs=ts.map(t=>t[1]),vs=ts.map(t=>t[2]).filter(x=>x!=null);
+  const vmin=Math.min(...vs)-0.5,vmax=Math.max(...vs)+0.5,W=340,H=92,L=4,R=4,T=6,B=16;
+  const x=i=>L+i/(n-1)*(W-L-R),yb=b=>T+(1-b/0.8)*(H-T-B),yv=v=>T+(1-(v-vmin)/(vmax-vmin))*(H-T-B);
+  const path=(arr,fy)=>{let d='',pen=false;arr.forEach((a,i)=>{if(a==null){pen=false;return}d+=(pen?'L':'M')+x(i).toFixed(1)+' '+fy(a).toFixed(1);pen=true});return d};
+  const idx=t=>ts.findIndex(r=>r[0]===t);
+  const band=(a,b)=>`<rect x="${x(idx(a))}" y="${T}" width="${x(idx(b))-x(idx(a))}" height="${H-T-B}" fill="#8fd3ff" opacity=".1"/>`;
+  const yrs=['2024-01','2025-01','2026-01'].map(t=>`<text x="${x(idx(t))}" y="${H-3}" font-size="11" fill="#a9bdd3">${t.slice(0,4)}</text>`).join('');
+  return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none">${band('2024-12','2025-03')}${band('2025-12','2026-03')}<path d="${path(vs.length?ts.map(t=>t[2]):[],yv)}" fill="none" stroke="#8fd3ff" stroke-width="1.5" vector-effect="non-scaling-stroke"/><path d="${path(bs,yb)}" fill="none" stroke="#ff5c8a" stroke-width="2" vector-effect="non-scaling-stroke"/>${yrs}</svg>`;
+}
+function cards(){
+  const v=D[cur];
+  $('cards').innerHTML=v.hotspots.map((h,k)=>{
+    if(!h.wb&&!h.ts)return '';
+    const kind=KIND[h.label]||'no';
+    const pair=h.wb?`<div class="pair">${h.wb.map(w=>`<figure><img loading="lazy" src="img/${esc(w.f)}" alt="${esc(w.tag)} high-res"><figcaption>${w.tag==='before'?'Before':'After'} · ${esc(w.date||'date n/a')}${w.res?' · '+esc(w.res)+' m':''}</figcaption></figure>`).join('')}</div>`:'<p class="note">No distinct high-res pair in the archive at this spot.</p>';
+    return `<div class="card" id="hs${k}"><h3>Hotspot ${k+1}${h.label?`<span class="pill ${kind}">${esc(h.label)}</span>`:''}</h3>
+    <p style="font-size:14px;color:var(--mute);margin:0">${esc(h.note||'')} · ${h.lat}, ${h.lon}</p>${pair}
+    <div class="mets"><div><b>${fmt(h.ha,2)} ha</b>cluster</div><div><b>${h.p1} → ${h.p2}</b>built prob.</div><div><b>${h.dVV>0?'+':''}${h.dVV} dB</b>ΔVV</div><div><b>${h.dN}</b>ΔNDVI</div></div>
+    ${h.ts?`<div class="spark">${spark(h.ts)}</div>`:''}</div>`}).join('');
+}
+}
+</script>

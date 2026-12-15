@@ -1,0 +1,7 @@
+627296 Mananthavady {'area': 4814.981046331159, 'built25': 763.2709422251173, 'built26': 803.4016876917881, 'new_conf': 19.284115671070623, 'recent': 189.36961618999348, 'veg_loss': 238.68176941186482} {'elev': 764.9880213664624, 'slope': 10.87342924486841} 8
+0 [(64776, None), (20337, None), (52304, None), (10842, None)]
+1 [(64776, None), (20337, None), (52304, None), (10842, None)]
+2 [(64776, None), (20337, None), (52304, None), (10842, None)]
+3 [(64776, None), (20337, None), (52304, None), (10842, None)]
+4 [(64776, None), (20337, None), (52304, None), (10842, None)]
+done [(0, [('before', None), ('after', None)]), (1, [('before', None), ('after', None)]), (2, [('before', None), ('after', None)]), (3, [('before', None), ('after', None)]), (4, [('before', None), ('after', None)])]

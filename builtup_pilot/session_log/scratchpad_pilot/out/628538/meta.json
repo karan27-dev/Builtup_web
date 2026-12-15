@@ -1,0 +1,35 @@
+{
+ "code": "628538",
+ "props": {
+  "STATE_CODE": "32",
+  "STATE_NAME": "KERALA",
+  "DISTRICT_CODE": "601",
+  "DISTRICT_NAME": "Thiruvananthapuram",
+  "SUB_DISTRICT_CODE": "5692",
+  "SUB_DISTRICT_NAME": "Neyyattinkara",
+  "VILLAGE_CODE": "628538",
+  "VILLAGE_NAME": "Vizhinjam (Part)",
+  "AREA_KM2": 8.627
+ },
+ "bbox": [
+  76.989789,
+  8.358374000000001,
+  77.02605600000001,
+  8.407472
+ ],
+ "px": 1400,
+ "hotspots": [],
+ "stats": {
+  "area": 862.9814403327325,
+  "built25": 270.16955569225786,
+  "built26": 275.7690058105643,
+  "new_conf": 0,
+  "recent": 3.2725276382493913,
+  "veg_loss": 37.66922758491892
+ },
+ "topo": {
+  "elev": 52.75202608796506,
+  "slope": 4.627247313139318
+ },
+ "ts": []
+}

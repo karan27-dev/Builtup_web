@@ -1,0 +1,19 @@
+{
+ "units_plain": 621,
+ "units_done": 621,
+ "patches_builtup": 13480,
+ "patches_clr": 1911,
+ "ha_builtup": 1258.1,
+ "ha_clr": 448.1,
+ "grid_cells": 14976,
+ "grid_builtup": 13191,
+ "grid_clr": 2324,
+ "grid_both": 539,
+ "ntl_matched": 236,
+ "spearman_grid_vs_ntl_score": 0.038,
+ "spearman_grid_vs_ntl_cagr": 0.053,
+ "spearman_gridkm2_vs_ntl_score": 0.033,
+ "threshold": 0.48,
+ "blocks_builtup": 43073,
+ "blocks_clr": 15632
+}

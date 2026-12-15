@@ -1,0 +1,10 @@
+ALL                          n= 2912 real= 888 base_prec=0.30 | t0.30 P=0.48 R=0.79 kept=1459 | t0.40 P=0.57 R=0.58 kept=904 | t0.48 P=0.64 R=0.37 kept=522 | t0.60 P=0.69 R=0.10 kept=133 | t0.70 P=0.88 R=0.02 kept=17
+branch A                     n= 1189 real= 234 base_prec=0.20 | t0.30 P=0.45 R=0.56 kept=293 | t0.40 P=0.54 R=0.38 kept=162 | t0.48 P=0.63 R=0.18 kept=67 | t0.60 P=0.67 R=0.03 kept=9 | t0.70 P=0.00 R=0.00 kept=0
+branch B                     n= 1548 real= 607 base_prec=0.39 | t0.30 P=0.49 R=0.86 kept=1061 | t0.40 P=0.57 R=0.64 kept=686 | t0.48 P=0.63 R=0.45 kept=428 | t0.60 P=0.69 R=0.14 kept=121 | t0.70 P=0.88 R=0.02 kept=17
+branch C                     n=  175 real=  47 base_prec=0.27 | t0.30 P=0.43 R=0.96 kept=105 | t0.40 P=0.61 R=0.72 kept=56 | t0.48 P=0.70 R=0.40 kept=27 | t0.60 P=0.67 R=0.04 kept=3 | t0.70 P=0.00 R=0.00 kept=0
+source coastal81             n= 1721 real= 528 base_prec=0.31 | t0.30 P=0.47 R=0.78 kept=884 | t0.40 P=0.54 R=0.57 kept=562 | t0.48 P=0.61 R=0.37 kept=322 | t0.60 P=0.64 R=0.10 kept=81 | t0.70 P=0.83 R=0.01 kept=6
+source kizhakkambalam_C      n=  108 real=  36 base_prec=0.33 | t0.30 P=0.43 R=0.94 kept=79 | t0.40 P=0.67 R=0.72 kept=39 | t0.48 P=0.70 R=0.39 kept=20 | t0.60 P=1.00 R=0.06 kept=2 | t0.70 P=0.00 R=0.00 kept=0
+source thrissur10v           n=  536 real= 178 base_prec=0.33 | t0.30 P=0.59 R=0.76 kept=232 | t0.40 P=0.67 R=0.55 kept=147 | t0.48 P=0.77 R=0.40 kept=92 | t0.60 P=0.96 R=0.13 kept=25 | t0.70 P=1.00 R=0.04 kept=8
+source thrissur54            n=  338 real=  88 base_prec=0.26 | t0.30 P=0.50 R=0.73 kept=128 | t0.40 P=0.62 R=0.53 kept=76 | t0.48 P=0.74 R=0.32 kept=38 | t0.60 P=0.70 R=0.08 kept=10 | t0.70 P=0.00 R=0.00 kept=0
+source thrissur5v            n=  209 real=  58 base_prec=0.28 | t0.30 P=0.37 R=0.86 kept=136 | t0.40 P=0.47 R=0.66 kept=80 | t0.48 P=0.48 R=0.41 kept=50 | t0.60 P=0.47 R=0.12 kept=15 | t0.70 P=0.67 R=0.03 kept=3
+NEW vs CLR among real positives: accuracy 0.86 (CLR share 0.18)
