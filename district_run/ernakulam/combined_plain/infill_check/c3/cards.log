@@ -1,0 +1,44 @@
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+Kuzhuppilly 1
+Manjapra 1
+Pallippuram 1
+Thuravoor 3
+town 627956 2
+town 627957 1
+town 627958 1
+town 627971 1
+town 627972 1
+town 627973 1
+town 627975 1
+town 627976 2
+town 627977 1
+town 627979 9
+town 627980 1
+town 627983 1
+town 627984 1
+town 627985 2
+town 627987 2
+town 627988 2
+town 627989 2
+town 627990 2
+town 627991 1
+town 627992 1
+town 627999 2
+town 628001 1
+town 628007 3
+town 628008 1
+town 628009 1
+town 628012 1
+town 628015 2
+town 628017 2
+town 803284 2
+town 803285 2
+town 803286 3
+town 803287 2
+town 803289 4
+town 803290 3
+wayback 2026 month Counter({'2026-02': 25, '2025-12': 25, '2026-01': 18, '2026-04': 2})
+wayback 2025 month Counter({'2025-02': 65, '2025-04': 3, '2025-03': 2})

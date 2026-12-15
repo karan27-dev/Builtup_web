@@ -1,0 +1,3 @@
+{'village_code': 628157, 'village': 'Onamthuruth', 'patches': 28, 's1_base_lt_030': 72925, 's2_rise': 1205, 's3_feb': 641, 's4_persist': 629, 's5_trees_fall': 626, 's6_patch_ge4': 619, 'drift_1': -0.014, 'drift_2': -0.006, 'drift_3': 0.01, 'drift_all': -0.002, 'drift_tree': 0.018}
+{'village_code': 627196, 'village': 'Pattuvam', 'patches': 37, 's1_base_lt_030': 126410, 's2_rise': 1736, 's3_feb': 1651, 's4_persist': 1274, 's5_trees_fall': 1139, 's6_patch_ge4': 1121, 'drift_1': -0.002, 'drift_2': -0.002, 'drift_3': -0.002, 'drift_all': -0.002, 'drift_tree': -0.002}
+Branch A patches: 65

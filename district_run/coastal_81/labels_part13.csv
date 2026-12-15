@@ -1,0 +1,161 @@
+id,label,note
+INF-628254-012,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-016,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-019,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-021,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-023,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-024,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-025,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-028,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-029,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-032,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-038,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-039,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-043,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-045,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-050,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-053,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-058,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-061,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-064,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-065,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-070,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-072,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-074,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-075,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-078,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-079,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-080,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-085,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-086,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-087,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-090,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-091,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-094,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-096,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-097,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-098,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-100,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-102,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-104,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-105,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-107,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-110,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-111,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-114,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-115,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-117,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-118,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-123,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-124,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-125,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-127,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-131,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-135,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-136,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-140,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-141,NOIMG,no 2026 image; after equals 2025 before
+INF-628254-142,NOIMG,no 2026 image; after equals 2025 before
+INF-628509-008,NEW,new white building on plot
+INF-628509-009,NEW,new white building where trees were
+INF-628509-010,NEW,new white roof
+INF-628509-013,RENO,same footprint roof changed
+INF-628509-014,NEW,new buildings on vacant plot
+INF-628509-016,RENO,existing structure roof changed white
+INF-628509-017,RENO,existing building terrace changed
+INF-628509-018,NEW,new white roof among trees
+INF-628509-023,NEW,new white building
+INF-628509-024,RENO,grey roof to white same footprint
+INF-628509-031,NEW,new white building on plot
+INF-628509-034,RENO,grey roof to white same footprint
+INF-628509-036,NEW,new white building among trees
+INF-628509-037,RENO,existing white building
+INF-628509-041,RENO,grey roof to white same footprint
+INF-628509-042,NEW,new white building beside existing
+INF-628509-045,RENO,grey roof to white
+INF-628509-049,NEW,new white building
+INF-628509-050,NEW,new white roof among trees
+INF-628509-051,NEW,new building on dark plot
+INF-628509-053,RENO,grey roof to white same footprint
+INF-628509-058,NEW,new white building on plot
+INF-628509-059,RENO,existing roof plus extension
+INF-628509-060,NEW,new white roof
+INF-628509-062,NEW,new white building
+INF-628509-065,RENO,existing roof changed
+INF-628509-066,CLR,plot cleared to bare soil
+INF-628509-067,RENO,existing structures roof changed
+INF-628509-072,NEW,new roof among trees
+INF-628509-080,RENO,existing structure roof changed
+INF-628509-084,CLR,large plot cleared and levelled
+INF-628509-085,RENO,existing house roof changed
+INF-628509-092,NEW,two new white buildings
+INF-628509-097,NEW,new building
+INF-628509-098,NEW,new white building
+INF-628509-099,NEW,new white building
+INF-628509-106,CLR,plot cleared bare soil
+INF-628509-109,NEW,new white building
+INF-628509-111,NEW,new roof among trees
+INF-628509-112,NEW,plot cleared with new building
+INF-628509-113,NEW,new white building
+INF-628509-114,NEW,new white roof
+INF-628509-115,NEW,new white building
+INF-628509-116,NEW,new white roof among trees
+INF-628509-117,NEW,new roof among trees
+INF-628509-118,NEW,new white building
+INF-628509-121,RENO,existing houses extension
+INF-628509-122,NEW,new white roof
+INF-628509-123,NEW,new roof
+INF-628509-125,CLR,plot cleared partial structure
+INF-628509-126,RENO,existing white building
+INF-628509-129,NEW,new white building among trees
+INF-628509-136,RENO,existing roof changed
+INF-628509-139,RENO,existing grey roof to white
+INF-628509-141,NEW,new white building
+INF-628509-142,NEW,new white building
+INF-628509-147,NEW,new building among trees
+INF-628509-149,RENO,existing structures roof changed
+INF-628509-151,NEW,new white roof
+INF-628509-152,RENO,existing roof changed
+INF-628509-155,RENO,existing structure same footprint
+INF-628509-158,NEW,new white roof
+INF-628509-162,RENO,existing building roof changed
+INF-628509-167,NEW,new white building
+INF-628509-170,NC,sand and trees unchanged
+INF-628509-174,VEG,grass to bare patch
+INF-628509-179,NEW,new white buildings
+INF-628509-180,RENO,existing structure roof changed
+INF-628509-192,NEW,new white building
+INF-628509-193,NEW,new white building
+INF-628509-197,NEW,new roof among trees
+INF-628509-202,NC,no clear change
+INF-628509-203,RENO,grey roofs to white same footprint
+INF-628509-205,NEW,new white roof
+INF-628509-211,NEW,new grey roof building
+INF-628509-213,NC,beach sand and trees
+INF-628509-225,NEW,new roof among trees
+INF-628509-228,NC,same small structure
+INF-628509-229,NC,no clear building change
+INF-628509-230,CLR,small structure under construction
+INF-628509-243,RENO,existing grey roof to white
+INF-628509-244,CLR,square clearing in greenery
+INF-628509-246,NEW,new white roof
+INF-628509-249,VEG,trees removed sand ground
+INF-628509-251,NEW,new roof
+INF-628509-261,NEW,building built on excavated site
+INF-628509-264,NEW,new roof
+INF-628509-270,NEW,new small roof
+INF-628509-273,CLR,strip of land cleared
+INF-628509-276,NEW,new roof among trees
+INF-628509-278,NEW,new white building
+INF-628509-293,RENO,grey roof to white
+INF-628509-295,RENO,existing roof changed white
+INF-628509-301,NEW,new white roof
+INF-628509-304,NEW,new small white roof
+INF-628509-311,NC,existing roofs unchanged
+INF-628509-313,NC,mostly trees no clear building
+INF-628509-314,NEW,new grey structure
+INF-628509-321,NEW,new building among trees
+INF-628509-323,RENO,existing white building
+INF-628509-326,NC,existing roofs unchanged
+INF-628509-329,NC,no clear change
+INF-627066-003,NOIMG,after same date as before 2025

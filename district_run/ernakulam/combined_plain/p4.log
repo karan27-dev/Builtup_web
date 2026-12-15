@@ -1,0 +1,24 @@
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+open buildings 0 / 3633
+open buildings 200 / 3633
+open buildings 400 / 3633
+open buildings 600 / 3633
+open buildings 800 / 3633
+open buildings 1000 / 3633
+open buildings 1200 / 3633
+open buildings 1400 / 3633
+open buildings 1600 / 3633
+open buildings 1800 / 3633
+open buildings 2000 / 3633
+open buildings 2200 / 3633
+open buildings 2400 / 3633
+open buildings 2600 / 3633
+open buildings 2800 / 3633
+open buildings 3000 / 3633
+open buildings 3200 / 3633
+open buildings 3400 / 3633
+open buildings 3600 / 3633
+existing-building flags: 1356 of 3633

@@ -1,0 +1,151 @@
+k,site_id,village,lon,lat,area_m2,agreeing,radar_check,ndvi_check,dw_check,before,after,label,label_text
+0,00000000000000002078,Thirumarady,76.559261,9.919184,803,bsi ndbi,False,,,2023-12-22,2025-04-07,OLD,cannot judge: Wayback after-image older than Dec 2025
+1,00000000000000001b90,Vengoor West,76.529347,10.145187,1406,p ndvi bsi ndbi,False,False,False,2023-12-22,2025-12-28,VEG,"crop, plantation or wetland vegetation change"
+2,00000000000000002d55,Pothanikkad,76.658757,10.029477,502,ndvi bsi ndbi,False,True,,2024-02-01,2025-06-06,OLD,cannot judge: Wayback after-image older than Dec 2025
+3,00000000000000002e8a,(town),76.673417,10.069274,1205,p vv,False,True,False,2024-02-01,2025-06-06,CLR,land cleared / site preparation
+4,00000000000000000b32,Karukutty,76.40007,10.273888,2912,p bsi ndbi,False,,False,2024-02-17,2026-04-06,VEG,"crop, plantation or wetland vegetation change"
+5,000000000000000029d4,Pindimana,76.630381,10.103233,1104,p ndvi bsi,False,True,False,2022-10-28,2026-04-10,VEG,"crop, plantation or wetland vegetation change"
+6,000000000000000016b1,Kodanad,76.492294,10.161127,904,ndvi bsi ndbi,False,False,,2023-12-22,2025-04-07,OLD,cannot judge: Wayback after-image older than Dec 2025
+7,000000000000000018cd,Valakam,76.508863,9.977624,402,bsi ndbi,False,False,,2023-12-22,2025-10-03,NC,no visible change
+8,00000000000000001c91,Valakam,76.535526,9.984723,1004,ndvi bsi ndbi,False,False,,2023-12-22,2025-10-03,NC,no visible change
+9,000000000000000017d7,Piravom,76.500629,9.851295,402,bsi ndbi,False,,,2023-12-22,2025-10-03,WAT,water
+10,00000000000000000591,(town),76.345045,9.963725,1205,p ndvi bsi ndbi,False,True,True,2024-02-04,2025-12-26,CLR,land cleared / site preparation
+11,00000000000000000731,(town),76.36464,10.115658,502,bsi ndbi,False,,,2024-02-17,2025-12-26,VEG,"crop, plantation or wetland vegetation change"
+12,00000000000000000e22,(town),76.418992,9.971267,803,ndvi bsi ndbi,False,True,,2024-02-17,2025-12-26,CLR,land cleared / site preparation
+13,0000000000000000080f,(town),76.37186,10.131296,1105,ndvi bsi ndbi,False,,,2024-02-17,2025-12-26,VEG,"crop, plantation or wetland vegetation change"
+14,000000000000000010b6,Ayyampuzha,76.438668,10.289402,703,p vv,False,,False,2024-02-17,2025-02-07,OLD,cannot judge: Wayback after-image older than Dec 2025
+15,000000000000000006e1,Thrikkakara North (Part),76.361699,10.035019,502,bsi ndbi,False,,,2024-02-17,2025-12-26,VEG,"crop, plantation or wetland vegetation change"
+16,00000000000000001fe4,Marady (Part),76.556395,9.935399,1707,bsi ndbi,False,,,2023-12-22,2025-04-07,OLD,cannot judge: Wayback after-image older than Dec 2025
+17,00000000000000000387,(town),76.294947,9.972091,502,bsi ndbi,False,True,,2024-02-04,2026-01-28,NC,no visible change
+18,000000000000000007d6,(town),76.370276,10.152802,402,p ndvi bsi,False,True,False,2024-02-17,2025-12-26,CLR,land cleared / site preparation
+19,00000000000000000906,Karukutty,76.381895,10.245452,703,p bsi,False,,False,2024-02-17,2025-12-26,NC,no visible change
+20,0000000000000000153a,Maneed,76.478492,9.904723,1105,bsi ndbi,False,,,2024-02-17,2025-10-03,VEG,"crop, plantation or wetland vegetation change"
+21,00000000000000001954,Ayyampuzha,76.514897,10.282101,402,ndvi bsi,True,False,,2023-12-22,2025-12-28,VEG,"crop, plantation or wetland vegetation change"
+22,00000000000000002584,Ayyampuzha,76.598252,10.275754,2109,ndvi bsi ndbi,False,False,,2023-12-15,2023-12-15,OLD,cannot judge: Wayback after-image older than Dec 2025
+23,00000000000000000ac8,(town),76.395261,9.925561,502,bsi ndbi,False,False,,2024-02-17,2025-12-26,NC,no visible change
+24,00000000000000002bf0,Varappetty,76.646548,10.047608,502,ndvi bsi ndbi,False,True,,2024-02-01,2025-06-06,OLD,cannot judge: Wayback after-image older than Dec 2025
+25,00000000000000000924,(town),76.382654,10.142683,1808,ndvi bsi ndbi,False,,,2024-02-17,2025-12-26,VEG,"crop, plantation or wetland vegetation change"
+26,0000000000000000146a,Malayattoor,76.471415,10.224629,1908,ndvi bsi ndbi,False,False,,2024-02-17,2026-04-06,VEG,"crop, plantation or wetland vegetation change"
+27,00000000000000002926,Varappetty,76.625049,10.034578,602,ndvi bsi ndbi,False,True,,2022-10-28,2026-04-10,BLD,new building visible
+28,00000000000000002a49,(town),76.63349,10.083744,904,ndvi bsi ndbi,False,True,,2022-10-28,2026-04-10,BLD,new building visible
+29,00000000000000001c1d,Onakkoor,76.532295,9.915576,703,ndvi bsi,False,False,,2023-12-22,2025-10-03,VEG,"crop, plantation or wetland vegetation change"
+30,00000000000000000456,(town),76.319086,10.133464,402,bsi ndbi,False,,,2024-01-02,2026-01-28,NC,no visible change
+31,00000000000000001736,Ayyampuzha,76.497101,10.289571,703,bsi ndbi,False,,,2023-12-22,2025-04-07,OLD,cannot judge: Wayback after-image older than Dec 2025
+32,0000000000000000134b,Malayattoor,76.460884,10.258051,2008,ndvi bsi ndbi,False,False,,2024-02-17,2026-04-06,VEG,"crop, plantation or wetland vegetation change"
+33,00000000000000001fd4,Elanji,76.555446,9.806855,1004,ndvi bsi ndbi,False,False,,2024-01-21,2025-04-07,OLD,cannot judge: Wayback after-image older than Dec 2025
+34,00000000000000002686,Arakuzha,76.605198,9.943726,502,ndvi bsi,False,True,,2023-12-22,2026-04-10,NC,no visible change
+35,0000000000000000326b,Kedavoor,76.729004,9.995166,703,bsi ndbi,False,True,,2023-02-17,2025-10-12,NC,no visible change
+36,00000000000000000a89,(town),76.393328,9.99295,402,p vv,False,,False,2024-02-17,2025-12-26,VEG,"crop, plantation or wetland vegetation change"
+37,000000000000000013be,Piravom,76.463459,9.877902,603,p ndvi bsi ndbi,False,,False,2024-02-17,2025-10-03,VEG,"crop, plantation or wetland vegetation change"
+38,0000000000000000004e,Kuzhuppilly,76.201747,10.108039,1004,ndvi bsi ndbi,False,,,2024-02-23,2026-04-30,NC,no visible change
+39,00000000000000002192,Thirumarady,76.565975,9.885857,1908,ndvi bsi ndbi,False,False,,2023-12-22,2025-04-07,OLD,cannot judge: Wayback after-image older than Dec 2025
+40,000000000000000033c0,Kuttampuzha,76.777795,10.155435,1606,bsi ndbi,False,False,,2022-02-26,2022-02-26,OLD,cannot judge: Wayback after-image older than Dec 2025
+41,000000000000000035fc,Kuttampuzha,76.934125,10.197661,1104,ndvi bsi ndbi,False,False,,2023-12-06,2024-12-31,OLD,cannot judge: Wayback after-image older than Dec 2025
+42,000000000000000012f8,(town),76.458173,10.173631,1105,ndvi bsi ndbi,False,True,,2024-02-17,2025-02-07,OLD,cannot judge: Wayback after-image older than Dec 2025
+43,00000000000000001db8,Vengoor,76.543423,10.130966,602,ndvi bsi ndbi,False,True,,2023-12-22,2025-12-28,NC,no visible change
+44,00000000000000001a99,Vengoor West,76.523807,10.148642,803,ndvi bsi ndbi,False,True,,2023-12-22,2025-12-28,NC,no visible change
+45,000000000000000024f1,Mulavoor,76.592598,10.027651,602,ndvi bsi ndbi,False,True,,2023-12-22,2026-04-10,NC,no visible change
+46,00000000000000002b5a,Varappetty,76.642004,10.027325,502,ndvi bsi ndbi,False,False,,2022-10-28,2025-06-06,OLD,cannot judge: Wayback after-image older than Dec 2025
+47,000000000000000001cf,(town),76.254989,10.199635,402,ndvi bsi ndbi,False,False,,2024-01-02,2026-01-28,NC,no visible change
+48,000000000000000025e1,Koothattukulam,76.599727,9.870812,402,ndvi bsi ndbi,False,False,,2023-12-22,2025-02-26,OLD,cannot judge: Wayback after-image older than Dec 2025
+49,00000000000000001ee0,Kombanad,76.55069,10.149387,5121,ndvi bsi ndbi,False,True,,2023-12-22,2025-12-28,NC,no visible change
+50,00000000000000000874,Karukutty,76.376251,10.217126,803,ndvi bsi ndbi,False,,,2024-02-17,2025-12-26,NC,no visible change
+51,000000000000000001b0,(town),76.251845,10.13808,804,ndvi bsi ndbi,False,True,,2023-01-30,2026-01-28,CLR,land cleared / site preparation
+52,00000000000000001757,Piravom,76.496274,9.868838,402,ndvi bsi ndbi,False,False,,2023-12-22,2025-10-03,NC,no visible change
+53,00000000000000003397,Kedavoor,76.769386,10.002327,703,bsi ndbi,False,,,2023-02-17,2025-04-17,OLD,cannot judge: Wayback after-image older than Dec 2025
+54,000000000000000023b1,(town),76.582213,10.06079,502,bsi ndbi,False,,,2023-12-22,2026-04-10,NC,no visible change
+55,0000000000000000356f,Kuttampuzha,76.854133,10.18571,402,ndvi bsi ndbi,False,False,,2023-12-06,2023-12-06,OLD,cannot judge: Wayback after-image older than Dec 2025
+56,00000000000000000bd3,(town),76.403756,9.853996,703,bsi ndbi,False,True,,2024-02-17,2025-12-26,VEG,"crop, plantation or wetland vegetation change"
+57,00000000000000001d85,Kombanad,76.542528,10.170633,703,p ndvi bsi ndbi,False,False,False,2023-12-22,2025-12-28,NC,no visible change
+58,0000000000000000191c,Rayamangalam,76.511891,10.081316,2611,ndvi bsi ndbi,False,True,,2023-12-22,2025-12-28,VEG,"crop, plantation or wetland vegetation change"
+59,000000000000000015d2,Piravom,76.484284,9.854135,402,ndvi bsi ndbi,False,False,,2023-12-22,2025-10-03,VEG,"crop, plantation or wetland vegetation change"
+60,000000000000000013d8,Edakkattuvayal,76.46475,9.872985,402,ndvi bsi ndbi,False,True,,2024-02-17,2025-10-03,NC,no visible change
+61,00000000000000001e1b,Valakam,76.545261,9.973154,703,ndvi bsi ndbi,False,True,,2023-12-22,2025-04-07,OLD,cannot judge: Wayback after-image older than Dec 2025
+62,000000000000000035e6,Kuttampuzha,76.92008,10.232184,502,ndvi bsi ndbi,False,,,2023-12-06,2024-12-31,OLD,cannot judge: Wayback after-image older than Dec 2025
+63,00000000000000002755,Palakkuzha,76.61093,9.868267,602,ndvi bsi ndbi,False,False,,2024-01-21,2025-02-26,OLD,cannot judge: Wayback after-image older than Dec 2025
+64,00000000000000001ea3,Thirumarady,76.548523,9.904737,1305,ndvi bsi ndbi,False,True,,2023-12-22,2025-04-07,OLD,cannot judge: Wayback after-image older than Dec 2025
+65,000000000000000025e0,Koothattukulam,76.599714,9.84795,6326,ndvi bsi ndbi,False,True,,2023-12-22,2025-02-26,OLD,cannot judge: Wayback after-image older than Dec 2025
+66,00000000000000000834,(town),76.373909,10.150439,803,ndvi bsi ndbi,False,False,,2024-02-17,2025-12-26,WAT,water
+67,00000000000000002152,Marady (Part),76.565029,9.928018,402,ndvi bsi ndbi,False,True,,2023-12-22,2025-04-07,OLD,cannot judge: Wayback after-image older than Dec 2025
+68,00000000000000002f9a,Pothanikkad,76.687556,10.011832,4317,ndvi bsi ndbi,False,True,,2024-02-01,2025-02-26,OLD,cannot judge: Wayback after-image older than Dec 2025
+69,000000000000000021b3,Mulavoor,76.567863,10.036641,402,ndvi bsi ndbi,False,False,,2023-12-22,2025-12-28,NC,no visible change
+70,0000000000000000145c,Maneed,76.469687,9.934476,703,ndvi bsi ndbi,False,True,,2024-02-17,2025-10-03,NC,no visible change
+71,000000000000000021f8,Thirumarady,76.569351,9.9039,502,bsi ndbi,False,False,,2023-12-22,2023-12-22,OLD,cannot judge: Wayback after-image older than Dec 2025
+72,000000000000000033e4,Neriamangalam,76.786499,10.048331,402,ndvi bsi ndbi,False,,,2022-02-26,2022-02-26,OLD,cannot judge: Wayback after-image older than Dec 2025
+73,00000000000000001ef5,Asamannoor,76.551095,10.114617,803,ndvi bsi ndbi,False,,,2023-12-22,2025-12-28,VEG,"crop, plantation or wetland vegetation change"
+74,00000000000000001dbc,Thirumarady,76.542403,9.890425,5021,ndvi bsi ndbi,False,False,,2023-12-22,2025-04-07,OLD,cannot judge: Wayback after-image older than Dec 2025
+75,000000000000000011e1,(town),76.447603,10.085229,1607,p ndvi bsi ndbi,False,True,True,2024-02-17,2025-02-07,OLD,cannot judge: Wayback after-image older than Dec 2025
+76,00000000000000002534,Mulavoor,76.594851,10.00976,602,bsi ndbi,False,True,,2023-12-22,2026-04-10,CLR,land cleared / site preparation
+77,00000000000000002809,Varappetty,76.617423,10.039024,402,ndvi bsi ndbi,False,True,,2022-10-28,2026-04-10,BLD,new building visible
+78,000000000000000022fa,Marady (Part),76.576234,9.928083,803,ndvi bsi ndbi,False,False,,2023-12-22,2025-02-26,OLD,cannot judge: Wayback after-image older than Dec 2025
+79,00000000000000000e5e,Thiruvaniyoor,76.420396,9.947778,502,ndvi bsi ndbi,False,True,,2024-02-17,2025-12-26,NC,no visible change
+80,000000000000000013ae,(town),76.464078,10.191498,402,ndvi bsi,False,True,,2024-02-17,2025-02-07,OLD,cannot judge: Wayback after-image older than Dec 2025
+81,00000000000000002916,Varappetty,76.624336,10.016675,2109,ndvi bsi ndbi,False,False,,2024-01-21,2026-04-10,UNC,unclear (possible new roof at edge)
+82,00000000000000001ea1,Ayyampuzha,76.549822,10.249329,602,ndvi bsi ndbi,False,,,2023-12-22,2025-12-28,VEG,"crop, plantation or wetland vegetation change"
+83,000000000000000023e1,(town),76.583548,10.06171,1004,ndvi bsi ndbi,False,True,,2023-12-22,2026-04-10,UNC,unclear (possible new roof at edge)
+84,00000000000000000fbb,Pattimattom,76.429885,10.028902,2209,bsi ndbi,False,True,,2024-02-17,2025-02-07,OLD,cannot judge: Wayback after-image older than Dec 2025
+85,00000000000000001b3a,Vengoor West,76.52832,10.135202,5523,ndvi bsi ndbi,False,,,2023-12-22,2025-12-28,VEG,"crop, plantation or wetland vegetation change"
+86,00000000000000001dec,Marady (Part),76.54432,9.948366,2912,ndvi bsi ndbi,False,True,,2023-12-22,2025-04-07,OLD,cannot judge: Wayback after-image older than Dec 2025
+87,0000000000000000296c,Muvattupuzha (Part),76.626729,9.947662,602,ndvi bsi ndbi,False,,,2024-01-21,2026-04-10,NC,no visible change
+88,00000000000000002207,Mulavoor,76.570314,10.024647,502,bsi ndbi,False,False,,2023-12-22,2025-12-28,CLR,land cleared / site preparation
+89,00000000000000001445,Pattimattom,76.469307,10.039487,402,vv ratio ndvi,False,False,,2024-02-17,2025-02-07,OLD,cannot judge: Wayback after-image older than Dec 2025
+90,0000000000000000009e,(town),76.217838,10.02976,1004,ndvi bsi ndbi,False,,,2024-02-23,2026-04-30,NC,no visible change
+91,00000000000000000911,Karukutty,76.382269,10.23442,502,bsi ndbi,False,,,2024-02-17,2025-12-26,VEG,"crop, plantation or wetland vegetation change"
+92,00000000000000001588,(town),76.482966,10.163631,5925,p ndvi bsi ndbi,False,False,False,2023-12-22,2025-04-07,OLD,cannot judge: Wayback after-image older than Dec 2025
+93,0000000000000000078d,(town),76.36703,9.996694,1004,bsi ndbi,False,,,2024-02-17,2025-12-26,VEG,"crop, plantation or wetland vegetation change"
+94,00000000000000001346,Aikaranad South,76.459872,9.976967,1105,ndvi bsi ndbi,False,False,,2024-02-17,2025-10-03,VEG,"crop, plantation or wetland vegetation change"
+95,00000000000000003144,Kedavoor,76.707206,9.9995,402,vv ratio ndvi bsi,True,False,,2024-01-21,2025-10-12,CLR,land cleared / site preparation
+96,00000000000000002ae9,Muvattupuzha (Part),76.637631,9.955187,2611,ndvi bsi ndbi,False,False,,2024-01-21,2026-04-10,CLR,land cleared / site preparation
+97,0000000000000000051f,(town),76.336932,10.112762,1507,ndvi bsi ndbi,False,True,,2024-01-02,2025-12-26,CLR,land cleared / site preparation
+98,000000000000000034b4,Neriamangalam,76.825984,10.029299,703,ndvi bsi ndbi,False,,,2022-02-26,2022-02-26,OLD,cannot judge: Wayback after-image older than Dec 2025
+99,0000000000000000294f,Enanalloor,76.625766,9.998629,1105,ndvi bsi ndbi,False,False,,2024-01-21,2026-04-10,CLR,land cleared / site preparation
+100,0000000000000000237c,Thrikkariyoor (Part),76.580992,10.101886,6728,ndvi bsi ndbi,False,False,,2023-12-22,2026-04-10,BLD,new building visible
+101,00000000000000000941,(town),76.384303,10.167753,402,bsi ndbi,False,False,,2024-02-17,2025-12-26,NC,no visible change
+102,00000000000000000b23,Kizhakkambalam,76.398904,10.040922,402,bsi ndbi,False,,,2024-02-17,2025-12-26,VEG,"crop, plantation or wetland vegetation change"
+103,00000000000000002176,Arakuzha,76.565611,9.921218,1908,ndvi bsi ndbi,False,False,,2023-12-22,2025-04-07,OLD,cannot judge: Wayback after-image older than Dec 2025
+104,00000000000000001b41,Onakkoor,76.526845,9.92205,603,ndvi bsi ndbi,False,,,2023-12-22,2025-10-03,NC,no visible change
+105,00000000000000001947,Ayyampuzha,76.514286,10.225736,502,bsi ndbi,False,,,2023-12-22,2025-12-28,VEG,"crop, plantation or wetland vegetation change"
+106,00000000000000001ed2,Valakam,76.549723,9.977353,1607,p ndvi bsi ndbi,False,True,False,2023-12-22,2025-04-07,OLD,cannot judge: Wayback after-image older than Dec 2025
+107,00000000000000001f3e,Koothattukulam,76.551324,9.864174,6828,ndvi bsi ndbi,False,False,,2023-12-22,2025-04-07,OLD,cannot judge: Wayback after-image older than Dec 2025
+108,00000000000000000d56,(town),76.413952,10.000893,10545,p ndvi bsi ndbi,False,True,False,2024-02-17,2025-12-26,CLR,land cleared / site preparation
+109,00000000000000001949,Valakam,76.513309,9.977946,703,bsi ndbi,False,True,,2023-12-22,2025-10-03,NC,no visible change
+110,000000000000000021dc,(town),76.568658,9.980602,1607,ndvi bsi ndbi,False,False,,2023-12-22,2026-01-03,NC,no visible change
+111,00000000000000003553,Kuttampuzha,76.849948,10.174595,703,ndvi bsi ndbi,False,False,,2023-12-06,2023-12-06,OLD,cannot judge: Wayback after-image older than Dec 2025
+112,00000000000000001443,Aikaranad South,76.468738,9.959033,402,ndvi bsi,False,True,,2024-02-17,2025-10-03,CLR,land cleared / site preparation
+113,0000000000000000073e,(town),76.365355,10.122501,1004,ndvi bsi ndbi,False,False,,2024-02-17,2025-12-26,CLR,land cleared / site preparation
+114,00000000000000002601,Kottappady,76.601962,10.114183,402,ndvi bsi ndbi,False,False,,2023-12-22,2025-06-06,OLD,cannot judge: Wayback after-image older than Dec 2025
+115,00000000000000001a71,Vengoor West,76.522787,10.137785,703,ndvi bsi,False,False,,2023-12-22,2025-12-28,NC,no visible change
+116,0000000000000000157f,(town),76.481808,10.075987,502,ndvi bsi ndbi,False,False,,2024-02-17,2025-04-07,OLD,cannot judge: Wayback after-image older than Dec 2025
+117,00000000000000002f4a,Kuttamangalam,76.68378,10.050227,1807,p vv,False,False,True,2024-02-01,2025-06-06,OLD,cannot judge: Wayback after-image older than Dec 2025
+118,00000000000000000d1e,Keecherry,76.411705,9.834669,603,ndvi bsi ndbi,False,True,,2024-02-17,2026-04-06,CLR,land cleared / site preparation
+119,0000000000000000065f,(town),76.356412,10.024,1406,ndvi bsi ndbi,False,True,,2024-02-17,2025-12-26,NC,no visible change
+120,00000000000000001e3f,Onakkoor,76.546301,9.9298,703,ndvi bsi ndbi,False,False,,2023-12-22,2025-04-07,OLD,cannot judge: Wayback after-image older than Dec 2025
+121,000000000000000013fb,Malayattoor,76.466921,10.214524,1908,ndvi bsi ndbi,False,,,2024-02-17,2026-04-06,CLR,land cleared / site preparation
+122,000000000000000035e3,Kuttampuzha,76.919246,10.19108,602,ndvi bsi ndbi,False,,,2023-12-06,2024-12-31,OLD,cannot judge: Wayback after-image older than Dec 2025
+123,0000000000000000339d,Kuttampuzha,76.772296,10.115269,904,ndvi bsi ndbi,False,,,2022-02-26,2022-02-26,OLD,cannot judge: Wayback after-image older than Dec 2025
+124,0000000000000000262b,(town),76.602518,9.976937,904,ndvi bsi ndbi,False,,,2023-12-22,2026-04-10,CLR,land cleared / site preparation
+125,00000000000000000280,(town),76.272747,10.166174,1205,ndvi bsi ndbi,False,True,,2024-01-02,2026-01-28,VEG,"crop, plantation or wetland vegetation change"
+126,0000000000000000046c,(town),76.321307,10.118612,502,ndvi bsi,False,True,,2024-01-02,2026-01-28,VEG,"crop, plantation or wetland vegetation change"
+127,00000000000000002d3d,Manjalloor,76.65759,9.946559,402,bsi ndbi,False,,,2024-01-21,2025-02-26,OLD,cannot judge: Wayback after-image older than Dec 2025
+128,0000000000000000067f,(town),76.357976,10.002487,803,ndvi bsi ndbi,False,False,,2024-02-17,2025-12-26,CLR,land cleared / site preparation
+129,0000000000000000274b,Kottappady,76.611889,10.12676,402,ndvi bsi ndbi,False,True,,2022-10-28,2025-06-06,OLD,cannot judge: Wayback after-image older than Dec 2025
+130,00000000000000000aa4,(town),76.394295,10.021153,3214,ndvi bsi ndbi,False,True,,2024-02-17,2025-12-26,VEG,"crop, plantation or wetland vegetation change"
+131,00000000000000000fad,(town),76.430267,10.188121,703,bsi ndbi,False,True,,2024-02-17,2025-02-07,OLD,cannot judge: Wayback after-image older than Dec 2025
+132,000000000000000015d9,Kodanad,76.48541,10.164631,3013,p ndvi bsi ndbi,False,True,True,2023-12-22,2025-04-07,OLD,cannot judge: Wayback after-image older than Dec 2025
+133,0000000000000000041c,Parakkadavu,76.314177,10.191473,803,bsi ndbi,False,,,2024-01-02,2026-01-28,NC,no visible change
+134,00000000000000001ebf,Asamannoor,76.549881,10.107599,703,bsi ndbi,False,,,2023-12-22,2025-12-28,VEG,"crop, plantation or wetland vegetation change"
+135,000000000000000014b8,Maneed,76.473933,9.929335,402,bsi ndbi,False,,,2024-02-17,2025-10-03,VEG,"crop, plantation or wetland vegetation change"
+136,000000000000000004bb,(town),76.328785,10.156494,703,p ndvi bsi,False,True,True,2024-01-02,2026-01-28,CLR,land cleared / site preparation
+137,0000000000000000109f,Thiruvaniyoor,76.436282,9.943364,703,ratio ndvi bsi,False,False,,2024-02-17,2025-03-20,OLD,cannot judge: Wayback after-image older than Dec 2025
+138,00000000000000000c27,(town),76.407073,10.117154,402,bsi ndbi,False,False,,2024-02-17,2025-12-26,NC,no visible change
+139,00000000000000000949,(town),76.384096,10.021949,803,ndvi bsi ndbi,False,False,,2024-02-17,2025-12-26,VEG,"crop, plantation or wetland vegetation change"
+140,000000000000000026b3,Koothattukulam,76.60576,9.858,5322,ndvi bsi ndbi,False,False,,2024-01-21,2025-02-26,OLD,cannot judge: Wayback after-image older than Dec 2025
+141,00000000000000001d7a,Valakam,76.541624,9.991835,502,ndvi bsi ndbi,False,False,,2023-12-22,2025-04-07,OLD,cannot judge: Wayback after-image older than Dec 2025
+142,000000000000000031aa,Pothanikkad,76.714158,10.029869,602,ndvi bsi ndbi,False,True,,2022-02-23,2025-10-23,NC,no visible change
+143,00000000000000002ac9,Varappetty,76.637193,10.007211,1707,p ndvi,False,False,False,2024-01-21,2026-04-10,VEG,"crop, plantation or wetland vegetation change"
+144,00000000000000000eae,Thuravoor,76.423206,10.187644,703,bsi ndbi,False,False,,2024-02-17,2025-02-07,OLD,cannot judge: Wayback after-image older than Dec 2025
+145,00000000000000001504,(town),76.477212,10.169829,402,ndvi bsi ndbi,False,,,2024-02-17,2025-02-07,OLD,cannot judge: Wayback after-image older than Dec 2025
+146,00000000000000000f50,(town),76.426541,9.998291,502,ndvi bsi ndbi,False,False,,2024-02-17,2025-02-07,OLD,cannot judge: Wayback after-image older than Dec 2025
+147,00000000000000000a0a,Karukutty,76.391177,10.258454,603,bsi ndbi,False,,,2024-02-17,2025-12-26,NC,no visible change
+148,00000000000000002faf,Keerampara,76.689075,10.110454,904,bsi ndbi,False,,,2024-02-01,2025-06-06,OLD,cannot judge: Wayback after-image older than Dec 2025
+149,00000000000000000dfd,(town),76.41831,10.015745,402,ndvi bsi ndbi,False,False,,2024-02-17,2025-12-26,BLD,new building visible

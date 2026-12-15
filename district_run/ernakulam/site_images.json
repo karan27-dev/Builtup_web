@@ -1,0 +1,1677 @@
+[
+ {
+  "site_id": "000000000000000003d1",
+  "s2_before": {
+   "file": "sites/000000000000000003d1_s2_before.jpg",
+   "date": "2024-12-16"
+  },
+  "s2_after": {
+   "file": "sites/000000000000000003d1_s2_after.jpg",
+   "date": "2026-11-28"
+  },
+  "wb_before": {
+   "file": "sites/000000000000000003d1_wb_before.jpg",
+   "date": "2024-02-04",
+   "res": 0.31,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/000000000000000003d1_wb_after.jpg",
+   "date": "2026-01-28",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": true,
+  "wb_note": "high-res after image is newer than the detected change month"
+ },
+ {
+  "site_id": "00000000000000001c3b",
+  "s2_before": {
+   "file": "sites/00000000000000001c3b_s2_before.jpg",
+   "date": "2025-01-12"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000001c3b_s2_after.jpg",
+   "date": "2026-11-28"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000001c3b_wb_before.jpg",
+   "date": "2023-12-22",
+   "res": 0.31,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000001c3b_wb_after.jpg",
+   "date": "2025-12-28",
+   "res": 0.31,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": true,
+  "wb_note": "high-res after image is newer than the detected change month"
+ },
+ {
+  "site_id": "00000000000000001063",
+  "s2_before": {
+   "file": "sites/00000000000000001063_s2_before.jpg",
+   "date": "2025-01-07"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000001063_s2_after.jpg",
+   "date": "2026-11-23"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000001063_wb_before.jpg",
+   "date": "2024-02-17",
+   "res": 0.31,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000001063_wb_after.jpg",
+   "date": "2025-02-07",
+   "res": 0.31,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": false,
+  "wb_note": "high-res after image (2025-02-07) is older than the change month (2026-01) \u2014 cannot confirm on Wayback"
+ },
+ {
+  "site_id": "00000000000000000853",
+  "s2_before": {
+   "file": "sites/00000000000000000853_s2_before.jpg",
+   "date": "2025-01-27"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000000853_s2_after.jpg",
+   "date": "2026-11-23"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000000853_wb_before.jpg",
+   "date": "2024-02-17",
+   "res": 0.31,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000000853_wb_after.jpg",
+   "date": "2025-12-26",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": false,
+  "wb_note": "high-res after image (2025-12-26) is older than the change month (2026-01) \u2014 cannot confirm on Wayback"
+ },
+ {
+  "site_id": "00000000000000000311",
+  "s2_before": {
+   "file": "sites/00000000000000000311_s2_before.jpg",
+   "date": "2024-12-16"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000000311_s2_after.jpg",
+   "date": "2026-11-23"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000000311_wb_before.jpg",
+   "date": "2024-02-04",
+   "res": 0.31,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000000311_wb_after.jpg",
+   "date": "2026-01-28",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": true,
+  "wb_note": "high-res after image is newer than the detected change month"
+ },
+ {
+  "site_id": "0000000000000000193a",
+  "s2_before": {
+   "file": "sites/0000000000000000193a_s2_before.jpg",
+   "date": "2024-12-08"
+  },
+  "s2_after": {
+   "file": "sites/0000000000000000193a_s2_after.jpg",
+   "date": "2026-11-23"
+  },
+  "wb_before": {
+   "file": "sites/0000000000000000193a_wb_before.jpg",
+   "date": "2023-12-22",
+   "res": 0.31,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/0000000000000000193a_wb_after.jpg",
+   "date": "2025-12-28",
+   "res": 0.31,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": false,
+  "wb_note": "high-res after image (2025-12-28) is older than the change month (2026-01) \u2014 cannot confirm on Wayback"
+ },
+ {
+  "site_id": "00000000000000001f68",
+  "s2_before": {
+   "file": "sites/00000000000000001f68_s2_before.jpg",
+   "date": "2024-12-08"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000001f68_s2_after.jpg",
+   "date": "2026-11-23"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000001f68_wb_before.jpg",
+   "date": "2023-12-22",
+   "res": 0.31,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000001f68_wb_after.jpg",
+   "date": "2025-06-06",
+   "res": 0.31,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": false,
+  "wb_note": "high-res after image (2025-06-06) is older than the change month (2025-12) \u2014 cannot confirm on Wayback"
+ },
+ {
+  "site_id": "00000000000000001de7",
+  "s2_before": {
+   "file": "sites/00000000000000001de7_s2_before.jpg",
+   "date": "2024-12-08"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000001de7_s2_after.jpg",
+   "date": "2026-11-23"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000001de7_wb_before.jpg",
+   "date": "2023-12-22",
+   "res": 0.31,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000001de7_wb_after.jpg",
+   "date": "2025-12-28",
+   "res": 0.31,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": false,
+  "wb_note": "high-res after image (2025-12-28) is older than the change month (2026-06) \u2014 cannot confirm on Wayback"
+ },
+ {
+  "site_id": "00000000000000000db4",
+  "s2_before": {
+   "file": "sites/00000000000000000db4_s2_before.jpg",
+   "date": "2024-12-28"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000000db4_s2_after.jpg",
+   "date": "2026-11-23"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000000db4_wb_before.jpg",
+   "date": "2024-02-17",
+   "res": 0.5,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000000db4_wb_after.jpg",
+   "date": "2025-12-26",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": false,
+  "wb_note": "high-res after image (2025-12-26) is older than the change month (2026-02) \u2014 cannot confirm on Wayback"
+ },
+ {
+  "site_id": "000000000000000007c2",
+  "s2_before": {
+   "file": "sites/000000000000000007c2_s2_before.jpg",
+   "date": "2025-01-07"
+  },
+  "s2_after": {
+   "file": "sites/000000000000000007c2_s2_after.jpg",
+   "date": "2026-11-28"
+  },
+  "wb_before": {
+   "file": "sites/000000000000000007c2_wb_before.jpg",
+   "date": "2024-02-17",
+   "res": 0.31,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/000000000000000007c2_wb_after.jpg",
+   "date": "2025-12-26",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": false,
+  "wb_note": "high-res after image (2025-12-26) is older than the change month (2026-08) \u2014 cannot confirm on Wayback"
+ },
+ {
+  "site_id": "00000000000000002db7",
+  "s2_before": {
+   "file": "sites/00000000000000002db7_s2_before.jpg",
+   "date": "2025-03-23"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000002db7_s2_after.jpg",
+   "date": "2026-11-23"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000002db7_wb_before.jpg",
+   "date": "2024-01-21",
+   "res": 0.5,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000002db7_wb_after.jpg",
+   "date": "2025-02-26",
+   "res": 0.31,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": false,
+  "wb_note": "high-res after image (2025-02-26) is older than the change month (2025-04) \u2014 cannot confirm on Wayback"
+ },
+ {
+  "site_id": "00000000000000001022",
+  "s2_before": {
+   "file": "sites/00000000000000001022_s2_before.jpg",
+   "date": "2025-01-27"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000001022_s2_after.jpg",
+   "date": "2026-11-28"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000001022_wb_before.jpg",
+   "date": "2024-02-17",
+   "res": 0.31,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000001022_wb_after.jpg",
+   "date": "2025-02-07",
+   "res": 0.31,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": false,
+  "wb_note": "high-res after image (2025-02-07) is older than the change month (2026-05) \u2014 cannot confirm on Wayback"
+ },
+ {
+  "site_id": "00000000000000002ba4",
+  "s2_before": {
+   "file": "sites/00000000000000002ba4_s2_before.jpg",
+   "date": "2024-12-08"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000002ba4_s2_after.jpg",
+   "date": "2026-11-28"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000002ba4_wb_before.jpg",
+   "date": "2024-02-01",
+   "res": 0.5,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000002ba4_wb_after.jpg",
+   "date": "2025-06-06",
+   "res": 0.31,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": false,
+  "wb_note": "high-res after image (2025-06-06) is older than the change month (2026-05) \u2014 cannot confirm on Wayback"
+ },
+ {
+  "site_id": "00000000000000001bc3",
+  "s2_before": {
+   "file": "sites/00000000000000001bc3_s2_before.jpg",
+   "date": "2024-12-18"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000001bc3_s2_after.jpg",
+   "date": "2026-11-28"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000001bc3_wb_before.jpg",
+   "date": "2023-12-22",
+   "res": 0.31,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000001bc3_wb_after.jpg",
+   "date": "2025-10-03",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": true,
+  "wb_note": "high-res after image is newer than the detected change month"
+ },
+ {
+  "site_id": "00000000000000000277",
+  "s2_before": {
+   "file": "sites/00000000000000000277_s2_before.jpg",
+   "date": "2025-01-10"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000000277_s2_after.jpg",
+   "date": "2026-11-23"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000000277_wb_before.jpg",
+   "date": "2024-02-04",
+   "res": 0.31,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000000277_wb_after.jpg",
+   "date": "2026-01-28",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": false,
+  "wb_note": "high-res after image (2026-01-28) is older than the change month (2026-04) \u2014 cannot confirm on Wayback"
+ },
+ {
+  "site_id": "00000000000000001652",
+  "s2_before": {
+   "file": "sites/00000000000000001652_s2_before.jpg",
+   "date": "2024-12-18"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000001652_s2_after.jpg",
+   "date": "2026-11-28"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000001652_wb_before.jpg",
+   "date": "2023-12-22",
+   "res": 0.31,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000001652_wb_after.jpg",
+   "date": "2025-10-03",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": true,
+  "wb_note": "high-res after image is newer than the detected change month"
+ },
+ {
+  "site_id": "00000000000000001d8e",
+  "s2_before": {
+   "file": "sites/00000000000000001d8e_s2_before.jpg",
+   "date": "2024-12-08"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000001d8e_s2_after.jpg",
+   "date": "2026-11-28"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000001d8e_wb_before.jpg",
+   "date": "2023-12-22",
+   "res": 0.31,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000001d8e_wb_after.jpg",
+   "date": "2025-12-28",
+   "res": 0.31,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": false,
+  "wb_note": "high-res after image (2025-12-28) is older than the change month (2026-03) \u2014 cannot confirm on Wayback"
+ },
+ {
+  "site_id": "00000000000000001572",
+  "s2_before": {
+   "file": "sites/00000000000000001572_s2_before.jpg",
+   "date": "2024-12-08"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000001572_s2_after.jpg",
+   "date": "2026-11-28"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000001572_wb_before.jpg",
+   "date": "2023-12-22",
+   "res": 0.31,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000001572_wb_after.jpg",
+   "date": "2025-04-07",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": false,
+  "wb_note": "high-res after image (2025-04-07) is older than the change month (2025-12) \u2014 cannot confirm on Wayback"
+ },
+ {
+  "site_id": "0000000000000000160e",
+  "s2_before": {
+   "file": "sites/0000000000000000160e_s2_before.jpg",
+   "date": "2025-01-07"
+  },
+  "s2_after": {
+   "file": "sites/0000000000000000160e_s2_after.jpg",
+   "date": "2026-11-28"
+  },
+  "wb_before": {
+   "file": "sites/0000000000000000160e_wb_before.jpg",
+   "date": "2023-12-22",
+   "res": 0.31,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/0000000000000000160e_wb_after.jpg",
+   "date": "2025-10-03",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": false,
+  "wb_note": "high-res after image (2025-10-03) is older than the change month (2025-11) \u2014 cannot confirm on Wayback"
+ },
+ {
+  "site_id": "000000000000000020b0",
+  "s2_before": {
+   "file": "sites/000000000000000020b0_s2_before.jpg",
+   "date": "2024-12-08"
+  },
+  "s2_after": {
+   "file": "sites/000000000000000020b0_s2_after.jpg",
+   "date": "2026-11-28"
+  },
+  "wb_before": {
+   "file": "sites/000000000000000020b0_wb_before.jpg",
+   "date": "2023-12-22",
+   "res": 0.31,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/000000000000000020b0_wb_after.jpg",
+   "date": "2025-12-28",
+   "res": 0.31,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": true,
+  "wb_note": "high-res after image is newer than the detected change month"
+ },
+ {
+  "site_id": "0000000000000000307f",
+  "s2_before": {
+   "file": "sites/0000000000000000307f_s2_before.jpg",
+   "date": "2024-12-08"
+  },
+  "s2_after": {
+   "file": "sites/0000000000000000307f_s2_after.jpg",
+   "date": "2026-11-23"
+  },
+  "wb_before": {
+   "file": "sites/0000000000000000307f_wb_before.jpg",
+   "date": "2024-01-21",
+   "res": 0.5,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/0000000000000000307f_wb_after.jpg",
+   "date": "2025-10-12",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": false,
+  "wb_note": "high-res after image (2025-10-12) is older than the change month (2026-01) \u2014 cannot confirm on Wayback"
+ },
+ {
+  "site_id": "00000000000000002469",
+  "s2_before": {
+   "file": "sites/00000000000000002469_s2_before.jpg",
+   "date": "2024-12-08"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000002469_s2_after.jpg",
+   "date": "2026-11-28"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000002469_wb_before.jpg",
+   "date": "2023-12-22",
+   "res": 0.31,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000002469_wb_after.jpg",
+   "date": "2026-04-10",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": true,
+  "wb_note": "high-res after image is newer than the detected change month"
+ },
+ {
+  "site_id": "00000000000000000489",
+  "s2_before": {
+   "file": "sites/00000000000000000489_s2_before.jpg",
+   "date": "2024-12-16"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000000489_s2_after.jpg",
+   "date": "2026-11-26"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000000489_wb_before.jpg",
+   "date": "2024-02-04",
+   "res": 0.31,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000000489_wb_after.jpg",
+   "date": "2026-01-28",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": true,
+  "wb_note": "high-res after image is newer than the detected change month"
+ },
+ {
+  "site_id": "00000000000000002698",
+  "s2_before": {
+   "file": "sites/00000000000000002698_s2_before.jpg",
+   "date": "2024-12-08"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000002698_s2_after.jpg",
+   "date": "2026-11-28"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000002698_wb_before.jpg",
+   "date": "2023-12-22",
+   "res": 0.31,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000002698_wb_after.jpg",
+   "date": "2026-04-10",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": false,
+  "wb_note": "high-res after image (2026-04-10) is older than the change month (2026-08) \u2014 cannot confirm on Wayback"
+ },
+ {
+  "site_id": "00000000000000000597",
+  "s2_before": {
+   "file": "sites/00000000000000000597_s2_before.jpg",
+   "date": "2024-12-16"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000000597_s2_after.jpg",
+   "date": "2026-11-23"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000000597_wb_before.jpg",
+   "date": "2024-01-02",
+   "res": 0.5,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000000597_wb_after.jpg",
+   "date": "2025-12-26",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": true,
+  "wb_note": "high-res after image is newer than the detected change month"
+ },
+ {
+  "site_id": "000000000000000030b9",
+  "s2_before": {
+   "file": "sites/000000000000000030b9_s2_before.jpg",
+   "date": "2024-12-08"
+  },
+  "s2_after": {
+   "file": "sites/000000000000000030b9_s2_after.jpg",
+   "date": "2026-11-23"
+  },
+  "wb_before": {
+   "file": "sites/000000000000000030b9_wb_before.jpg",
+   "date": "2024-02-01",
+   "res": 0.5,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/000000000000000030b9_wb_after.jpg",
+   "date": "2025-10-23",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": false,
+  "wb_note": "high-res after image (2025-10-23) is older than the change month (2026-06) \u2014 cannot confirm on Wayback"
+ },
+ {
+  "site_id": "00000000000000002754",
+  "s2_before": {
+   "file": "sites/00000000000000002754_s2_before.jpg",
+   "date": "2024-12-08"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000002754_s2_after.jpg",
+   "date": "2026-11-23"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000002754_wb_before.jpg",
+   "date": "2022-10-28",
+   "res": 0.5,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000002754_wb_after.jpg",
+   "date": "2025-06-06",
+   "res": 0.31,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": false,
+  "wb_note": "high-res after image (2025-06-06) is older than the change month (2026-02) \u2014 cannot confirm on Wayback"
+ },
+ {
+  "site_id": "00000000000000000564",
+  "s2_before": {
+   "file": "sites/00000000000000000564_s2_before.jpg",
+   "date": "2025-01-10"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000000564_s2_after.jpg",
+   "date": "2026-11-28"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000000564_wb_before.jpg",
+   "date": "2024-02-17",
+   "res": 0.31,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000000564_wb_after.jpg",
+   "date": "2025-12-26",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": false,
+  "wb_note": "high-res after image (2025-12-26) is older than the change month (2026-06) \u2014 cannot confirm on Wayback"
+ },
+ {
+  "site_id": "00000000000000000630",
+  "s2_before": {
+   "file": "sites/00000000000000000630_s2_before.jpg",
+   "date": "2025-01-05"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000000630_s2_after.jpg",
+   "date": "2026-11-28"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000000630_wb_before.jpg",
+   "date": "2024-02-17",
+   "res": 0.31,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000000630_wb_after.jpg",
+   "date": "2025-12-26",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": false,
+  "wb_note": "high-res after image (2025-12-26) is older than the change month (2026-03) \u2014 cannot confirm on Wayback"
+ },
+ {
+  "site_id": "00000000000000001928",
+  "s2_before": {
+   "file": "sites/00000000000000001928_s2_before.jpg",
+   "date": "2025-01-12"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000001928_s2_after.jpg",
+   "date": "2026-11-23"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000001928_wb_before.jpg",
+   "date": "2023-12-22",
+   "res": 0.31,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000001928_wb_after.jpg",
+   "date": "2025-12-28",
+   "res": 0.31,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": false,
+  "wb_note": "high-res after image (2025-12-28) is older than the change month (2026-04) \u2014 cannot confirm on Wayback"
+ },
+ {
+  "site_id": "00000000000000001441",
+  "s2_before": {
+   "file": "sites/00000000000000001441_s2_before.jpg",
+   "date": "2024-12-08"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000001441_s2_after.jpg",
+   "date": "2026-11-23"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000001441_wb_before.jpg",
+   "date": "2024-02-17",
+   "res": 0.5,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000001441_wb_after.jpg",
+   "date": "2026-04-06",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": true,
+  "wb_note": "high-res after image is newer than the detected change month"
+ },
+ {
+  "site_id": "0000000000000000066a",
+  "s2_before": {
+   "file": "sites/0000000000000000066a_s2_before.jpg",
+   "date": "2025-01-25"
+  },
+  "s2_after": {
+   "file": "sites/0000000000000000066a_s2_after.jpg",
+   "date": "2026-11-28"
+  },
+  "wb_before": {
+   "file": "sites/0000000000000000066a_wb_before.jpg",
+   "date": "2024-02-17",
+   "res": 0.5,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/0000000000000000066a_wb_after.jpg",
+   "date": "2025-12-26",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": true,
+  "wb_note": "high-res after image is newer than the detected change month"
+ },
+ {
+  "site_id": "00000000000000002ab1",
+  "s2_before": {
+   "file": "sites/00000000000000002ab1_s2_before.jpg",
+   "date": "2024-12-08"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000002ab1_s2_after.jpg",
+   "date": "2026-11-28"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000002ab1_wb_before.jpg",
+   "date": "2024-01-21",
+   "res": 0.5,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000002ab1_wb_after.jpg",
+   "date": "2026-04-10",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": true,
+  "wb_note": "high-res after image is newer than the detected change month"
+ },
+ {
+  "site_id": "00000000000000000390",
+  "s2_before": {
+   "file": "sites/00000000000000000390_s2_before.jpg",
+   "date": "2024-12-16"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000000390_s2_after.jpg",
+   "date": "2026-11-23"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000000390_wb_before.jpg",
+   "date": "2024-01-02",
+   "res": 0.46,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000000390_wb_after.jpg",
+   "date": "2026-01-28",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": true,
+  "wb_note": "high-res after image is newer than the detected change month"
+ },
+ {
+  "site_id": "0000000000000000054b",
+  "s2_before": {
+   "file": "sites/0000000000000000054b_s2_before.jpg",
+   "date": "2024-12-16"
+  },
+  "s2_after": {
+   "file": "sites/0000000000000000054b_s2_after.jpg",
+   "date": "2026-11-28"
+  },
+  "wb_before": {
+   "file": "sites/0000000000000000054b_wb_before.jpg",
+   "date": "2024-01-02",
+   "res": 0.46,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/0000000000000000054b_wb_after.jpg",
+   "date": "2025-12-26",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": true,
+  "wb_note": "high-res after image is newer than the detected change month"
+ },
+ {
+  "site_id": "00000000000000001e4e",
+  "s2_before": {
+   "file": "sites/00000000000000001e4e_s2_before.jpg",
+   "date": "2025-01-07"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000001e4e_s2_after.jpg",
+   "date": "2026-11-28"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000001e4e_wb_before.jpg",
+   "date": "2023-12-22",
+   "res": 0.31,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000001e4e_wb_after.jpg",
+   "date": "2025-04-07",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": true,
+  "wb_note": "high-res after image is newer than the detected change month"
+ },
+ {
+  "site_id": "00000000000000002bc1",
+  "s2_before": {
+   "file": "sites/00000000000000002bc1_s2_before.jpg",
+   "date": "2024-12-08"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000002bc1_s2_after.jpg",
+   "date": "2026-11-28"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000002bc1_wb_before.jpg",
+   "date": "2024-02-01",
+   "res": 0.5,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000002bc1_wb_after.jpg",
+   "date": "2025-06-06",
+   "res": 0.31,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": false,
+  "wb_note": "high-res after image (2025-06-06) is older than the change month (2026-02) \u2014 cannot confirm on Wayback"
+ },
+ {
+  "site_id": "00000000000000000399",
+  "s2_before": {
+   "file": "sites/00000000000000000399_s2_before.jpg",
+   "date": "2025-01-25"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000000399_s2_after.jpg",
+   "date": "2026-11-23"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000000399_wb_before.jpg",
+   "date": "2024-01-02",
+   "res": 0.46,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000000399_wb_after.jpg",
+   "date": "2026-01-28",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": false,
+  "wb_note": "high-res after image (2026-01-28) is older than the change month (2026-06) \u2014 cannot confirm on Wayback"
+ },
+ {
+  "site_id": "0000000000000000298a",
+  "s2_before": {
+   "file": "sites/0000000000000000298a_s2_before.jpg",
+   "date": "2025-01-27"
+  },
+  "s2_after": {
+   "file": "sites/0000000000000000298a_s2_after.jpg",
+   "date": "2026-11-23"
+  },
+  "wb_before": {
+   "file": "sites/0000000000000000298a_wb_before.jpg",
+   "date": "2024-01-21",
+   "res": 0.5,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/0000000000000000298a_wb_after.jpg",
+   "date": "2026-04-10",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": false,
+  "wb_note": "high-res after image (2026-04-10) is older than the change month (2026-07) \u2014 cannot confirm on Wayback"
+ },
+ {
+  "site_id": "000000000000000017de",
+  "s2_before": {
+   "file": "sites/000000000000000017de_s2_before.jpg",
+   "date": "2024-12-08"
+  },
+  "s2_after": {
+   "file": "sites/000000000000000017de_s2_after.jpg",
+   "date": "2026-11-23"
+  },
+  "wb_before": {
+   "file": "sites/000000000000000017de_wb_before.jpg",
+   "date": "2023-12-22",
+   "res": 0.31,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/000000000000000017de_wb_after.jpg",
+   "date": "2025-12-28",
+   "res": 0.31,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": false,
+  "wb_note": "high-res after image (2025-12-28) is older than the change month (2026-04) \u2014 cannot confirm on Wayback"
+ },
+ {
+  "site_id": "0000000000000000275b",
+  "s2_before": {
+   "file": "sites/0000000000000000275b_s2_before.jpg",
+   "date": "2024-12-08"
+  },
+  "s2_after": {
+   "file": "sites/0000000000000000275b_s2_after.jpg",
+   "date": "2026-11-23"
+  },
+  "wb_before": {
+   "file": "sites/0000000000000000275b_wb_before.jpg",
+   "date": "2024-01-21",
+   "res": 0.5,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/0000000000000000275b_wb_after.jpg",
+   "date": "2025-02-26",
+   "res": 0.31,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": true,
+  "wb_note": "high-res after image is newer than the detected change month"
+ },
+ {
+  "site_id": "0000000000000000070e",
+  "s2_before": {
+   "file": "sites/0000000000000000070e_s2_before.jpg",
+   "date": "2025-01-07"
+  },
+  "s2_after": {
+   "file": "sites/0000000000000000070e_s2_after.jpg",
+   "date": "2026-11-23"
+  },
+  "wb_before": {
+   "file": "sites/0000000000000000070e_wb_before.jpg",
+   "date": "2024-02-17",
+   "res": 0.31,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/0000000000000000070e_wb_after.jpg",
+   "date": "2025-12-26",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": false,
+  "wb_note": "high-res after image (2025-12-26) is older than the change month (2026-05) \u2014 cannot confirm on Wayback"
+ },
+ {
+  "site_id": "00000000000000001143",
+  "s2_before": {
+   "file": "sites/00000000000000001143_s2_before.jpg",
+   "date": "2025-01-07"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000001143_s2_after.jpg",
+   "date": "2026-11-23"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000001143_wb_before.jpg",
+   "date": "2024-02-17",
+   "res": 0.5,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000001143_wb_after.jpg",
+   "date": "2025-02-07",
+   "res": 0.31,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": false,
+  "wb_note": "high-res after image (2025-02-07) is older than the change month (2025-10) \u2014 cannot confirm on Wayback"
+ },
+ {
+  "site_id": "000000000000000003ab",
+  "s2_before": {
+   "file": "sites/000000000000000003ab_s2_before.jpg",
+   "date": "2024-12-16"
+  },
+  "s2_after": {
+   "file": "sites/000000000000000003ab_s2_after.jpg",
+   "date": "2026-11-28"
+  },
+  "wb_before": {
+   "file": "sites/000000000000000003ab_wb_before.jpg",
+   "date": "2024-01-02",
+   "res": 0.46,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/000000000000000003ab_wb_after.jpg",
+   "date": "2026-01-28",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": true,
+  "wb_note": "high-res after image is newer than the detected change month"
+ },
+ {
+  "site_id": "00000000000000000bb5",
+  "s2_before": {
+   "file": "sites/00000000000000000bb5_s2_before.jpg",
+   "date": "2024-12-16"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000000bb5_s2_after.jpg",
+   "date": "2026-11-23"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000000bb5_wb_before.jpg",
+   "date": "2024-02-17",
+   "res": 0.5,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000000bb5_wb_after.jpg",
+   "date": "2026-04-06",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": false,
+  "wb_note": "high-res after image (2026-04-06) is older than the change month (2026-06) \u2014 cannot confirm on Wayback"
+ },
+ {
+  "site_id": "000000000000000008a9",
+  "s2_before": {
+   "file": "sites/000000000000000008a9_s2_before.jpg",
+   "date": "2025-01-27"
+  },
+  "s2_after": {
+   "file": "sites/000000000000000008a9_s2_after.jpg",
+   "date": "2026-11-23"
+  },
+  "wb_before": {
+   "file": "sites/000000000000000008a9_wb_before.jpg",
+   "date": "2024-02-17",
+   "res": 0.31,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/000000000000000008a9_wb_after.jpg",
+   "date": "2025-12-26",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": true,
+  "wb_note": "high-res after image is newer than the detected change month"
+ },
+ {
+  "site_id": "00000000000000002c68",
+  "s2_before": {
+   "file": "sites/00000000000000002c68_s2_before.jpg",
+   "date": "2025-01-07"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000002c68_s2_after.jpg",
+   "date": "2026-11-23"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000002c68_wb_before.jpg",
+   "date": "2024-01-21",
+   "res": 0.5,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000002c68_wb_after.jpg",
+   "date": "2025-02-26",
+   "res": 0.31,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": false,
+  "wb_note": "high-res after image (2025-02-26) is older than the change month (2025-03) \u2014 cannot confirm on Wayback"
+ },
+ {
+  "site_id": "000000000000000025cf",
+  "s2_before": {
+   "file": "sites/000000000000000025cf_s2_before.jpg",
+   "date": "2024-12-08"
+  },
+  "s2_after": {
+   "file": "sites/000000000000000025cf_s2_after.jpg",
+   "date": "2026-11-28"
+  },
+  "wb_before": {
+   "file": "sites/000000000000000025cf_wb_before.jpg",
+   "date": "2023-12-22",
+   "res": 0.31,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/000000000000000025cf_wb_after.jpg",
+   "date": "2026-04-10",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": true,
+  "wb_note": "high-res after image is newer than the detected change month"
+ },
+ {
+  "site_id": "000000000000000002b7",
+  "s2_before": {
+   "file": "sites/000000000000000002b7_s2_before.jpg",
+   "date": "2024-12-16"
+  },
+  "s2_after": {
+   "file": "sites/000000000000000002b7_s2_after.jpg",
+   "date": "2026-11-26"
+  },
+  "wb_before": {
+   "file": "sites/000000000000000002b7_wb_before.jpg",
+   "date": "2024-02-04",
+   "res": 0.31,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/000000000000000002b7_wb_after.jpg",
+   "date": "2026-01-28",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": false,
+  "wb_note": "high-res after image (2026-01-28) is older than the change month (2026-08) \u2014 cannot confirm on Wayback"
+ },
+ {
+  "site_id": "0000000000000000072d",
+  "s2_before": {
+   "file": "sites/0000000000000000072d_s2_before.jpg",
+   "date": "2024-12-16"
+  },
+  "s2_after": {
+   "file": "sites/0000000000000000072d_s2_after.jpg",
+   "date": "2026-11-23"
+  },
+  "wb_before": {
+   "file": "sites/0000000000000000072d_wb_before.jpg",
+   "date": "2024-02-17",
+   "res": 0.5,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/0000000000000000072d_wb_after.jpg",
+   "date": "2025-12-26",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": false,
+  "wb_note": "high-res after image (2025-12-26) is older than the change month (2026-06) \u2014 cannot confirm on Wayback"
+ },
+ {
+  "site_id": "00000000000000000752",
+  "s2_before": {
+   "file": "sites/00000000000000000752_s2_before.jpg",
+   "date": "2024-12-16"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000000752_s2_after.jpg",
+   "date": "2026-11-26"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000000752_wb_before.jpg",
+   "date": "2024-02-17",
+   "res": 0.5,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000000752_wb_after.jpg",
+   "date": "2025-12-26",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": false,
+  "wb_note": "high-res after image (2025-12-26) is older than the change month (2026-05) \u2014 cannot confirm on Wayback"
+ },
+ {
+  "site_id": "0000000000000000169d",
+  "s2_before": {
+   "file": "sites/0000000000000000169d_s2_before.jpg",
+   "date": "2024-12-08"
+  },
+  "s2_after": {
+   "file": "sites/0000000000000000169d_s2_after.jpg",
+   "date": "2026-11-23"
+  },
+  "wb_before": {
+   "file": "sites/0000000000000000169d_wb_before.jpg",
+   "date": "2023-12-22",
+   "res": 0.31,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/0000000000000000169d_wb_after.jpg",
+   "date": "2025-04-07",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": false,
+  "wb_note": "high-res after image (2025-04-07) is older than the change month (2025-06) \u2014 cannot confirm on Wayback"
+ },
+ {
+  "site_id": "00000000000000002001",
+  "s2_before": {
+   "file": "sites/00000000000000002001_s2_before.jpg",
+   "date": "2024-12-08"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000002001_s2_after.jpg",
+   "date": "2026-11-23"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000002001_wb_before.jpg",
+   "date": "2023-12-22",
+   "res": 0.31,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000002001_wb_after.jpg",
+   "date": "2025-06-06",
+   "res": 0.31,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": false,
+  "wb_note": "high-res after image (2025-06-06) is older than the change month (2026-01) \u2014 cannot confirm on Wayback"
+ },
+ {
+  "site_id": "00000000000000000676",
+  "s2_before": {
+   "file": "sites/00000000000000000676_s2_before.jpg",
+   "date": "2024-12-26"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000000676_s2_after.jpg",
+   "date": "2026-11-23"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000000676_wb_before.jpg",
+   "date": "2024-02-17",
+   "res": 0.5,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000000676_wb_after.jpg",
+   "date": "2025-12-26",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": true,
+  "wb_note": "high-res after image is newer than the detected change month"
+ },
+ {
+  "site_id": "0000000000000000035e",
+  "s2_before": {
+   "file": "sites/0000000000000000035e_s2_before.jpg",
+   "date": "2024-12-16"
+  },
+  "s2_after": {
+   "file": "sites/0000000000000000035e_s2_after.jpg",
+   "date": "2026-11-23"
+  },
+  "wb_before": {
+   "file": "sites/0000000000000000035e_wb_before.jpg",
+   "date": "2024-01-02",
+   "res": 0.46,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/0000000000000000035e_wb_after.jpg",
+   "date": "2026-01-28",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": true,
+  "wb_note": "high-res after image is newer than the detected change month"
+ },
+ {
+  "site_id": "00000000000000000a7d",
+  "s2_before": {
+   "file": "sites/00000000000000000a7d_s2_before.jpg",
+   "date": "2025-01-07"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000000a7d_s2_after.jpg",
+   "date": "2026-11-23"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000000a7d_wb_before.jpg",
+   "date": "2024-02-17",
+   "res": 0.5,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000000a7d_wb_after.jpg",
+   "date": "2025-12-26",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": true,
+  "wb_note": "high-res after image is newer than the detected change month"
+ },
+ {
+  "site_id": "00000000000000001301",
+  "s2_before": {
+   "file": "sites/00000000000000001301_s2_before.jpg",
+   "date": "2025-01-07"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000001301_s2_after.jpg",
+   "date": "2026-11-28"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000001301_wb_before.jpg",
+   "date": "2024-02-17",
+   "res": 0.5,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000001301_wb_after.jpg",
+   "date": "2025-10-03",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": false,
+  "wb_note": "high-res after image (2025-10-03) is older than the change month (2026-08) \u2014 cannot confirm on Wayback"
+ },
+ {
+  "site_id": "000000000000000007d5",
+  "s2_before": {
+   "file": "sites/000000000000000007d5_s2_before.jpg",
+   "date": "2025-01-27"
+  },
+  "s2_after": {
+   "file": "sites/000000000000000007d5_s2_after.jpg",
+   "date": "2026-11-23"
+  },
+  "wb_before": {
+   "file": "sites/000000000000000007d5_wb_before.jpg",
+   "date": "2024-02-17",
+   "res": 0.31,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/000000000000000007d5_wb_after.jpg",
+   "date": "2025-12-26",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": false,
+  "wb_note": "high-res after image (2025-12-26) is older than the change month (2026-07) \u2014 cannot confirm on Wayback"
+ },
+ {
+  "site_id": "00000000000000003373",
+  "s2_before": {
+   "file": "sites/00000000000000003373_s2_before.jpg",
+   "date": "2025-01-07"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000003373_s2_after.jpg",
+   "date": "2026-11-25"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000003373_wb_before.jpg",
+   "date": "2023-02-17",
+   "res": 0.5,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000003373_wb_after.jpg",
+   "date": "2025-04-17",
+   "res": 0.31,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": false,
+  "wb_note": "high-res after image (2025-04-17) is older than the change month (2026-04) \u2014 cannot confirm on Wayback"
+ },
+ {
+  "site_id": "00000000000000000894",
+  "s2_before": {
+   "file": "sites/00000000000000000894_s2_before.jpg",
+   "date": "2024-12-16"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000000894_s2_after.jpg",
+   "date": "2026-11-28"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000000894_wb_before.jpg",
+   "date": "2024-02-17",
+   "res": 0.5,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000000894_wb_after.jpg",
+   "date": "2025-12-26",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": false,
+  "wb_note": "high-res after image (2025-12-26) is older than the change month (2026-07) \u2014 cannot confirm on Wayback"
+ },
+ {
+  "site_id": "00000000000000001c5e",
+  "s2_before": {
+   "file": "sites/00000000000000001c5e_s2_before.jpg",
+   "date": "2025-01-07"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000001c5e_s2_after.jpg",
+   "date": "2026-11-28"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000001c5e_wb_before.jpg",
+   "date": "2023-12-22",
+   "res": 0.31,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000001c5e_wb_after.jpg",
+   "date": "2025-10-03",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": false,
+  "wb_note": "high-res after image (2025-10-03) is older than the change month (2026-06) \u2014 cannot confirm on Wayback"
+ },
+ {
+  "site_id": "00000000000000000229",
+  "s2_before": {
+   "file": "sites/00000000000000000229_s2_before.jpg",
+   "date": "2024-12-28"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000000229_s2_after.jpg",
+   "date": "2026-11-23"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000000229_wb_before.jpg",
+   "date": "2024-02-04",
+   "res": 0.31,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000000229_wb_after.jpg",
+   "date": "2026-01-28",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": true,
+  "wb_note": "high-res after image is newer than the detected change month"
+ },
+ {
+  "site_id": "00000000000000000959",
+  "s2_before": {
+   "file": "sites/00000000000000000959_s2_before.jpg",
+   "date": "2024-12-18"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000000959_s2_after.jpg",
+   "date": "2026-11-28"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000000959_wb_before.jpg",
+   "date": "2024-02-17",
+   "res": 0.31,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000000959_wb_after.jpg",
+   "date": "2025-12-26",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": true,
+  "wb_note": "high-res after image is newer than the detected change month"
+ },
+ {
+  "site_id": "00000000000000001028",
+  "s2_before": {
+   "file": "sites/00000000000000001028_s2_before.jpg",
+   "date": "2024-12-18"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000001028_s2_after.jpg",
+   "date": "2026-11-28"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000001028_wb_before.jpg",
+   "date": "2024-02-17",
+   "res": 0.5,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000001028_wb_after.jpg",
+   "date": "2025-02-07",
+   "res": 0.31,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": false,
+  "wb_note": "high-res after image (2025-02-07) is older than the change month (2026-08) \u2014 cannot confirm on Wayback"
+ },
+ {
+  "site_id": "00000000000000001f7d",
+  "s2_before": {
+   "file": "sites/00000000000000001f7d_s2_before.jpg",
+   "date": "2024-12-18"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000001f7d_s2_after.jpg",
+   "date": "2026-11-28"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000001f7d_wb_before.jpg",
+   "date": "2023-12-22",
+   "res": 0.31,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000001f7d_wb_after.jpg",
+   "date": "2026-01-03",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": false,
+  "wb_note": "high-res after image (2026-01-03) is older than the change month (2026-09) \u2014 cannot confirm on Wayback"
+ },
+ {
+  "site_id": "00000000000000000d40",
+  "s2_before": {
+   "file": "sites/00000000000000000d40_s2_before.jpg",
+   "date": "2024-12-18"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000000d40_s2_after.jpg",
+   "date": "2026-11-23"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000000d40_wb_before.jpg",
+   "date": "2024-02-17",
+   "res": 0.5,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000000d40_wb_after.jpg",
+   "date": "2026-04-06",
+   "res": 0.34,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": false,
+  "wb_note": "high-res after image (2026-04-06) is older than the change month (2026-09) \u2014 cannot confirm on Wayback"
+ },
+ {
+  "site_id": "00000000000000001976",
+  "s2_before": {
+   "file": "sites/00000000000000001976_s2_before.jpg",
+   "date": "2024-12-08"
+  },
+  "s2_after": {
+   "file": "sites/00000000000000001976_s2_after.jpg",
+   "date": "2026-11-28"
+  },
+  "wb_before": {
+   "file": "sites/00000000000000001976_wb_before.jpg",
+   "date": "2023-12-22",
+   "res": 0.31,
+   "release": "2024-11-18"
+  },
+  "wb_after": {
+   "file": "sites/00000000000000001976_wb_after.jpg",
+   "date": "2025-12-28",
+   "res": 0.31,
+   "release": "2026-11-18"
+  },
+  "wb_after_covers_change": false,
+  "wb_note": "high-res after image (2025-12-28) is older than the change month (2026-09) \u2014 cannot confirm on Wayback"
+ }
+]

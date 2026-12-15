@@ -1,0 +1,54 @@
+rank,village,taluk,new_building,possible_roof,site_prep,total,hectares
+1,(town),Paravur,21,23,241,285,40.44
+2,(town),Kothamangalam,21,13,252,286,48.12
+3,(town),Kanayannur,24,29,181,234,49.6
+4,(town),Aluva,19,22,181,222,42.05
+5,(town),Muvattupuzha,17,19,163,199,39.1
+6,Varappetty,Kothamangalam,10,13,132,155,32.4
+7,Pothanikkad,Kothamangalam,14,9,111,134,24.66
+8,Kuttamangalam,Kothamangalam,8,11,117,136,22.93
+9,(town),Kochi,15,7,103,125,20.08
+10,Kedavoor,Kothamangalam,4,6,102,112,23.01
+11,Koothattukulam,Muvattupuzha,5,5,97,107,17.36
+12,Parakkadavu,Aluva,8,2,83,93,13.61
+13,Arakuzha,Muvattupuzha,3,5,88,96,20.48
+14,Palakkuzha,Muvattupuzha,6,6,71,83,13.94
+15,Karukutty,Aluva,10,5,58,73,15.65
+16,Asamannoor,Kunnathunad,2,8,70,80,11.83
+17,Kuttampuzha,Kothamangalam,3,3,75,81,12.49
+18,Mulavoor,Muvattupuzha,3,8,61,72,10.76
+19,Mookkannoor,Aluva,3,6,61,70,15.27
+20,Enanalloor,Muvattupuzha,2,3,69,74,18.68
+21,Muvattupuzha (Part),Muvattupuzha,0,1,76,77,18.58
+22,Manjalloor,Muvattupuzha,0,4,67,71,14.98
+23,Elanji,Muvattupuzha,3,1,55,59,10.3
+24,Kottappady,Kothamangalam,6,4,40,50,6.36
+25,Thrikkariyoor (Part),Kothamangalam,5,5,39,49,8.26
+26,Kunnukara,Paravur,1,6,48,55,5.04
+27,Neriamangalam,Kothamangalam,3,3,45,51,19.28
+28,Keerampara,Kothamangalam,1,6,42,49,10.79
+29,Vengoor West,Kunnathunad,2,3,40,45,11.97
+30,Valakam,Muvattupuzha,2,1,40,43,8.42
+31,Vengoor,Kunnathunad,0,6,35,41,4.52
+32,Thirumarady,Muvattupuzha,0,5,36,41,9.09
+33,Ayyampuzha,Aluva,1,0,30,31,28.5
+34,Malayattoor,Aluva,1,2,24,27,9.18
+35,Pallippuram,Kochi,1,3,18,22,2.87
+36,Kalloorkkad,Muvattupuzha,1,2,20,23,6.16
+37,Pindimana,Kothamangalam,0,1,22,23,6.89
+38,Marady (Part),Muvattupuzha,0,0,18,18,2.39
+39,Kodanad,Kunnathunad,1,1,12,14,2.12
+40,Kombanad,Kunnathunad,0,1,15,16,3.26
+41,Rayamangalam,Kunnathunad,1,2,8,11,1.54
+42,Nayarambalam,Kochi,1,1,10,12,0.76
+43,Thuravoor,Aluva,0,1,11,12,2.12
+44,Edavanakkad,Kochi,1,1,5,7,0.49
+45,Edakkattuvayal,Kanayannur,2,0,2,4,0.29
+46,Manjapra,Aluva,1,0,3,4,1.25
+47,Thrikkakara North (Part),Kanayannur,1,0,3,4,0.29
+48,Ezhikkara,Paravur,0,1,4,5,0.77
+49,Kuzhuppilly,Kochi,0,1,2,3,0.28
+50,Chellanam,Kochi,0,0,4,4,0.45
+51,(town),Kunnathunad,0,0,3,3,0.2
+52,Thiruvaniyoor,Kunnathunad,0,0,1,1,0.09
+53,Mazhuvannoor,Kunnathunad,0,0,1,1,0.06

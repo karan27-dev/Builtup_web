@@ -1,0 +1,37 @@
+id,claude_label,note
+KUT041-048,NC,(S2)
+KUT041-010,NEW,(S2) new bright roof 2026 on cleared plot
+KUT041-006,NC,(S2)
+NER044-031,NC,(S2)
+KUT041-034,UNSURE,(S2) slight brightening only
+KUT041-036,NC,(S2)
+KUT041-032,CLR,(S2) bare clearing 2026
+NER044-016,VEG,crop/plantation
+KUT041-005,CLR,(S2) bare/bright patch 2026
+NER044-026,NC,(S2)
+KUT041-009,NEW,(S2) new bright roof 2026
+AYY967-003,NEW,new white building in patch
+KUT041-001,UNSURE,(S2) scattered brightening
+AYY967-011,VEG,plantation replanting
+NER044-008,CLR,(S2) bare patch 2026
+NER044-004,NC,(S2)
+KUT041-017,CLR,cleared bare plot
+KUT041-008,CLR,(S2) bare strip 2026
+NER044-013,NEW,(S2) new bright roof 2026
+NER044-003,NC,(S2) existing bright area
+KUT041-033,NC,(S2)
+KUT041-045,NC,(S2)
+KUT041-038,NEW,(S2) new bright roof 2026
+NER044-029,VEG,(S2) field
+KUT041-024,NC,(S2)
+NER044-045,NC,(S2)
+NER044-024,NEW,(S2) new bright pixel 2026
+KUT041-043,NC,(S2)
+NER044-046,NC,(S2)
+KUT041-018,NC,(S2)
+KUT041-023,VEG,trees thinned
+KUT041-022,CLR,cleared plot next to new buildings
+NER044-040,NC,(S2)
+KUT041-014,CLR,(S2) bare patch 2026
+NER044-030,NEW,(S2) new bright pixel 2026
+AYY967-002,NC,(S2) seasonal grass/bare

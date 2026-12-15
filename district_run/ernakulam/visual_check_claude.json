@@ -1,0 +1,70 @@
+{
+ "000000000000000003d1": {
+  "label": "unclear",
+  "note": "A1: residential strip by the backwater; no visible change at 0.3 m"
+ },
+ "00000000000000001c3b": {
+  "label": "unclear",
+  "note": "A1: slight clearing, no roof visible on the Dec 2025 image"
+ },
+ "00000000000000001063": {
+  "label": "new building",
+  "note": "A1: large new white roof in the Nov 2026 Sentinel-2 scene (Wayback image predates it)"
+ },
+ "00000000000000000853": {
+  "label": "new building",
+  "note": "A1: new white-roof building on the Dec 2025 Wayback image"
+ },
+ "00000000000000000311": {
+  "label": "under construction",
+  "note": "A1: active shipyard/industrial construction site"
+ },
+ "0000000000000000193a": {
+  "label": "new building",
+  "note": "A1: new building and cleared yard beside the factory (Dec 2025)"
+ },
+ "00000000000000001f68": {
+  "label": "unclear",
+  "note": "A2: Wayback after (Jun 2025) predates the change"
+ },
+ "00000000000000001de7": {
+  "label": "unclear",
+  "note": "A2: Wayback after predates the change; bright pixel in Sentinel-2 Nov 2026"
+ },
+ "00000000000000000db4": {
+  "label": "not a building",
+  "note": "A2: field replanting, no structure"
+ },
+ "000000000000000007c2": {
+  "label": "unclear",
+  "note": "A2: Wayback after predates the change"
+ },
+ "00000000000000002db7": {
+  "label": "unclear",
+  "note": "A2: Wayback after predates the change"
+ },
+ "00000000000000001022": {
+  "label": "new building",
+  "note": "B1: >1 ha forest cleared, large new roof in Nov 2026 Sentinel-2 (large block \u2192 review)"
+ },
+ "00000000000000002ba4": {
+  "label": "unclear",
+  "note": "B1: Wayback after predates the change"
+ },
+ "00000000000000001bc3": {
+  "label": "under construction",
+  "note": "B1: excavation and new structure beside the warehouse (Oct 2025)"
+ },
+ "00000000000000000277": {
+  "label": "under construction",
+  "note": "B1: site cleared and levelled for construction (Jan 2026)"
+ },
+ "00000000000000001652": {
+  "label": "not a building",
+  "note": "B1: plantation cleared and replanted, no structure"
+ },
+ "00000000000000001d8e": {
+  "label": "unclear",
+  "note": "B1: Wayback after predates the change; possible small blue roof in Sentinel-2"
+ }
+}

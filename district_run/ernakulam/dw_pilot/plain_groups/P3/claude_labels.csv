@@ -1,0 +1,46 @@
+id,claude_label,note
+KA008-008,CLR,trees cleared plot
+KA289-011,CLR,cleared strip
+KA008-003,CLR,large site cleared
+KA008-004,NEW,new buildings at edge
+KA289-004,NEW,new structure / shed + cleared
+KA289-005,CLR,site cleared
+KA008-011,NC,
+KA290-002,NEW,new building in patch
+KA008-005,NEW,new road / construction
+KA015-002,NEW,new large roof
+KA289-012,NEW,new buildings in patch
+KA289-022,NEW,new structure by water
+KA017-006,NC,
+KA289-009,NEW,new railway platform / paved
+KA008-007,NEW,new buildings in compound
+KA289-006,CLR,large plot cleared
+KA289-002,CLR,large site cleared
+KA008-002,NEW,new building on plot
+KA015-003,UNSURE,before image missing
+KA289-016,NC,
+KA008-001,CLR,large area cleared / layout
+KA290-004,CLR,cleared plot by water
+KA289-007,NEW,new red roofs
+KA289-008,CLR,plot cleared bare
+KA017-003,CLR,trees cleared around house
+KA289-018,NEW,new white roof
+KA016-011,NC,
+KA008-013,NEW,new building on plot
+KA015-005,NC,
+KA015-001,NEW,new road / railway corridor works
+KA017-005,CLR,trees cleared next to construction
+KA016-010,NC,
+KA015-007,NEW,new building by water
+KA016-008,NEW,new white building
+KA289-013,CLR,paved / cleared path
+KA017-004,NEW,new buildings in layout
+KA015-008,NC,
+KA008-012,NC,
+KA008-006,CLR,trees cleared plot
+KA016-003,NEW,new building in patch
+KA008-010,CLR,trees cleared plot
+KA290-005,NC,
+KA289-015,NC,
+KA290-001,NC,
+KA016-007,NEW,new white building

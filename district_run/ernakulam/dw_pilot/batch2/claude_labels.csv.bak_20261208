@@ -1,0 +1,145 @@
+id,claude_label,note
+MJP-001,NEW,small new white roof
+MJP-002,NEW,new building in cleared compound
+MJP-003,CLR,cleared with new track
+MJP-004,CLR,plot cleared
+MJP-005,VEG,trees cut to crop
+MJP-006,NC,
+MJP-007,VEG,trees thinned
+MJP-008,CLR,large plot cleared
+MJP-009,VEG,trees cleared to crop
+MJP-010,CLR,plot cleared bare
+MJP-011,CLR,large site cleared with foundation
+MJP-012,NEW,new roof at east end (low confidence)
+MJP-013,CLR,cleared with new road
+MJP-014,CLR,cleared with track
+MJP-015,NEW,new building at north end
+MJP-016,NC,
+MJP-017,CLR,trees cleared - new building adjacent
+MJP-018,NC,
+MJP-019,NC,pond
+MJP-020,NEW,new house in patch
+MJP-021,VEG,trees thinned
+MJP-022,NC,
+MJP-023,NC,
+MJP-024,NEW,new blue roof
+MJP-025,CLR,plot cleared bare
+MJP-026,NEW,new building on cleared plot
+MJP-027,NC,
+MJP-028,NC,
+MJP-029,VEG,trees thinned
+MJP-030,VEG,plot to crop rows
+MJP-031,NC,
+MJP-032,NEW,new white roof
+MJP-033,CLR,trees cleared plot
+MJP-034,NEW,new white roof
+MJP-035,NEW,new white building
+MJP-036,VEG,plantation
+MJP-037,NC,
+MJP-038,NEW,new building in patch
+MJP-039,NC,
+MJP-040,NEW,new white roof
+MJP-041,VEG,plot ploughed
+MJP-042,NC,
+MJP-043,NC,
+MJP-044,CLR,plotted layout cleared
+MJP-045,VEG,trees cut to crop
+MJP-046,NC,
+MJP-047,NC,
+MJP-048,CLR,plot cleared
+MJP-049,NC,
+MJP-050,NEW,new roof in patch (low confidence)
+MJP-051,CLR,large area cleared
+MJP-052,NC,
+MJP-053,CLR,small clearing
+MJP-054,VEG,crop plot
+MJP-055,NC,
+MJP-056,NC,
+MJP-057,VEG,crop plot
+TRV-001,VEG,crop rows / new small building at edge
+TRV-002,CLR,construction foundations on cleared plot
+TRV-003,NC,
+TRV-004,VEG,crop rows
+TRV-005,NEW,new grey roof building
+TRV-006,NC,
+TRV-007,VEG,crop rows
+TRV-008,VEG,trees browned/cut
+TRV-009,NC,
+TRV-010,CLR,plot cleared
+TRV-011,CLR,cleared with tracks
+TRV-012,NC,
+TRV-013,NC,
+TRV-014,CLR,trees cleared burnt plot
+TRV-015,VEG,crop rows
+TRV-016,NC,crop rows; new houses adjacent
+TRV-017,VEG,trees browned/cleared
+TRV-018,NC,
+TRV-019,NEW,new building on site
+TRV-020,NEW,new white building
+TRV-021,CLR,cleared with construction
+TRV-022,CLR,plot cleared
+TRV-023,NC,
+TRV-024,NC,
+TRV-025,NC,
+TRV-026,NEW,new buildings in patch
+TRV-027,NC,
+TRV-028,NC,
+TRV-029,VEG,crop rows
+TRV-030,NC,
+TRV-031,NC,
+TRV-032,NC,
+TRV-033,NEW,new building in patch
+TRV-034,NC,
+TRV-035,NC,
+TRV-036,NC,
+TRV-037,VEG,field / pond change
+TRV-038,CLR,plot cleared bare
+TRV-039,CLR,land cleared/levelled
+TRV-040,CLR,plots cleared with new road
+TRV-041,NC,
+TRV-042,NC,
+TRV-043,NC,
+TRV-044,NEW,new building at east end
+TRV-045,VEG,crop rows
+TRV-046,VEG,crop/clearing
+TRV-047,NC,cleared site adjacent
+TRV-048,NC,
+TRV-049,VEG,plot ploughed
+TRV-050,NC,road
+TRV-051,CLR,plot cleared with structure
+TRV-052,CLR,plot cleared bare
+TRV-053,NC,
+TRV-054,NC,road
+TRV-055,VEG,trees cut
+TRV-056,NC,
+TRV-057,NC,
+TRV-058,VEG,crop
+TRV-059,NC,
+TRV-060,NC,
+TRV-061,NC,
+TRV-062,NC,
+TRV-063,NC,
+TRV-064,NC,new house adjacent
+TRV-065,NC,
+TRV-066,NC,
+TRV-067,NEW,new roof in patch (low confidence)
+EZK-001,NC,
+EZK-002,NEW,new white roof
+EZK-003,NC,
+EZK-004,NC,
+EZK-005,NC,
+PLP-001,NC,
+PLP-002,NC,
+PLP-003,NC,
+PLP-004,NEW,new building near beach
+PLP-005,CLR,plot cleared bare
+PLP-006,NC,
+PLP-007,CLR,plot cleared and walled
+PLP-008,NEW,new resort cottages / solar roofs
+PLP-009,NC,
+PLP-010,NC,
+PLP-011,NC,
+PLP-012,NC,
+PLP-013,NC,
+NYB-001,NC,
+NYB-002,CLR,land filled / cleared plot

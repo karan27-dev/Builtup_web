@@ -1,0 +1,10 @@
+dataset,method,kept,TP,FP,FN,TN,precision,recall,F1,accuracy
+Ernakulam 6 pilot villages (412),DW rule only,412,174,238,0,0,0.422,1.0,0.594,0.422
+Ernakulam 6 pilot villages (412),L1 KEEP + HIGH,202,139,63,35,175,0.688,0.799,0.739,0.762
+Ernakulam 6 pilot villages (412),L1 HIGH only,104,83,21,91,217,0.798,0.477,0.597,0.728
+Ernakulam 5 new villages (144),DW rule only,144,51,93,0,0,0.354,1.0,0.523,0.354
+Ernakulam 5 new villages (144),L1 KEEP + HIGH,51,31,20,20,73,0.608,0.608,0.608,0.722
+Ernakulam 5 new villages (144),L1 HIGH only,20,17,3,34,90,0.85,0.333,0.479,0.743
+"Wayanad 5 hilly villages (636, est.)",DW rule only,578,152,426,0,0,0.263,1.0,0.416,0.263
+"Wayanad 5 hilly villages (636, est.)",L1 KEEP + HIGH,385,135,250,17,176,0.35,0.886,0.501,0.537
+"Wayanad 5 hilly villages (636, est.)",L1 HIGH only,245,96,149,56,277,0.391,0.63,0.482,0.645

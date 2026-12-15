@@ -1,0 +1,26 @@
+{
+ "thresholds": {
+  "ndvi_drop": -0.12,
+  "bsi_rise": 0.08,
+  "vv_bld": 2.0,
+  "vv_roof": 0.3,
+  "ndbi_strong": 0.15,
+  "crop": 0.35,
+  "water": 0.3,
+  "ndvi_bare": 0.52,
+  "bsi_bare": -0.12
+ },
+ "check": {
+  "tp": 18,
+  "fp": 9,
+  "fn": 15,
+  "tn": 61,
+  "n": 103
+ },
+ "counts": {
+  "NEW_BUILDING": 198,
+  "POSSIBLE_ROOF": 263,
+  "SITE_PREP": 1682,
+  "OTHER": 11757
+ }
+}

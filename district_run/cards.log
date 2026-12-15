@@ -1,0 +1,64 @@
+100
+200
+300
+400
+500
+600
+700
+800
+900
+1000
+1100
+1200
+1300
+1400
+1500
+1600
+1700
+1800
+1900
+2000
+2100
+2200
+2300
+2400
+2500
+2600
+2700
+2800
+2900
+3000
+3100
+3200
+3300
+3400
+3500
+Traceback (most recent call last):
+  File "/Users/karan/Desktop/Kerala/district_run/scripts/s25_site_cards.py", line 112, in <module>
+    for r in ex.map(lambda t: (lambda: card(t))() if True else None, T):
+             ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/concurrent/futures/_base.py", line 645, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/concurrent/futures/_base.py", line 312, in _result_or_cancel
+    return fut.result(timeout)
+           ~~~~~~~~~~^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/concurrent/futures/_base.py", line 447, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/concurrent/futures/_base.py", line 396, in __get_result
+    raise self._exception
+  File "/opt/homebrew/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/concurrent/futures/thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "/opt/homebrew/Cellar/python@3.14/3.14.7/Frameworks/Python.framework/Versions/3.14/lib/python3.14/concurrent/futures/thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "/Users/karan/Desktop/Kerala/district_run/scripts/s25_site_cards.py", line 112, in <lambda>
+    for r in ex.map(lambda t: (lambda: card(t))() if True else None, T):
+                              ~~~~~~~~~~~~~~~~~^^
+  File "/Users/karan/Desktop/Kerala/district_run/scripts/s25_site_cards.py", line 112, in <lambda>
+    for r in ex.map(lambda t: (lambda: card(t))() if True else None, T):
+                                       ~~~~^^^
+  File "/Users/karan/Desktop/Kerala/district_run/scripts/s25_site_cards.py", line 67, in card
+    cat = t['category']; grp = t['recency_group']; d_ = f"{CD}/{cat}/{grp.split(' - ')[0]}_{grp.split(' - ')[1].split(' (')[0].replace(' ', '_')}"
+                                                                                            ~~~~~~~~~~~~~~~~^^^
+IndexError: list index out of range

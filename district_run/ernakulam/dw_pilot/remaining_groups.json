@@ -1,0 +1,488 @@
+{
+ "R1": [
+  {
+   "code": 627969,
+   "name": "Malayattoor",
+   "taluk": "Aluva",
+   "terrain": "rolling",
+   "slope": 7.1,
+   "area": 48.03
+  },
+  {
+   "code": 628003,
+   "name": "Edakkattuvayal",
+   "taluk": "Kanayannur",
+   "terrain": "rolling",
+   "slope": 7.8,
+   "area": 18.697
+  },
+  {
+   "code": 628004,
+   "name": "Kaippattur",
+   "taluk": "Kanayannur",
+   "terrain": "rolling",
+   "slope": 7.6,
+   "area": 7.36
+  },
+  {
+   "code": 628005,
+   "name": "Kulayettikara",
+   "taluk": "Kanayannur",
+   "terrain": "rolling",
+   "slope": 7.3,
+   "area": 6.803
+  },
+  {
+   "code": 628039,
+   "name": "Kottappady",
+   "taluk": "Kothamangalam",
+   "terrain": "rolling",
+   "slope": 6.9,
+   "area": 24.927
+  },
+  {
+   "code": 628043,
+   "name": "Kuttamangalam",
+   "taluk": "Kothamangalam",
+   "terrain": "rolling",
+   "slope": 7.1,
+   "area": 25.953
+  }
+ ],
+ "R2": [
+  {
+   "code": 628045,
+   "name": "Kedavoor",
+   "taluk": "Kothamangalam",
+   "terrain": "rolling",
+   "slope": 7.6,
+   "area": 30.166
+  },
+  {
+   "code": 627949,
+   "name": "Mazhuvannoor",
+   "taluk": "Kunnathunad",
+   "terrain": "rolling",
+   "slope": 7.1,
+   "area": 26.246
+  },
+  {
+   "code": 627954,
+   "name": "Aikaranad South",
+   "taluk": "Kunnathunad",
+   "terrain": "rolling",
+   "slope": 6.7,
+   "area": 28.616
+  },
+  {
+   "code": 628022,
+   "name": "Enanalloor",
+   "taluk": "Muvattupuzha",
+   "terrain": "rolling",
+   "slope": 6.9,
+   "area": 30.554
+  },
+  {
+   "code": 628023,
+   "name": "Kalloorkkad",
+   "taluk": "Muvattupuzha",
+   "terrain": "rolling",
+   "slope": 9.1,
+   "area": 31.234
+  },
+  {
+   "code": 628024,
+   "name": "Manjalloor",
+   "taluk": "Muvattupuzha",
+   "terrain": "rolling",
+   "slope": 9.4,
+   "area": 24.024
+  }
+ ],
+ "R3": [
+  {
+   "code": 628025,
+   "name": "Muvattupuzha (Part)",
+   "taluk": "Muvattupuzha",
+   "terrain": "rolling",
+   "slope": 7.6,
+   "area": 11.66
+  },
+  {
+   "code": 628026,
+   "name": "Arakuzha",
+   "taluk": "Muvattupuzha",
+   "terrain": "rolling",
+   "slope": 9.1,
+   "area": 28.006
+  },
+  {
+   "code": 628027,
+   "name": "Marady (Part)",
+   "taluk": "Muvattupuzha",
+   "terrain": "rolling",
+   "slope": 8.9,
+   "area": 8.85
+  },
+  {
+   "code": 628028,
+   "name": "Memury",
+   "taluk": "Muvattupuzha",
+   "terrain": "rolling",
+   "slope": 8.9,
+   "area": 24.823
+  },
+  {
+   "code": 628030,
+   "name": "Maneed",
+   "taluk": "Muvattupuzha",
+   "terrain": "rolling",
+   "slope": 7.6,
+   "area": 26.306
+  },
+  {
+   "code": 628031,
+   "name": "Piravom",
+   "taluk": "Muvattupuzha",
+   "terrain": "rolling",
+   "slope": 6.6,
+   "area": 30.281
+  }
+ ],
+ "R4": [
+  {
+   "code": 628032,
+   "name": "Onakkoor",
+   "taluk": "Muvattupuzha",
+   "terrain": "rolling",
+   "slope": 7.6,
+   "area": 19.498
+  },
+  {
+   "code": 628033,
+   "name": "Thirumarady",
+   "taluk": "Muvattupuzha",
+   "terrain": "rolling",
+   "slope": 8.1,
+   "area": 30.879
+  },
+  {
+   "code": 628034,
+   "name": "Palakkuzha",
+   "taluk": "Muvattupuzha",
+   "terrain": "rolling",
+   "slope": 9.1,
+   "area": 23.912
+  },
+  {
+   "code": 628035,
+   "name": "Koothattukulam",
+   "taluk": "Muvattupuzha",
+   "terrain": "rolling",
+   "slope": 8.6,
+   "area": 22.463
+  },
+  {
+   "code": 628036,
+   "name": "Elanji",
+   "taluk": "Muvattupuzha",
+   "terrain": "rolling",
+   "slope": 8.1,
+   "area": 30.349
+  }
+ ],
+ "H1": [
+  {
+   "code": 627967,
+   "name": "Ayyampuzha",
+   "taluk": "Aluva",
+   "terrain": "hilly",
+   "slope": 12.2,
+   "area": 231.101
+  },
+  {
+   "code": 628041,
+   "name": "Kuttampuzha",
+   "taluk": "Kothamangalam",
+   "terrain": "hilly",
+   "slope": 18.3,
+   "area": 647.462
+  },
+  {
+   "code": 628044,
+   "name": "Neriamangalam",
+   "taluk": "Kothamangalam",
+   "terrain": "hilly",
+   "slope": 10.9,
+   "area": 54.462
+  }
+ ],
+ "T1": [
+  {
+   "code": 627973,
+   "name": "Aluva town 627973",
+   "taluk": "Aluva",
+   "terrain": "plain",
+   "slope": 2.7,
+   "area": 7.007
+  },
+  {
+   "code": 627974,
+   "name": "Aluva town 627974",
+   "taluk": "Aluva",
+   "terrain": "plain",
+   "slope": 2.9,
+   "area": 8.724
+  },
+  {
+   "code": 627977,
+   "name": "Aluva town 627977",
+   "taluk": "Aluva",
+   "terrain": "plain",
+   "slope": 3.9,
+   "area": 6.993
+  },
+  {
+   "code": 627978,
+   "name": "Aluva town 627978",
+   "taluk": "Aluva",
+   "terrain": "plain",
+   "slope": 3.2,
+   "area": 7.445
+  },
+  {
+   "code": 627979,
+   "name": "Aluva town 627979",
+   "taluk": "Aluva",
+   "terrain": "plain",
+   "slope": 4.8,
+   "area": 38.897
+  },
+  {
+   "code": 627980,
+   "name": "Aluva town 627980",
+   "taluk": "Aluva",
+   "terrain": "plain",
+   "slope": 3.1,
+   "area": 7.467
+  }
+ ],
+ "T2": [
+  {
+   "code": 628007,
+   "name": "Kanayannur town 628007",
+   "taluk": "Kanayannur",
+   "terrain": "plain",
+   "slope": 4.8,
+   "area": 11.43
+  },
+  {
+   "code": 628009,
+   "name": "Kanayannur town 628009",
+   "taluk": "Kanayannur",
+   "terrain": "plain",
+   "slope": 2.2,
+   "area": 9.35
+  },
+  {
+   "code": 628010,
+   "name": "Kanayannur town 628010",
+   "taluk": "Kanayannur",
+   "terrain": "plain",
+   "slope": 1.5,
+   "area": 1.126
+  },
+  {
+   "code": 628011,
+   "name": "Kanayannur town 628011",
+   "taluk": "Kanayannur",
+   "terrain": "plain",
+   "slope": 0.0,
+   "area": 8.439
+  },
+  {
+   "code": 628012,
+   "name": "Kanayannur town 628012",
+   "taluk": "Kanayannur",
+   "terrain": "plain",
+   "slope": 2.8,
+   "area": 10.816
+  },
+  {
+   "code": 628014,
+   "name": "Kanayannur town 628014",
+   "taluk": "Kanayannur",
+   "terrain": "plain",
+   "slope": 4.4,
+   "area": 5.758
+  }
+ ],
+ "T3": [
+  {
+   "code": 628019,
+   "name": "Kanayannur town 628019",
+   "taluk": "Kanayannur",
+   "terrain": "plain",
+   "slope": 4.1,
+   "area": 11.781
+  },
+  {
+   "code": 627998,
+   "name": "Kochi town 627998",
+   "taluk": "Kochi",
+   "terrain": "plain",
+   "slope": 1.8,
+   "area": 7.143
+  },
+  {
+   "code": 628000,
+   "name": "Kochi town 628000",
+   "taluk": "Kochi",
+   "terrain": "plain",
+   "slope": 0.5,
+   "area": 1.386
+  },
+  {
+   "code": 627957,
+   "name": "Kunnathunad town 627957",
+   "taluk": "Kunnathunad",
+   "terrain": "plain",
+   "slope": 3.3,
+   "area": 9.362
+  },
+  {
+   "code": 627984,
+   "name": "Paravur town 627984",
+   "taluk": "Paravur",
+   "terrain": "plain",
+   "slope": 3.1,
+   "area": 9.642
+  },
+  {
+   "code": 627985,
+   "name": "Paravur town 627985",
+   "taluk": "Paravur",
+   "terrain": "plain",
+   "slope": 2.7,
+   "area": 8.831
+  }
+ ],
+ "T4": [
+  {
+   "code": 627986,
+   "name": "Paravur town 627986",
+   "taluk": "Paravur",
+   "terrain": "plain",
+   "slope": 2.8,
+   "area": 6.697
+  },
+  {
+   "code": 627991,
+   "name": "Paravur town 627991",
+   "taluk": "Paravur",
+   "terrain": "plain",
+   "slope": 2.3,
+   "area": 9.571
+  },
+  {
+   "code": 627992,
+   "name": "Paravur town 627992",
+   "taluk": "Paravur",
+   "terrain": "plain",
+   "slope": 3.4,
+   "area": 10.738
+  },
+  {
+   "code": 803288,
+   "name": "Paravur town 803288",
+   "taluk": "Paravur",
+   "terrain": "plain",
+   "slope": 1.3,
+   "area": 6.815
+  }
+ ],
+ "RT1": [
+  {
+   "code": 628013,
+   "name": "Kanayannur town 628013",
+   "taluk": "Kanayannur",
+   "terrain": "rolling",
+   "slope": 6.3,
+   "area": 6.887
+  },
+  {
+   "code": 628018,
+   "name": "Kanayannur town 628018",
+   "taluk": "Kanayannur",
+   "terrain": "rolling",
+   "slope": 5.8,
+   "area": 22.392
+  },
+  {
+   "code": 628048,
+   "name": "Kothamangalam town 628048",
+   "taluk": "Kothamangalam",
+   "terrain": "rolling",
+   "slope": 5.9,
+   "area": 19.9
+  },
+  {
+   "code": 803292,
+   "name": "Kothamangalam town 803292",
+   "taluk": "Kothamangalam",
+   "terrain": "rolling",
+   "slope": 6.1,
+   "area": 42.449
+  },
+  {
+   "code": 627959,
+   "name": "Kunnathunad town 627959",
+   "taluk": "Kunnathunad",
+   "terrain": "rolling",
+   "slope": 5.4,
+   "area": 11.338
+  },
+  {
+   "code": 627961,
+   "name": "Kunnathunad town 627961",
+   "taluk": "Kunnathunad",
+   "terrain": "rolling",
+   "slope": 5.4,
+   "area": 4.944
+  }
+ ],
+ "RT2": [
+  {
+   "code": 627962,
+   "name": "Kunnathunad town 627962",
+   "taluk": "Kunnathunad",
+   "terrain": "rolling",
+   "slope": 5.9,
+   "area": 16.989
+  },
+  {
+   "code": 627963,
+   "name": "Kunnathunad town 627963",
+   "taluk": "Kunnathunad",
+   "terrain": "rolling",
+   "slope": 5.8,
+   "area": 28.056
+  },
+  {
+   "code": 628037,
+   "name": "Muvattupuzha town 628037",
+   "taluk": "Muvattupuzha",
+   "terrain": "rolling",
+   "slope": 7.4,
+   "area": 1.398
+  },
+  {
+   "code": 803291,
+   "name": "Muvattupuzha town 803291",
+   "taluk": "Muvattupuzha",
+   "terrain": "rolling",
+   "slope": 6.6,
+   "area": 38.48
+  }
+ ]
+}

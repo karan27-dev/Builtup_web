@@ -1,0 +1,9 @@
+{
+ "common_good_months_all_year": [
+  2
+ ],
+ "season_months": [
+  2
+ ],
+ "rule": "rain<50mm & clear>=0.6 in >=3 of 4 yrs (2021-2024)"
+}

@@ -1,0 +1,544 @@
+id,label,note
+DW-627871-001,NC,seasonal greening of tree canopy
+DW-627871-002,NC,tree cover greener; no new roof
+DW-627871-003,NC,same houses both dates
+DW-627871-004,NC,seasonal canopy change only
+DW-627871-005,NC,existing house; ground greened
+DW-627871-006,NC,tree canopy only; seasonal
+DW-627871-007,NC,tree canopy only; seasonal
+DW-627871-008,NC,blurry before; trees both dates
+DW-627871-009,NC,existing houses unchanged; greening
+DW-627871-010,VEG,plantation clearing to bare sand
+DW-627871-011,RENO,existing roofs appear brighter/repainted
+DW-627871-012,NC,trees unchanged; seasonal
+DW-627871-013,NC,trees unchanged; seasonal
+DW-627871-014,NEW,new light roof building among trees
+DW-627871-015,NC,trees unchanged; seasonal
+DW-627871-016,RENO,grey roof now bright white
+DW-627871-017,NC,existing house; seasonal change
+DW-627871-018,NC,trees and existing houses unchanged
+DW-627871-019,NC,trees unchanged
+DW-627871-020,CLR,cleared plot with partly built structure
+DW-627871-021,RENO,existing house roof being redone
+DW-627871-022,NC,trees unchanged
+DW-627871-023,NC,existing roof; lighting difference
+DW-627871-024,NC,new path in clearing; no building
+DW-627871-025,NC,ground greened; no building
+DW-627871-026,NC,trees unchanged
+DW-627871-027,NC,trees and soil; no clear building
+DW-627871-028,NC,trees unchanged
+DW-627871-029,NC,trees unchanged
+DW-627871-030,NC,existing houses unchanged
+DW-627871-031,RENO,existing long roof now blue
+DW-627871-032,NEW,bright new roof where trees were
+DW-627871-033,NC,no visible change
+DW-627871-034,NC,no visible change
+DW-627871-035,NC,dense housing unchanged
+DW-627871-036,NC,no visible change
+DW-627871-037,NC,existing white building unchanged
+DW-627871-038,NEW,small light roof appears in garden
+DW-627871-039,VEG,plantation cleared to bare soil
+DW-627871-040,NC,no visible change
+DW-627871-041,NC,no visible change
+DW-627871-042,NC,no visible change
+DW-627871-043,NC,existing grey roof unchanged
+DW-627871-044,NC,no visible change
+DW-627871-045,NC,no visible change
+DW-627892-001,CLR,trees cleared; levelled red soil plot
+DW-627892-002,NC,trees and houses unchanged
+DW-627892-003,NC,trees unchanged
+DW-627892-004,NEW,large new white roof building
+DW-627892-005,NC,existing buildings; vegetation regrowth
+DW-627892-006,CLR,foundation walls on cleared plot
+DW-627892-007,NC,trees; nearby building outside outline
+DW-627892-008,VEG,trees cleared; soil with planting rows
+DW-627892-009,NEW,new white roofs near houses
+DW-627892-010,RENO,existing house roof now white
+DW-627892-011,VEG,banana cleared to bare soil
+DW-627892-012,NC,no visible change
+DW-627892-013,RENO,existing house roof now white
+DW-627892-014,NC,no visible change
+DW-627892-015,RENO,existing roof brighter at edge
+DW-627892-016,NC,no visible change
+DW-627906-001,NC,existing house; seasonal greening
+DW-627906-002,NC,trees unchanged
+DW-627906-003,NEW,small new white roof among trees
+DW-627906-004,VEG,crop field change
+DW-627906-005,NC,trees unchanged
+DW-627906-006,RENO,blue roof now white; ground cleared
+DW-627906-007,RENO,existing grey roof now white
+DW-627906-008,VEG,plantation replanted in rows
+DW-627906-009,NC,pond and buildings unchanged
+DW-627906-010,RENO,existing roof now blue; field cleared
+DW-627906-011,NC,trees unchanged
+DW-627906-012,NC,trees unchanged; minor roof change
+DW-627906-013,CLR,construction site with partial structure
+DW-627906-014,NC,trees unchanged
+DW-627906-015,NC,trees unchanged
+DW-627906-016,NEW,new buildings on grassy plot
+DW-627906-017,NC,trees unchanged
+DW-627906-018,CLR,cleared patch with possible new structure
+DW-627906-019,NC,no visible change
+DW-627906-020,NC,no visible change
+DW-627906-021,VEG,crop field change
+DW-627906-022,NC,no visible change
+DW-627906-023,NC,no visible change
+DW-627906-024,NC,no visible change
+DW-627906-025,VEG,plantation clearing
+DW-627906-026,NC,existing building unchanged
+DW-627906-027,NC,no visible change
+DW-627906-028,NC,no visible change
+DW-627906-029,NC,no visible change
+DW-627906-030,NEW,new building on bare plot
+DW-627906-031,VEG,trees cleared; no building inside
+DW-627906-032,NC,no visible change
+DW-627906-033,NC,no visible change
+DW-627906-034,CLR,ground cleared beside factory
+DW-627906-035,NC,no visible change
+DW-627906-036,CLR,cleared ground; new house just adjacent
+DW-627906-037,NC,no visible change
+DW-627906-038,NC,no visible change
+DW-627906-039,VEG,field crop change
+DW-627906-040,VEG,grass to bare soil
+DW-627906-041,NC,no visible change
+DW-627906-042,NC,no visible change
+DW-627906-043,NC,no visible change
+DW-627906-044,NC,no visible change
+DW-627906-045,NC,no visible change
+DW-627906-046,NC,existing roof adjacent; no change inside
+DW-627906-047,NC,no visible change
+DW-627906-048,NC,no visible change
+DW-627906-049,NC,no visible change
+DW-627908-001,NC,haze in after image; no change
+DW-627908-002,NC,no visible change
+DW-627908-003,NEW,new white roofs on cleared plot
+DW-627908-004,NC,no visible change
+DW-627908-005,VEG,plantation cleared and terraced
+DW-627908-006,NC,no visible change
+DW-627908-007,NC,existing house; bare ground both dates
+DW-627908-008,CLR,cleared plot with foundation outlines
+DW-627908-009,NEW,new white roof among trees
+DW-627908-010,NC,no visible change
+DW-627908-011,NC,small clearing; no building
+DW-627908-012,NC,no visible change
+DW-627895-001,NEW,large new factory roof
+DW-627895-002,NC,no visible change
+DW-627895-003,NC,railway corridor unchanged
+DW-627895-004,NEW,new buildings on bare plot
+DW-627895-005,NC,no visible change
+DW-627895-006,NC,tree canopy change only
+DW-627895-007,VEG,trees cleared to plantation rows
+DW-627895-008,CLR,scrub cleared; levelled gravel plot
+DW-627895-009,NEW,new large shed roof
+DW-627895-010,CLR,plot with walls under construction
+DW-627895-011,VEG,vegetation cleared; no building
+DW-627895-012,NC,no visible change
+DW-627895-013,VEG,vegetation cleared to soil
+DW-627895-014,RENO,existing red roof now light
+DW-627895-015,NEW,small new light shed in tree plot
+DW-627895-016,NC,trees same; existing house at edge
+DW-627895-017,CLR,foundation/wall outline in cleared plot
+DW-627895-018,VEG,tree canopy thinning
+DW-627895-019,VEG,tree clearing; new house outside outline
+DW-627895-020,NC,same grass/trees; old before image
+DW-627895-021,NC,trees beside paddy unchanged
+DW-627895-022,VEG,tree edge beside ploughed land
+DW-627895-023,VEG,trees thinned to bare ground
+DW-627895-024,NC,trees unchanged
+DW-627895-025,NC,trees; existing house outside outline
+DW-627907-001,CLR,plantation cleared; construction site with structure
+DW-627907-002,VEG,tree thinning in garden plot
+DW-627907-003,NEW,new white-roof building in plot
+DW-627907-004,VEG,trees cleared to bare land
+DW-627907-005,VEG,canopy thinning around existing house
+DW-627907-006,NEW,new white roof building amid trees
+DW-627907-007,NEW,new long shed roof
+DW-627907-008,RENO,existing house; white roof addition
+DW-627907-009,VEG,plantation cleared to bare field
+DW-627907-010,NEW,new building on previously cleared plot
+DW-627907-011,NC,trees and existing house unchanged
+DW-627907-012,NEW,new concrete house replacing small structure
+DW-627907-013,NC,existing structures; brightness change
+DW-627907-014,CLR,trees cleared beside house; small structure
+DW-627907-015,VEG,farm field change
+DW-627907-016,VEG,tree/field edge change
+DW-627907-017,VEG,field greening
+DW-627907-018,VEG,paddy field change
+DW-627907-019,NC,trees unchanged
+DW-627907-020,NC,trees and paths unchanged
+DW-627907-021,RENO,existing building; compound wall added
+DW-627907-022,NC,existing red-roof house unchanged
+DW-627907-023,NC,field/tree edge seasonal
+DW-627907-024,VEG,plantation/field change
+DW-627907-025,VEG,minor tree thinning
+DW-627907-026,NC,trees unchanged
+DW-627907-027,NC,grass field unchanged
+DW-627907-028,NEW,new grey shed roof in plot
+DW-627907-029,NC,trees between houses unchanged
+DW-627907-030,NC,small existing shed; field seasonal
+DW-627907-031,NC,trees unchanged
+DW-627907-032,RENO,existing building roof changed
+DW-627914-001,NEW,new buildings in construction site
+DW-627914-002,NEW,small new white building amid trees
+DW-627914-003,NEW,plantation cleared; earthwork; new shed edge
+DW-627914-004,NC,trees between houses unchanged
+DW-627914-005,VEG,tree canopy change
+DW-627914-006,RENO,existing house roof now white
+DW-627914-007,NC,trees; tiny white object
+DW-627914-008,NC,trees unchanged
+DW-627914-009,VEG,tree canopy thinned/browned
+DW-627914-010,VEG,trees cut in strip
+DW-627914-011,NC,trees unchanged
+DW-627914-012,NOIMG,after image same date as before
+DW-627914-013,CLR,earthwork in housing development site
+DW-627914-014,VEG,banana plantation change
+DW-627914-015,VEG,trees cleared to bare soil
+DW-627914-016,VEG,grass plot to bare soil
+DW-627914-017,VEG,small tree clearing
+DW-627914-018,VEG,trees cleared bare strip
+DW-627914-019,VEG,tree clearing near pond
+DW-627914-020,NEW,new white building in plot
+DW-627914-021,NC,trees unchanged
+DW-627914-022,VEG,tree thinning
+DW-627914-023,NEW,new large building completed on site
+DW-627914-024,RENO,existing small building now white roof
+DW-627914-025,VEG,grass field to bare
+DW-627914-026,VEG,tree canopy change
+DW-627914-027,NC,trees; house outside outline
+DW-627914-028,NC,existing walled compound; surface change
+DW-627914-029,NC,trees unchanged
+DW-627914-030,NC,trees around existing house
+DW-627914-031,NC,trees unchanged
+DW-627914-032,NC,trees near existing house
+DW-627914-033,CLR,trees cleared plot beside housing colony
+DW-627914-034,CLR,cleared plot with layout marking
+DW-627914-035,NC,existing house; trees unchanged
+DW-627914-036,NC,trees unchanged
+DW-627914-037,VEG,tree clearing bare ground
+DW-627914-038,VEG,ploughed/cleared strip
+DW-627914-039,VEG,bare strip; new house outside outline
+DW-627914-040,NC,trees unchanged
+DW-627914-041,NC,trees unchanged
+DW-627914-042,RENO,existing structure roof changed
+DW-627914-043,NC,trees unchanged
+DW-627914-044,NC,trees unchanged
+DW-627914-045,VEG,trees thinned
+DW-627914-046,NC,trees unchanged
+DW-627914-047,NC,trees beside existing buildings
+DW-627914-048,NC,field/trees unchanged
+DW-627914-049,NC,trees unchanged
+DW-627914-050,NOIMG,before image cloud covered
+DW-627914-051,NC,beside new shed; inside trees
+DW-627914-052,NC,trees; existing structure
+DW-627914-053,NC,beside existing temple unchanged
+DW-627914-054,NC,trees unchanged
+DW-627914-055,VEG,plantation cleared and ploughed
+DW-627914-056,NOIMG,after image same date as before
+DW-627912-001,VEG,plantation strip cleared
+DW-627912-002,VEG,tree thinning
+DW-627912-003,NC,trees around existing houses
+DW-627912-004,CLR,structure being built in compound
+DW-627912-005,NC,trees among houses unchanged
+DW-627912-006,VEG,trees cleared beside brick kiln
+DW-627912-007,VEG,tree clearing
+DW-627912-008,RENO,existing small building now white roof
+DW-627912-009,NEW,rebuilt larger white house at edge
+DW-627912-010,NC,existing building; trees
+DW-627912-011,NC,trees unchanged
+DW-627912-012,NC,trees unchanged
+DW-627912-013,NC,existing building at edge
+DW-627912-014,NC,trees beside field
+DW-627897-001,NEW,trees cleared; small new white building
+DW-627897-002,CLR,trees cleared; graded bare plot
+DW-627897-003,VEG,trees cleared bare patch
+DW-627897-004,RENO,existing building roof now white
+DW-627897-005,NEW,new white building amid trees
+DW-627897-006,NEW,under-construction house completed
+DW-627897-007,VEG,tree clearing bare ground
+DW-627897-008,VEG,trees cleared/ploughed
+DW-627897-009,CLR,plot cleared beside houses
+DW-627897-010,RENO,existing roof now lighter
+DW-627897-011,NC,existing roofs; trees
+DW-627897-012,VEG,plantation field change
+DW-627897-013,NC,change just outside outline
+DW-627897-014,NC,trees unchanged
+DW-627897-015,NC,trees unchanged
+DW-627897-016,NC,trees unchanged
+DW-627897-017,NC,trees unchanged
+DW-627911-001,NEW,small new roof in garden plot
+DW-627911-002,NC,trees among houses unchanged
+DW-627911-003,NC,existing structure; trees
+DW-627911-004,NEW,new white building at edge
+DW-627911-005,RENO,existing roof now white
+DW-627911-006,NC,trees unchanged
+DW-627911-007,VEG,field now under crop rows
+DW-627911-008,CLR,trees cleared at edge of construction site
+DW-627911-009,VEG,trees cleared to bare ground no structure
+DW-627911-010,NEW,larger grey roof replaces small red roof
+DW-627911-011,VEG,paddy field crop/plastic rows
+DW-627911-012,NC,trees unchanged
+DW-627911-013,NC,field edge beside existing house unchanged
+DW-627911-014,NEW,small white structure beside large building
+DW-627911-015,NC,trees unchanged
+INF-627871-002,NEW,unroofed structure now white roofed
+INF-627871-004,NC,trees and yard no building
+INF-627871-006,NEW,walls in 2025 now white roof
+INF-627871-007,NC,same white roof both dates
+INF-627871-009,NEW,grey unfinished structure now cream roof
+INF-627871-010,NEW,new bright white building
+INF-627871-011,NEW,new white roof among trees
+INF-627871-013,NEW,new white structure blurry before
+INF-627871-014,NEW,new structure beside existing white house
+INF-627871-017,RENO,existing house roof brighter
+INF-627871-022,NEW,new light building on bare plot
+INF-627871-024,NEW,new white roof next to construction
+INF-627871-025,NEW,grey shell now white roofed
+INF-627871-032,NC,same grey building blurry before
+INF-627871-033,NC,same buildings blurry before
+INF-627871-034,NEW,new white structure where grey patch
+INF-627871-037,NEW,new small white building
+INF-627871-039,RENO,existing house roof now brighter white
+INF-627871-040,NEW,new square structure on bare ground
+INF-627871-041,NC,same grey structure both dates
+INF-627871-043,NC,same light structure both dates
+INF-627892-003,NEW,new white roof among trees
+INF-627892-005,NEW,new white building old before 2024
+INF-627892-006,NEW,walls in 2025 now roofed
+INF-627892-008,NEW,new white roof where trees
+INF-627892-010,NEW,new long white roof
+INF-627892-011,NEW,new white roof building
+INF-627892-015,NEW,construction site now white roofed building
+INF-627892-016,NEW,unfinished structure now white roof
+INF-627892-017,NEW,new white roof replaces bare structure
+INF-627892-019,NEW,two foundations now white roofed
+INF-627892-024,NEW,new white building before is 2024
+INF-627892-026,NC,white roof present both dates
+INF-627892-028,RENO,existing house roof changed
+INF-627892-031,NEW,new small white roof before 2024
+INF-627892-032,NEW,new white house among trees
+INF-627892-036,NEW,new small white roof by river
+INF-627892-038,RENO,blue-grey roof now white
+INF-627892-040,RENO,grey roof now cream same footprint
+INF-627892-041,NEW,new white roof on cleared plot
+INF-627892-042,RENO,dark roof now cream
+INF-627892-044,RENO,red roof house partly white
+INF-627892-045,RENO,grey roof now cream
+INF-627892-047,NEW,new white roof building
+INF-627892-048,NC,same white building both dates
+INF-627906-002,NEW,construction plot now white roofed
+INF-627906-004,RENO,grey roof building now white
+INF-627906-009,RENO,grey concrete roof now white
+INF-627906-013,NEW,two new white structures
+INF-627906-014,NEW,new white roofed blocks on plot
+INF-627906-015,RENO,brown roof now white
+INF-627906-017,RENO,existing house roof brighter
+INF-627906-018,RENO,existing buildings roofs whitened
+INF-627906-019,NC,same white structure both dates
+INF-627906-020,RENO,grey roof now white
+INF-627906-021,NEW,patchy unfinished structure now white roof
+INF-627906-022,NEW,patchy site now white roof
+INF-627906-023,NEW,new small white roof
+INF-627906-026,RENO,grey roof now cream
+INF-627906-027,NEW,large new building extends into trees
+INF-627906-032,RENO,existing structure roof whitened
+INF-627906-035,NEW,new white buildings on open ground
+INF-627906-036,RENO,brown roof now white
+INF-627906-037,NEW,new white roof where dark patch
+INF-627906-041,NEW,new white structure among trees
+INF-627906-042,NEW,larger new white building
+INF-627906-043,NEW,new white roof
+INF-627906-047,RENO,red-brown roof now cream
+INF-627906-049,NEW,new white roof
+INF-627906-051,NEW,unfinished site now white roof
+INF-627906-052,NEW,grey site now white roof
+INF-627906-054,NEW,new white structure among trees
+INF-627906-056,RENO,existing houses roofs changed white
+INF-627906-062,RENO,existing roof brighter
+INF-627906-068,RENO,grey roof now white
+INF-627906-071,NEW,new white roof and construction
+INF-627906-072,NEW,bare plot now walled roofed building
+INF-627906-077,NEW,new small white roof
+INF-627908-001,NEW,large new white roof
+INF-627908-003,NEW,new white building on open ground
+INF-627908-004,NEW,new white roof
+INF-627908-005,NC,same grey building
+INF-627908-007,NEW,new white roof blurry before
+INF-627908-008,NC,same houses both dates
+INF-627908-010,NC,same beige house
+INF-627908-013,NEW,new white structure among trees
+INF-627908-015,NC,same white house after May 2026
+INF-627895-001,NEW,new white building
+INF-627895-002,RENO,grey roof now white before 2023
+INF-627895-003,NEW,walls in 2025 now white roof
+INF-627895-004,NOIMG,before image blank cannot compare
+INF-627895-011,NEW,new white building on bare plot
+INF-627895-013,NEW,new white roof before 2023
+INF-627895-014,NC,same white building
+INF-627895-015,RENO,grey roof now white
+INF-627895-016,NEW,large new roof on bare plot
+INF-627895-021,RENO,existing building roof whitened
+INF-627895-023,NEW,new white structures in cleared strip
+INF-627895-024,NEW,new white building on site
+INF-627895-025,NEW,new white structure beside house
+INF-627895-026,NEW,new white roof before 2023
+INF-627895-027,RENO,grey roof now white
+INF-627895-029,RENO,grey-blue roof now white
+INF-627895-030,RENO,existing roofs now white
+INF-627895-035,NC,same light building
+INF-627895-041,RENO,grey roof now cream
+INF-627895-043,NEW,new white structure on bare ground
+INF-627895-044,NEW,new small white roof
+INF-627895-045,NEW,new white structure beside blue roof
+INF-627895-048,NC,same white building
+INF-627895-050,CLR,unfinished structure still under construction
+INF-627907-001,NOIMG,before image blank over outline
+INF-627907-004,NC,same building both dates
+INF-627907-008,RENO,grey roof now white
+INF-627907-010,NEW,new white roofs on plot
+INF-627907-012,NC,same grey structure hazy after
+INF-627907-013,NEW,new beige structure where trees
+INF-627907-015,NEW,new white roof among trees
+INF-627907-021,RENO,existing roof brighter white
+INF-627907-022,NOIMG,after image hazy cloud over outline
+INF-627907-025,NEW,new white roof
+INF-627907-030,NC,same building both dates
+INF-627907-031,NEW,new white roof
+INF-627907-033,NC,same structures both dates
+INF-627907-035,NEW,new small white structure
+INF-627907-039,NEW,new white building where trees
+INF-627907-040,RENO,grey roof now white
+INF-627907-041,NEW,new white roof over earlier partial structure
+INF-627907-046,NC,same textured patch beside houses
+INF-627907-051,NEW,small new grey roof on bare plot
+INF-627907-054,NEW,new white building on earlier bare ground
+INF-627907-057,NOIMG,2026 image covered by cloud
+INF-627907-058,NEW,new white building on bare plot
+INF-627907-059,RENO,existing roof now brighter white
+INF-627907-064,NC,same building both dates
+INF-627907-065,NEW,new small white roof among trees
+INF-627914-004,NEW,new white roof beside existing house
+INF-627914-005,RENO,existing building roof tone changed
+INF-627914-007,RENO,grey roof now bright white
+INF-627914-008,RENO,existing building roof brighter
+INF-627914-009,NEW,new small white roof in trees
+INF-627914-010,RENO,existing roof now white
+INF-627914-011,NEW,new white building on bare plot
+INF-627914-012,NEW,new white roof over earlier structure
+INF-627914-014,RENO,existing grey roof now white
+INF-627914-016,NEW,new white building on bare plot
+INF-627914-019,NEW,new grey roof building on bare plot
+INF-627914-020,NEW,partly built structure now roofed white
+INF-627914-022,RENO,existing pale roof now white
+INF-627914-023,RENO,existing building roof now white
+INF-627914-025,NC,same small roof both dates
+INF-627914-026,RENO,existing brown roof now white
+INF-627914-028,RENO,existing building roof brighter
+INF-627914-029,RENO,existing grey roof now white
+INF-627914-030,NEW,roofless structure now roofed white
+INF-627914-033,NC,trees both dates
+INF-627914-035,RENO,existing grey roof now white
+INF-627914-036,NC,road strip along railway widened
+INF-627914-037,RENO,existing building roof brighter
+INF-627914-041,RENO,existing structure roof tone changed
+INF-627914-042,NEW,new white roof among houses
+INF-627914-043,NEW,new white roof on small plot
+INF-627914-046,NEW,new pale roof where trees were
+INF-627914-047,RENO,existing grey roof now white
+INF-627914-048,NC,same buildings slight offset
+INF-627914-049,NC,same grey building both dates
+INF-627914-058,NC,same small grey structure
+INF-627914-059,NC,same small building both dates
+INF-627914-063,NEW,new small white roof on bare plot
+INF-627914-065,CLR,unroofed walls on cleared ground
+INF-627914-067,NEW,new pale roof added in compound
+INF-627914-068,NC,same grey roof both dates
+INF-627914-071,CLR,walled plots cleared and levelled
+INF-627914-072,NC,same building lighting change
+INF-627914-073,RENO,grey roof now white
+INF-627914-077,NEW,new white roof where trees were
+INF-627914-078,NEW,new white building among trees
+INF-627914-079,NC,same small buildings both dates
+INF-627914-082,RENO,existing grey roof now white
+INF-627914-084,CLR,buildings under construction on bare plot
+INF-627914-085,NEW,new white roof on small plot
+INF-627914-086,NEW,small new structure on brown plot
+INF-627914-088,NEW,new white roof among trees
+INF-627914-089,RENO,existing brown roof now white
+INF-627914-090,RENO,existing roof now white
+INF-627914-095,RENO,existing roof colour changed
+INF-627914-101,RENO,existing grey roof now white
+INF-627914-106,RENO,existing buildings roofs brighter
+INF-627914-113,NC,same grey building both dates
+INF-627914-115,NC,same roofs both dates
+INF-627914-116,RENO,existing pale roof brighter
+INF-627912-001,RENO,red roof re-sheeted silver
+INF-627912-004,RENO,existing building roof changed
+INF-627912-006,NEW,construction site now large white building
+INF-627912-007,RENO,existing small structures roof brightened
+INF-627912-011,RENO,existing grey roof now white
+INF-627912-012,RENO,dark roof now pale
+INF-627912-013,NEW,new white roof on bare plot
+INF-627912-014,NC,same structure both dates
+INF-627912-015,RENO,existing roof now white
+INF-627912-016,RENO,existing building roof changed
+INF-627912-019,RENO,dark roof replaced pale
+INF-627912-020,RENO,existing roof now white
+INF-627912-021,RENO,existing pale roof brighter
+INF-627912-024,RENO,existing grey roof now white
+INF-627912-025,NC,same grey structure both dates
+INF-627912-030,CLR,unroofed walls on cleared plot
+INF-627912-031,RENO,existing building roof brighter
+INF-627912-032,RENO,existing grey roof now white
+INF-627912-034,RENO,existing structure roof now white
+INF-627912-035,NC,same white structure both dates
+INF-627912-039,NEW,new roof on bare ground near factory
+INF-627912-040,RENO,existing grey roof now white
+INF-627912-041,RENO,existing roof brighter
+INF-627912-042,NEW,new white roof where trees were
+INF-627912-044,NEW,new pale roof beside existing house
+INF-627912-045,NEW,new white roofs in plot
+INF-627912-050,RENO,existing pale roof brighter
+INF-627912-054,NEW,factory shed extended over bare ground
+INF-627897-003,NEW,new white roof on bare plot
+INF-627897-004,NEW,walls now roofed white
+INF-627897-008,RENO,existing roof now white
+INF-627897-009,RENO,existing grey roof now white
+INF-627897-010,RENO,existing roof brighter
+INF-627897-011,NEW,new white roof on bare plot
+INF-627897-014,NC,same grey roof both dates
+INF-627897-015,RENO,existing roof now white
+INF-627897-017,NC,same pale roof both dates
+INF-627897-019,NEW,new white roof in trees
+INF-627897-023,RENO,existing grey roof now white
+INF-627897-025,RENO,existing grey roof now white
+INF-627897-028,RENO,existing buildings roofs brighter
+INF-627897-029,RENO,existing grey roof now white
+INF-627897-031,NEW,new white building on brown plot
+INF-627897-034,RENO,existing roof now white
+INF-627897-036,RENO,existing building roof brighter
+INF-627897-042,RENO,existing grey roof now white
+INF-627897-044,RENO,existing buildings roofs brighter
+INF-627897-051,RENO,existing grey roof now white
+INF-627897-052,RENO,existing grey roof now white
+INF-627897-054,RENO,existing grey roof now white
+INF-627897-055,NC,same building both dates
+INF-627911-001,NEW,new white roof on cleared plot
+INF-627911-003,RENO,existing grey roof now white
+INF-627911-004,NEW,walls now roofed white
+INF-627911-007,NEW,new white building in walled plot
+INF-627911-008,NEW,new white roof on brown plot
+INF-627911-012,NEW,new white roof on cleared plot
+INF-627911-013,RENO,existing grey roof now white
+INF-627911-017,NC,same structure both dates
+INF-627911-018,NEW,new white building on bare plot
+INF-627911-022,NEW,new white roof on bare plot
+INF-627911-023,RENO,existing roof brighter
+INF-627911-024,NEW,new white building on bare plot
+INF-627911-028,NEW,new concrete building replacing old plot
+INF-627911-030,NEW,partly built structure now roofed
+INF-627911-031,CLR,large site cleared with foundation grid
+INF-627911-032,NEW,new white roof where trees were
+INF-627911-034,NC,same white building both dates
+INF-627911-036,RENO,existing grey roof now white
+INF-627911-038,RENO,existing small roof now white
+INF-627911-047,CLR,unroofed structure walls on plot

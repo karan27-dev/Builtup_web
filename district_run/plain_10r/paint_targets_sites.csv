@@ -1,0 +1,367 @@
+id,br,village,label,category,a,area_m2,note
+DW-628210-003,A,Kadakkarappally,RENO,repaint,0.631,3700,red roof replaced by grey/white roof same spot
+DW-628210-004,A,Kadakkarappally,CLR,new_construction,0.398,3100,vegetated plot cleared; material/structure appearing
+DW-628210-007,A,Kadakkarappally,NEW,new_construction,0.721,1900,small new white roof in trees
+DW-628210-014,A,Kadakkarappally,CLR,new_construction,0.759,1400,garden cleared to bare plot by water
+DW-628210-017,A,Kadakkarappally,CLR,new_construction,0.413,800,trees cut; bare levelled plot near houses
+DW-628146-001,A,Vadakkemuri (Part),RENO,repaint,0.801,1900,existing grey roof now white
+DW-628509-008,A,Menamkulam,NEW,new_construction,0.869,3000,small new grey/white roof among trees
+DW-627178-004,A,Peralam,NEW,new_construction,0.951,5400,foundation in 2025 now roofed building
+DW-627178-008,A,Peralam,CLR,new_construction,0.882,4600,trees cleared; bare plot with small structure
+DW-627178-012,A,Peralam,RENO,repaint,0.849,2500,dark roof now white same spot
+DW-627178-014,A,Peralam,RENO,repaint,0.954,2400,existing house roof brighter
+DW-627178-016,A,Peralam,CLR,new_construction,0.715,2000,levelled bare plot by road
+DW-627178-017,A,Peralam,RENO,repaint,0.577,1700,existing house roof changed colour
+DW-627178-027,A,Peralam,RENO,repaint,0.352,500,red roof now grey same footprint
+DW-628144-004,A,Vadayar,NEW,new_construction,0.977,3600,earthwork and new white building at edge
+DW-628144-005,A,Vadayar,CLR,new_construction,0.699,3400,excavation and levelled building site
+DW-628144-006,A,Vadayar,NEW,new_construction,0.949,2900,new white roofs among trees
+DW-628144-007,A,Vadayar,NEW,new_construction,0.994,2800,new white buildings completed
+DW-628144-011,A,Vadayar,CLR,new_construction,0.286,1000,trees cleared; white materials/small structure
+DW-628144-012,A,Vadayar,NEW,new_construction,0.864,1000,new building on previously bare plot
+DW-628151-001,A,Kallara,CLR,new_construction,0.971,9200,trees cleared; walled levelled plot
+DW-628151-002,A,Kallara,NEW,new_construction,0.952,7700,new roofed structures in grove
+DW-628151-010,A,Kallara,RENO,repaint,0.891,600,small annex of existing house rebuilt
+DW-628151-011,A,Kallara,NEW,new_construction,0.974,600,new white roof building
+DW-627341-004,A,Onchiam,NEW,new_construction,0.883,7100,new white roof amid trees
+DW-627341-006,A,Onchiam,NEW,new_construction,0.727,6300,new small white roof
+DW-627341-007,A,Onchiam,NEW,new_construction,0.901,5900,new building on cleared plot
+DW-627341-008,A,Onchiam,RENO,repaint,0.771,5200,existing roof now white; grass
+DW-627341-009,A,Onchiam,RENO,repaint,0.821,4600,existing roofs changed colour
+DW-627341-010,A,Onchiam,RENO,repaint,0.955,3900,grey roof now white same spot
+DW-627341-012,A,Onchiam,RENO,repaint,0.741,3700,existing roofs changed tone
+DW-627341-013,A,Onchiam,NEW,new_construction,0.864,3500,new white building with compound
+DW-627341-014,A,Onchiam,RENO,repaint,0.588,2700,existing roof recoloured
+DW-627341-015,A,Onchiam,NEW,new_construction,0.703,2600,new white roof in trees
+DW-627341-018,A,Onchiam,CLR,new_construction,0.91,2200,levelled bare building plot among houses
+DW-627341-019,A,Onchiam,NEW,new_construction,0.856,1900,2025 site now roofed white building
+DW-627341-020,A,Onchiam,RENO,repaint,0.797,1900,existing house; slight extension/roof change
+DW-627341-021,A,Onchiam,CLR,new_construction,0.773,1800,light cleared ground/material in tree patch
+DW-627341-023,A,Onchiam,NEW,new_construction,0.573,1700,new brown roof amid trees
+DW-627341-025,A,Onchiam,CLR,new_construction,0.906,1600,rectangular levelled bare plot
+DW-627341-027,A,Onchiam,NEW,new_construction,0.422,1300,new white roof at outline corner
+DW-627341-028,A,Onchiam,RENO,repaint,0.636,1300,existing roof turned white
+DW-627341-032,A,Onchiam,NEW,new_construction,0.75,1000,small new white roof in trees
+DW-627341-034,A,Onchiam,CLR,new_construction,0.752,800,cleared plot with material
+DW-627341-035,A,Onchiam,CLR,new_construction,0.694,700,ground cleared; structure being rebuilt
+DW-627341-038,A,Onchiam,CLR,new_construction,0.826,600,cleared bare plot beside new house
+DW-628147-001,A,Naduvile (Part),NEW,new_construction,0.963,2800,new white roof in trees
+DW-628207-010,A,Panavally,NEW,new_construction,0.14,700,small new white roof at edge
+INF-628210-002,B,Kadakkarappally,NEW,new_construction,,400,new white roof building
+INF-628210-004,B,Kadakkarappally,RENO,repaint,,400,existing teal roof now white
+INF-628210-005,B,Kadakkarappally,NEW,new_construction,,600,2025 foundation now white building
+INF-628210-006,B,Kadakkarappally,NEW,new_construction,,1200,new long white building
+INF-628210-007,B,Kadakkarappally,NEW,new_construction,,500,new white roof amid trees
+INF-628210-008,B,Kadakkarappally,NEW,new_construction,,600,partial 2025 structure now complete building
+INF-628210-009,B,Kadakkarappally,NEW,new_construction,,1400,new white roofs beside old house
+INF-628210-010,B,Kadakkarappally,RENO,repaint,,300,existing house roof now white
+INF-628210-011,B,Kadakkarappally,RENO,repaint,,400,same footprint grey to white roof
+INF-628210-014,B,Kadakkarappally,RENO,repaint,,400,same footprint grey to cream roof
+INF-628210-020,B,Kadakkarappally,NEW,new_construction,,800,new white roof on cleared spot
+INF-628210-021,B,Kadakkarappally,CLR,new_construction,,400,cleared light patch among trees
+INF-628210-022,B,Kadakkarappally,RENO,repaint,,400,same building roof colour change
+INF-628210-023,B,Kadakkarappally,RENO,repaint,,900,existing building roof turned white
+INF-628210-024,B,Kadakkarappally,NEW,new_construction,,400,2025 partial structure now roofed
+INF-628210-027,B,Kadakkarappally,RENO,repaint,,400,existing building roof brighter
+INF-628210-028,B,Kadakkarappally,RENO,repaint,,700,existing buildings roof colour change
+INF-628210-031,B,Kadakkarappally,NEW,new_construction,,400,new light roof on empty plot
+INF-628210-036,B,Kadakkarappally,CLR,new_construction,,400,trees cleared light ground patch
+INF-628210-038,B,Kadakkarappally,RENO,repaint,,1000,existing house roof now white
+INF-628210-039,B,Kadakkarappally,NEW,new_construction,,500,new white roof on cleared spot
+INF-628210-044,B,Kadakkarappally,RENO,repaint,,600,existing house roof now white
+INF-628210-047,B,Kadakkarappally,RENO,repaint,,500,existing building roof now white
+INF-628210-048,B,Kadakkarappally,RENO,repaint,,700,existing buildings roofs now white
+INF-628210-049,B,Kadakkarappally,NEW,new_construction,,500,new roof on vegetated plot
+INF-628146-001,B,Vadakkemuri (Part),RENO,repaint,,500,grey roof now white same footprint
+INF-628146-004,B,Vadakkemuri (Part),RENO,repaint,,600,grey roof now white same footprint
+INF-628146-006,B,Vadakkemuri (Part),NEW,new_construction,,600,new white roof amid trees
+INF-628146-007,B,Vadakkemuri (Part),NEW,new_construction,,400,new white roof between houses
+INF-628146-011,B,Vadakkemuri (Part),NEW,new_construction,,1400,new white roof on tree plot
+INF-628146-013,B,Vadakkemuri (Part),RENO,repaint,,400,same building roof brighter
+INF-628146-015,B,Vadakkemuri (Part),RENO,repaint,,500,existing house roof change
+INF-628146-016,B,Vadakkemuri (Part),RENO,repaint,,400,small existing structure now white roof
+INF-628146-018,B,Vadakkemuri (Part),NEW,new_construction,,1500,large new white roof beside houses
+INF-628146-019,B,Vadakkemuri (Part),RENO,repaint,,400,brown roof now grey/white
+INF-628146-020,B,Vadakkemuri (Part),RENO,repaint,,600,dark roof now white
+INF-628146-022,B,Vadakkemuri (Part),RENO,repaint,,800,grey structure now white roof
+INF-628146-023,B,Vadakkemuri (Part),NEW,new_construction,,500,new small roof amid trees
+INF-628146-025,B,Vadakkemuri (Part),RENO,repaint,,700,existing house roof now white
+INF-628146-033,B,Vadakkemuri (Part),RENO,repaint,,700,existing small roof brighter
+INF-628146-036,B,Vadakkemuri (Part),NEW,new_construction,,600,2025 foundation now white roof
+INF-628146-038,B,Vadakkemuri (Part),RENO,repaint,,800,existing house roof colour change
+INF-628146-040,B,Vadakkemuri (Part),RENO,repaint,,500,existing house roof brighter
+INF-628509-008,B,Menamkulam,NEW,new_construction,,1100,2025 construction now white building
+INF-628509-009,B,Menamkulam,NEW,new_construction,,900,2025 plot now white building
+INF-628509-010,B,Menamkulam,NEW,new_construction,,300,new white roof on green spot
+INF-628509-013,B,Menamkulam,NEW,new_construction,,800,new building on bare plot
+INF-628509-014,B,Menamkulam,RENO,repaint,,900,existing long roof now white
+INF-628509-016,B,Menamkulam,RENO,repaint,,300,existing structure roof change
+INF-628509-017,B,Menamkulam,NEW,new_construction,,400,new white building with materials
+INF-628509-018,B,Menamkulam,NEW,new_construction,,400,new white roof amid trees
+INF-628509-023,B,Menamkulam,NEW,new_construction,,400,new white roof on cleared plot
+INF-628509-024,B,Menamkulam,RENO,repaint,,400,grey roof now white same footprint
+INF-628509-031,B,Menamkulam,NEW,new_construction,,1000,new white building on bare plot
+INF-628509-034,B,Menamkulam,RENO,repaint,,400,grey roof now white
+INF-628509-036,B,Menamkulam,NEW,new_construction,,900,new large white building in trees
+INF-628509-037,B,Menamkulam,RENO,repaint,,300,existing building roof now white
+INF-628509-041,B,Menamkulam,RENO,repaint,,400,grey structure now white roof
+INF-628509-042,B,Menamkulam,NEW,new_construction,,600,new white building on bare plot
+INF-628509-045,B,Menamkulam,RENO,repaint,,500,existing roof now white
+INF-628509-049,B,Menamkulam,NEW,new_construction,,600,partial 2025 structure now roofed building
+INF-628509-050,B,Menamkulam,RENO,repaint,,400,dark roof now white
+INF-628509-051,B,Menamkulam,NEW,new_construction,,400,2025 frame now roofed building
+INF-628509-053,B,Menamkulam,RENO,repaint,,400,grey roof now white
+INF-628509-058,B,Menamkulam,NEW,new_construction,,400,new white roof on bare plot
+INF-628509-059,B,Menamkulam,RENO,repaint,,800,existing roof change plus small extension
+INF-628509-060,B,Menamkulam,NEW,new_construction,,400,new white roof in trees
+INF-628509-062,B,Menamkulam,NEW,new_construction,,600,new white roof on bare ground
+INF-628509-065,B,Menamkulam,RENO,repaint,,400,existing building roof brighter
+INF-628509-066,B,Menamkulam,CLR,new_construction,,900,plot cleared and levelled
+INF-628509-067,B,Menamkulam,NEW,new_construction,,800,new building on open plot
+INF-628509-072,B,Menamkulam,NEW,new_construction,,400,new white roof amid trees
+INF-628509-080,B,Menamkulam,RENO,repaint,,300,existing small structure roof change
+INF-628509-084,B,Menamkulam,CLR,new_construction,,5000,large plot levelled bare near housing
+INF-628509-085,B,Menamkulam,NEW,new_construction,,600,new grey roof on bare plot
+INF-628509-092,B,Menamkulam,NEW,new_construction,,1400,two new white buildings in trees
+INF-628509-097,B,Menamkulam,RENO,repaint,,400,existing structure roof now white
+INF-628509-098,B,Menamkulam,NEW,new_construction,,500,new white roof building
+INF-628509-099,B,Menamkulam,NEW,new_construction,,400,new white roof beside blue roof
+INF-628509-106,B,Menamkulam,CLR,new_construction,,900,trees cleared bare plot by road
+INF-628509-109,B,Menamkulam,NEW,new_construction,,600,2025 foundation now white roof
+INF-628509-111,B,Menamkulam,NEW,new_construction,,300,new light roof in trees
+INF-628509-112,B,Menamkulam,NEW,new_construction,,1800,plot cleared plus new white roof
+INF-628509-113,B,Menamkulam,RENO,repaint,,300,existing white house small expansion
+INF-628509-114,B,Menamkulam,RENO,repaint,,300,small grey structure now white
+INF-628509-115,B,Menamkulam,RENO,repaint,,300,existing house extended
+INF-628509-116,B,Menamkulam,NEW,new_construction,,300,white roof where trees were
+INF-628509-117,B,Menamkulam,NEW,new_construction,,300,new white building in tree cover
+INF-628509-118,B,Menamkulam,NEW,new_construction,,400,white roof replaces grey patch
+INF-628509-121,B,Menamkulam,NEW,new_construction,,500,new white roof north of existing house
+INF-628509-122,B,Menamkulam,NEW,new_construction,,400,new light roof in vacant plot
+INF-628509-123,B,Menamkulam,NEW,new_construction,,400,new white building among trees
+INF-628509-125,B,Menamkulam,CLR,new_construction,,1400,trees and old structure cleared levelled plot
+INF-628509-126,B,Menamkulam,RENO,repaint,,400,existing white structure brighter roof
+INF-628509-129,B,Menamkulam,NEW,new_construction,,400,white roof where trees were
+INF-628509-136,B,Menamkulam,CLR,new_construction,,400,cleared plot with bare earth
+INF-628509-139,B,Menamkulam,NEW,new_construction,,400,new white roof among cluster
+INF-628509-141,B,Menamkulam,NEW,new_construction,,400,new white building near road
+INF-628509-142,B,Menamkulam,NEW,new_construction,,600,new white roof in tree area
+INF-628509-147,B,Menamkulam,CLR,new_construction,,400,plot cleared to bare light soil
+INF-628509-149,B,Menamkulam,NEW,new_construction,,500,new white roofs on bare ground
+INF-628509-151,B,Menamkulam,NEW,new_construction,,300,new white roof among trees
+INF-628509-155,B,Menamkulam,NEW,new_construction,,500,new white roof on dark plot
+INF-628509-158,B,Menamkulam,NEW,new_construction,,300,small new white roof
+INF-628509-167,B,Menamkulam,NEW,new_construction,,400,new white roof where trees were
+INF-628509-174,B,Menamkulam,CLR,new_construction,,300,trees cleared bare plot in residential area
+INF-628509-179,B,Menamkulam,NEW,new_construction,,1200,two new white buildings
+INF-628509-192,B,Menamkulam,NEW,new_construction,,700,new white building near road
+INF-628509-193,B,Menamkulam,NEW,new_construction,,400,new white building in trees
+INF-628509-197,B,Menamkulam,NEW,new_construction,,300,new grey roof structure
+INF-628509-203,B,Menamkulam,NEW,new_construction,,600,unroofed structure now roofed white
+INF-628509-205,B,Menamkulam,NEW,new_construction,,300,new roof where trees were
+INF-628509-211,B,Menamkulam,NEW,new_construction,,500,new grey-white building
+INF-628509-213,B,Menamkulam,NEW,new_construction,,1300,new grey shed and beach clearing
+INF-628509-225,B,Menamkulam,NEW,new_construction,,500,new white roof among trees
+INF-628509-230,B,Menamkulam,NEW,new_construction,,300,new small white building on bare land
+INF-628509-243,B,Menamkulam,NEW,new_construction,,600,new white roof among trees
+INF-628509-244,B,Menamkulam,CLR,new_construction,,400,small plot cleared bare near houses
+INF-628509-246,B,Menamkulam,NEW,new_construction,,300,new white roof in sandy area
+INF-628509-251,B,Menamkulam,NEW,new_construction,,300,new light-grey roof
+INF-628509-261,B,Menamkulam,NEW,new_construction,,700,foundation site now multi-storey building
+INF-628509-264,B,Menamkulam,NEW,new_construction,,400,new white-grey roof
+INF-628509-273,B,Menamkulam,CLR,new_construction,,1600,trees cleared long bare plot
+INF-628509-276,B,Menamkulam,NEW,new_construction,,400,new grey roof building
+INF-628509-278,B,Menamkulam,RENO,repaint,,500,existing house minor extension or change
+INF-628509-293,B,Menamkulam,RENO,repaint,,500,existing building roof brightened
+INF-628509-304,B,Menamkulam,NEW,new_construction,,300,new small white structure
+INF-628509-311,B,Menamkulam,NEW,new_construction,,400,small new white roof by road
+INF-628509-313,B,Menamkulam,CLR,new_construction,,700,trees cleared bare soil plot
+INF-628509-314,B,Menamkulam,NEW,new_construction,,500,old house replaced by concrete building
+INF-628509-321,B,Menamkulam,NEW,new_construction,,400,new grey-white roofs in trees
+INF-628509-323,B,Menamkulam,NEW,new_construction,,300,new white roof among houses
+INF-628509-326,B,Menamkulam,NEW,new_construction,,1000,new grey roof in west part
+INF-628509-329,B,Menamkulam,CLR,new_construction,,300,trees cleared bare plot
+INF-627178-005,B,Peralam,RENO,repaint,,500,grey roof now white sheet
+INF-627178-007,B,Peralam,RENO,repaint,,400,brown roof now white after Oct2025
+INF-627178-010,B,Peralam,RENO,repaint,,600,red roof replaced white same footprint
+INF-627178-015,B,Peralam,NEW,new_construction,,700,unroofed structure now concrete roofed
+INF-627178-017,B,Peralam,NEW,new_construction,,500,new concrete structure on bare plot
+INF-628144-002,B,Vadayar,NEW,new_construction,,2600,old buildings replaced large white shed
+INF-628144-003,B,Vadayar,NEW,new_construction,,500,new white roof over grey slab
+INF-628144-004,B,Vadayar,NEW,new_construction,,700,larger new white building
+INF-628144-005,B,Vadayar,NEW,new_construction,,1000,grey structure now white roofed building
+INF-628144-006,B,Vadayar,NEW,new_construction,,400,new white roof where trees were
+INF-628144-007,B,Vadayar,RENO,repaint,,800,tiled roof replaced white sheet
+INF-628144-009,B,Vadayar,NEW,new_construction,,600,new white building by road
+INF-628144-010,B,Vadayar,NEW,new_construction,,300,new white roof
+INF-628144-011,B,Vadayar,RENO,repaint,,300,existing grey building now white roof
+INF-628144-016,B,Vadayar,NEW,new_construction,,1600,old buildings replaced large white building
+INF-628144-017,B,Vadayar,NEW,new_construction,,500,new white roof near paddy
+INF-628144-020,B,Vadayar,NEW,new_construction,,500,new white roof where trees were
+INF-628144-021,B,Vadayar,NEW,new_construction,,400,new white house on brown patch
+INF-628144-022,B,Vadayar,RENO,repaint,,400,existing building roof now white
+INF-628144-024,B,Vadayar,NEW,new_construction,,600,new white roof
+INF-628144-027,B,Vadayar,NEW,new_construction,,700,new larger white building
+INF-628144-028,B,Vadayar,NEW,new_construction,,400,new white roof
+INF-628144-032,B,Vadayar,NEW,new_construction,,900,new building larger than before
+INF-628144-038,B,Vadayar,NEW,new_construction,,500,new roofs on bare ground
+INF-628144-041,B,Vadayar,NEW,new_construction,,800,new white roof
+INF-628144-045,B,Vadayar,RENO,repaint,,500,existing structure roof changed
+INF-628144-046,B,Vadayar,NEW,new_construction,,500,new white roof by road
+INF-628144-047,B,Vadayar,NEW,new_construction,,900,new white building on bare land
+INF-628144-048,B,Vadayar,RENO,repaint,,400,grey roof now whiter
+INF-628144-050,B,Vadayar,NEW,new_construction,,500,grey shell now white roofed building
+INF-628144-051,B,Vadayar,RENO,repaint,,500,existing building roof now white
+INF-628144-052,B,Vadayar,NEW,new_construction,,400,new white building on bare plot
+INF-628144-054,B,Vadayar,NEW,new_construction,,900,new white roof south part
+INF-628144-056,B,Vadayar,NEW,new_construction,,400,new white roof among trees
+INF-628144-058,B,Vadayar,NEW,new_construction,,800,new white roof on plot
+INF-628144-059,B,Vadayar,NEW,new_construction,,800,new building under construction
+INF-628144-062,B,Vadayar,NEW,new_construction,,300,new white roof on bare plot
+INF-628144-065,B,Vadayar,RENO,repaint,,700,existing grey structure now white
+INF-628144-067,B,Vadayar,NEW,new_construction,,300,new white building
+INF-628144-070,B,Vadayar,NEW,new_construction,,800,new long white shed
+INF-628144-071,B,Vadayar,NEW,new_construction,,700,larger new white building
+INF-628144-072,B,Vadayar,NEW,new_construction,,500,new white roof
+INF-628144-079,B,Vadayar,RENO,repaint,,400,existing building roof changed
+INF-628144-080,B,Vadayar,NEW,new_construction,,400,new white roof where trees were
+INF-628144-081,B,Vadayar,RENO,repaint,,600,brown roof partly white sheet
+INF-628144-084,B,Vadayar,NEW,new_construction,,300,new small white roof
+INF-628144-085,B,Vadayar,NEW,new_construction,,400,new small grey-white roof
+INF-628144-089,B,Vadayar,RENO,repaint,,400,brown roof now white
+INF-628144-096,B,Vadayar,NEW,new_construction,,900,new white roof and structure
+INF-628144-098,B,Vadayar,NEW,new_construction,,1300,new white building
+INF-628144-100,B,Vadayar,RENO,repaint,,400,grey roof now white
+INF-628144-102,B,Vadayar,RENO,repaint,,500,brown roof partly white
+INF-628144-106,B,Vadayar,RENO,repaint,,500,grey roof now white
+INF-628144-108,B,Vadayar,RENO,repaint,,400,existing roof colour changed
+INF-628144-112,B,Vadayar,NEW,new_construction,,400,new white roof on brown patch
+INF-628144-113,B,Vadayar,NEW,new_construction,,800,new white buildings
+INF-628144-117,B,Vadayar,RENO,repaint,,400,tiled roof now white
+INF-628144-121,B,Vadayar,NEW,new_construction,,400,new dark roof on bare plot
+INF-628144-124,B,Vadayar,RENO,repaint,,300,existing small structure roof changed
+INF-628144-129,B,Vadayar,NEW,new_construction,,1000,new white building on bare plot
+INF-628144-130,B,Vadayar,NEW,new_construction,,400,new roof on brown patch
+INF-628144-133,B,Vadayar,RENO,repaint,,400,grey roof now white
+INF-628144-155,B,Vadayar,RENO,repaint,,400,grey roof now white
+INF-628151-001,B,Kallara,NEW,new_construction,,1100,large new white roofs on bare plot
+INF-628151-003,B,Kallara,NEW,new_construction,,400,new white roof where trees were
+INF-628151-006,B,Kallara,NEW,new_construction,,400,new white roof
+INF-628151-007,B,Kallara,NEW,new_construction,,700,new white roof among trees
+INF-628151-008,B,Kallara,NEW,new_construction,,600,small house replaced larger white building
+INF-628151-012,B,Kallara,NEW,new_construction,,500,new long white roof
+INF-628151-013,B,Kallara,RENO,repaint,,700,same footprint roof now white
+INF-628151-015,B,Kallara,NEW,new_construction,,300,new small white roof
+INF-628151-016,B,Kallara,NEW,new_construction,,400,new white roof
+INF-628151-023,B,Kallara,NEW,new_construction,,400,new white roof where trees were
+INF-628151-024,B,Kallara,RENO,repaint,,400,"pale roof existed, now white"
+INF-628151-026,B,Kallara,NEW,new_construction,,300,new white roof in tree cover
+INF-628151-028,B,Kallara,NEW,new_construction,,400,new white roof on open plot
+INF-628151-029,B,Kallara,RENO,repaint,,400,"same house footprint, roof brighter"
+INF-628151-031,B,Kallara,CLR,new_construction,,300,"old house removed, plot cleared bare"
+INF-628151-033,B,Kallara,NEW,new_construction,,600,new white building among trees
+INF-628151-034,B,Kallara,RENO,repaint,,300,"grey roof existed, now white"
+INF-628151-035,B,Kallara,NEW,new_construction,,300,grey roof building on former brown plot
+INF-628151-039,B,Kallara,RENO,repaint,,500,"same white building, brighter roof"
+INF-628151-040,B,Kallara,RENO,repaint,,400,existing grey roofs turned white
+INF-628151-043,B,Kallara,RENO,repaint,,400,grey roof house now white roof
+INF-628151-048,B,Kallara,NEW,new_construction,,300,new white roof where dark trees
+INF-628151-051,B,Kallara,RENO,repaint,,400,existing small roofs now brighter white
+INF-628151-058,B,Kallara,NEW,new_construction,,600,new flat roof building in trees
+INF-628151-063,B,Kallara,NEW,new_construction,,400,new grey roof house in trees
+INF-628151-068,B,Kallara,NEW,new_construction,,300,new white roof beside existing house
+INF-628151-073,B,Kallara,NEW,new_construction,,900,walled compound built on cleared site
+INF-628151-082,B,Kallara,CLR,new_construction,,400,partly built structure on cleared plot
+INF-628151-086,B,Kallara,RENO,repaint,,400,dark roof replaced by white roof
+INF-628151-088,B,Kallara,NEW,new_construction,,400,new white roof among trees
+INF-628151-097,B,Kallara,RENO,repaint,,300,grey roof house now white roof
+INF-628151-100,B,Kallara,RENO,repaint,,300,grey roof now pale yellow
+INF-628151-108,B,Kallara,RENO,repaint,,300,"pale roof existed, now white"
+INF-628151-114,B,Kallara,NEW,new_construction,,300,new building on green plot
+INF-628211-008,B,Cherthala North (Part),NEW,new_construction,,600,small red roof replaced by large building
+INF-628211-009,B,Cherthala North (Part),RENO,repaint,,400,dark roof now white roof
+INF-628211-010,B,Cherthala North (Part),RENO,repaint,,800,dark roof now white roof
+INF-628211-011,B,Cherthala North (Part),NEW,new_construction,,900,walls in 2025 now roofed building
+INF-628211-013,B,Cherthala North (Part),RENO,repaint,,500,grey building roof now white
+INF-628211-017,B,Cherthala North (Part),NEW,new_construction,,1300,new white building on vegetated plot
+INF-628211-018,B,Cherthala North (Part),RENO,repaint,,1200,"grey roof now white, haze"
+INF-628211-023,B,Cherthala North (Part),NEW,new_construction,,600,new large roof where trees were
+INF-628211-025,B,Cherthala North (Part),RENO,repaint,,400,existing roof recoloured
+INF-627341-001,B,Onchiam,RENO,repaint,,500,"brown roof now white, same footprint"
+INF-627341-002,B,Onchiam,RENO,repaint,,600,grey flat roof now white
+INF-627341-003,B,Onchiam,RENO,repaint,,600,grey roof now white
+INF-627341-005,B,Onchiam,RENO,repaint,,700,dark roof now white sheet roof
+INF-627341-006,B,Onchiam,RENO,repaint,,700,existing roofs brighter white
+INF-627341-008,B,Onchiam,NEW,new_construction,,1300,large new building on vacant plot
+INF-627341-011,B,Onchiam,NEW,new_construction,,600,new white roof in trees
+INF-627341-014,B,Onchiam,RENO,repaint,,300,brown roof partly white now
+INF-627341-015,B,Onchiam,NEW,new_construction,,500,new white roof in tree cover
+INF-627341-022,B,Onchiam,RENO,repaint,,1100,grey roofs now white
+INF-627341-025,B,Onchiam,RENO,repaint,,400,brown roof now white
+INF-627341-030,B,Onchiam,NEW,new_construction,,600,new white roof among trees
+INF-627341-031,B,Onchiam,RENO,repaint,,500,grey roof now white
+INF-627341-036,B,Onchiam,RENO,repaint,,700,grey roofs now white
+INF-627341-040,B,Onchiam,RENO,repaint,,300,grey roof now white
+INF-627341-041,B,Onchiam,RENO,repaint,,500,brown roof now white
+INF-627341-042,B,Onchiam,NEW,new_construction,,400,new white roof in trees
+INF-627341-045,B,Onchiam,NEW,new_construction,,300,new white roof in trees
+INF-627341-049,B,Onchiam,NEW,new_construction,,600,new white building on brown plot
+INF-627341-056,B,Onchiam,NEW,new_construction,,600,"new shed added, roof changed"
+INF-627341-059,B,Onchiam,NEW,new_construction,,800,new white building beside existing roof
+INF-627341-068,B,Onchiam,RENO,repaint,,400,grey roof now white
+INF-627341-075,B,Onchiam,RENO,repaint,,300,brownish roof now pale grey
+INF-627341-082,B,Onchiam,NEW,new_construction,,1500,new white roofs among existing houses
+INF-627341-086,B,Onchiam,RENO,repaint,,1000,"roof now white, adjacent bare clearing"
+INF-627341-092,B,Onchiam,NEW,new_construction,,800,large new building in tree cover
+INF-627341-093,B,Onchiam,RENO,repaint,,300,brownish roof now white
+INF-627341-097,B,Onchiam,NEW,new_construction,,300,new building beside cleared earth
+INF-627341-099,B,Onchiam,RENO,repaint,,400,grey roof now white
+INF-627341-104,B,Onchiam,RENO,repaint,,300,existing roof now white
+INF-627341-105,B,Onchiam,RENO,repaint,,400,grey white roof now brighter
+INF-627341-108,B,Onchiam,NEW,new_construction,,400,new white building on bare plot
+INF-627341-110,B,Onchiam,RENO,repaint,,400,grey roof now white
+INF-628147-001,B,Naduvile (Part),RENO,repaint,,500,white roof recoloured pinkish
+INF-628147-002,B,Naduvile (Part),RENO,repaint,,300,pale grey roof now white
+INF-628147-004,B,Naduvile (Part),NEW,new_construction,,800,new house on bare brown plot
+INF-628147-006,B,Naduvile (Part),RENO,repaint,,400,small white roof brighter
+INF-628147-007,B,Naduvile (Part),NEW,new_construction,,2000,new white building where trees were
+INF-628147-008,B,Naduvile (Part),RENO,repaint,,700,grey roof now white
+INF-628147-009,B,Naduvile (Part),NEW,new_construction,,300,new grey roof in trees
+INF-628147-011,B,Naduvile (Part),NEW,new_construction,,300,new white roof in trees
+INF-628147-012,B,Naduvile (Part),RENO,repaint,,2300,"existing roofs now white, ground cleared"
+INF-628147-015,B,Naduvile (Part),NEW,new_construction,,600,new pale roof on dark plot
+INF-628147-016,B,Naduvile (Part),NEW,new_construction,,900,new white roof on bare plot
+INF-628147-027,B,Naduvile (Part),RENO,repaint,,600,pale roof now dark blue grey
+INF-628147-028,B,Naduvile (Part),RENO,repaint,,400,pale roof now white
+INF-628147-033,B,Naduvile (Part),RENO,repaint,,400,grey roof now white
+INF-628147-037,B,Naduvile (Part),RENO,repaint,,400,pale roof now dark plus white
+INF-628147-039,B,Naduvile (Part),RENO,repaint,,300,pale roof now white
+INF-628207-002,B,Panavally,RENO,repaint,,400,grey roof now paler
+INF-628207-005,B,Panavally,NEW,new_construction,,400,new white building on bare plot
+INF-628207-007,B,Panavally,NEW,new_construction,,300,new white building on brown plot
+INF-628207-010,B,Panavally,RENO,repaint,,400,brown roof now white
+INF-628207-011,B,Panavally,RENO,repaint,,500,"grey roof slightly larger, paler"
+INF-628207-013,B,Panavally,RENO,repaint,,800,dark roof now white
+INF-628207-014,B,Panavally,RENO,repaint,,400,pale roof now white
+INF-628207-016,B,Panavally,RENO,repaint,,400,dark roof now white grey
+INF-628207-018,B,Panavally,CLR,new_construction,,900,levelled slab on grass field
+INF-628207-021,B,Panavally,NEW,new_construction,,800,large new building replaced small shed
+INF-628207-024,B,Panavally,RENO,repaint,,500,dark roof now grey
+INF-628207-028,B,Panavally,NEW,new_construction,,400,new small white roof in trees
+INF-628207-034,B,Panavally,RENO,repaint,,300,dark roofs now white
+INF-628207-039,B,Panavally,NEW,new_construction,,400,small new white structure in trees
+INF-628207-041,B,Panavally,RENO,repaint,,400,grey roof now white
+INF-628207-042,B,Panavally,RENO,repaint,,400,grey roof now white
+INF-628207-043,B,Panavally,RENO,repaint,,500,existing roofs now white
+INF-628207-049,B,Panavally,RENO,repaint,,700,pale roof now white
+INF-628207-050,B,Panavally,RENO,repaint,,500,brown roof now pale
+INF-628207-052,B,Panavally,NEW,new_construction,,900,new grey roof in tree cover
+INF-628207-053,B,Panavally,RENO,repaint,,1000,existing roofs now white
+INF-628207-054,B,Panavally,RENO,repaint,,500,grey roof now white
+INF-628207-055,B,Panavally,RENO,repaint,,400,pale structure now white roof
+INF-628207-056,B,Panavally,RENO,repaint,,700,grey roofs now white
+INF-628207-059,B,Panavally,RENO,repaint,,500,pale roof now white sheets
+INF-628207-062,B,Panavally,NEW,new_construction,,1300,new white building among trees
+INF-628207-063,B,Panavally,RENO,repaint,,600,pale roof now white
+INF-628207-065,B,Panavally,RENO,repaint,,300,"existing roof brighter, minor change"
+INF-628207-066,B,Panavally,RENO,repaint,,500,dark roof now white

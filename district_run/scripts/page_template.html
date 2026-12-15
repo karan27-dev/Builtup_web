@@ -1,0 +1,258 @@
+<title>Ernakulam New Construction</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a geospatial analysis report for a paint-market client and the internal team
+   IDEA a survey office's district change sheet: one large dated map plate, every detected site pinned, evidence beside it
+   PICTURE the district map plate (switchable dated Sentinel-2 / Dynamic World / radar layers) with tiered site pins and village outlines, zoomable
+   COLOUR white paper, ink #14161a, backwater teal #0b5d63 leads; tiers A red, B orange, C steel blue; map plate on night slate
+   TYPE Libre Caslon Text for titles and big figures + Inter for everything else
+   LAYOUT laptop: title + figures across the top, map plate 2/3 with evidence column 1/3; phone: title, map, evidence stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1416);--ink:light-dark(#14161a,#e8eef0);--mute:light-dark(#5b6670,#9fb0b6);--rule:light-dark(#dde3e6,#24343a);--teal:light-dark(#0b5d63,#5fc3c9);--panel:light-dark(#f3f7f8,#13201f);--plate:#0d1416;--A:#d7263d;--B:#f08a24;--C:#4a90c2}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(22px,3vw,44px);padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1320px;margin:0 auto}
+h1,h2,.big{font-family:"Libre Caslon Text",Georgia,serif;letter-spacing:-.02em;line-height:1.08;font-weight:400}
+h1{font-size:clamp(30px,4vw,46px);margin:0 0 10px}
+h2{font-size:clamp(23px,2.6vw,31px);margin:0 0 6px}
+.lede{font-size:17px;max-width:74ch;margin:0;color:var(--ink)}
+.sub{color:var(--mute);font-size:14px;margin:4px 0 0}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));gap:0;margin-top:22px;border-top:1px solid var(--ink)}
+.kpi{padding:12px 14px 4px 0;border-right:1px solid var(--rule)}
+.kpi:last-child{border-right:0}
+.kpi .big{font-size:clamp(28px,3vw,38px);display:block;font-variant-numeric:tabular-nums}
+.kpi span:last-child{font-size:13px;color:var(--mute)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:baseline}
+.grid{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:22px;margin-top:20px}
+@media(max-width:980px){.grid{grid-template-columns:minmax(0,1fr)}}
+.plate{background:var(--plate);border-radius:6px;overflow:hidden;position:relative;color:#e8eef0}
+.bar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:10px;border-bottom:1px solid #24343a;background:#101b1c}
+.bar button{font:500 13px Inter,sans-serif;color:#cfe0e2;background:#18282a;border:1px solid #2b3f42;border-radius:4px;padding:7px 10px;cursor:pointer;min-height:34px}
+.bar button[aria-pressed=true]{background:#e8eef0;color:#0d1416;border-color:#e8eef0}
+.bar .sep{width:1px;height:22px;background:#2b3f42;margin:0 4px}
+.viewport{position:relative;overflow:hidden;height:min(72vh,720px);cursor:grab;touch-action:none;background:#0a1112}
+.stage{position:absolute;left:0;top:0;transform-origin:0 0}
+.stage img{display:block;max-width:none;user-select:none;-webkit-user-drag:none}
+.stage svg{position:absolute;inset:0}
+.cap{position:absolute;left:10px;bottom:10px;background:rgba(8,18,20,.86);padding:7px 10px;border-radius:4px;font-size:13px;pointer-events:none;max-width:calc(100% - 20px)}
+.zoom{position:absolute;right:10px;top:10px;display:grid;gap:6px}
+.zoom button{width:36px;height:36px;font:600 18px Inter;background:#18282a;color:#e8eef0;border:1px solid #2b3f42;border-radius:4px;cursor:pointer}
+.legend{position:absolute;right:10px;bottom:10px;background:rgba(8,18,20,.86);padding:7px 10px;border-radius:4px;font-size:13px}
+.side{display:flex;flex-direction:column;gap:14px}
+.card{border:1px solid var(--rule);border-radius:6px;padding:14px;background:var(--bg)}
+.tier{display:inline-block;font:700 13px Inter;color:#fff;border-radius:3px;padding:2px 8px;margin-right:6px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:8px}
+.pair figure{margin:0}.pair img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:3px;display:block;background:#0a1112}
+.pair figcaption{font-size:13px;color:var(--mute);margin-top:3px}
+.swipe{position:relative;aspect-ratio:1;border-radius:4px;overflow:hidden;margin-top:8px;background:#0a1112}
+.swipe img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.swipe .after{clip-path:inset(0 0 0 50%)}
+.swipe input{position:absolute;left:0;right:0;bottom:8px;width:calc(100% - 24px);margin:0 12px;accent-color:#ffd166}
+.swipe .lab{position:absolute;top:8px;font:600 12px Inter;background:rgba(8,18,20,.82);color:#fff;padding:3px 7px;border-radius:3px}
+.note{font-size:13px;padding:8px 10px;border-radius:4px;background:var(--panel);margin-top:8px}
+.warn{border-left:3px solid var(--B)}
+.ok{border-left:3px solid var(--teal)}
+dl.kv{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin:10px 0 0;font-size:14px}
+dl.kv dt{color:var(--mute)}dl.kv dd{margin:0;font-variant-numeric:tabular-nums}
+.zrow{display:grid;grid-template-columns:5.5em 1fr 3em;gap:8px;align-items:center;font-size:13px;margin-top:4px}
+.ztrack{height:8px;background:var(--panel);border-radius:4px;position:relative;overflow:hidden}
+.ztrack i{position:absolute;left:0;top:0;bottom:0;border-radius:4px}
+.ztrack b{position:absolute;top:-2px;bottom:-2px;width:1px;background:var(--ink)}
+.chart{position:relative;height:190px;margin-top:6px}.chart svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{paint-order:stroke;stroke:var(--bg);stroke-width:3px;font:12px Inter;fill:var(--mute)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{text-align:left;font-weight:600;border-bottom:1px solid var(--ink);padding:7px 8px;white-space:nowrap}
+td{border-bottom:1px solid var(--rule);padding:6px 8px;font-variant-numeric:tabular-nums}
+td.n,th.n{text-align:right}
+tr.click{cursor:pointer}tr.click:hover td{background:var(--panel)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.tabs button{font:500 14px Inter;border:1px solid var(--rule);background:var(--bg);color:var(--ink);border-radius:4px;padding:7px 12px;cursor:pointer;min-height:36px}
+.tabs button[aria-pressed=true]{background:var(--teal);color:#fff;border-color:var(--teal)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}}
+.heat td{text-align:center;font-size:13px;padding:5px 4px;border:1px solid var(--bg)}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:0 28px}
+.steps li{padding:9px 0;border-top:1px solid var(--rule);font-size:14px}
+.steps b{font-weight:600}
+.st{font:600 12px Inter;border-radius:3px;padding:1px 6px;margin-left:6px;white-space:nowrap}
+.st.done{background:color-mix(in srgb,var(--teal) 16%,transparent);color:var(--teal)}
+.st.mod{background:color-mix(in srgb,var(--B) 20%,transparent);color:light-dark(#9a4d00,#f6b36b)}
+.st.pend{background:color-mix(in srgb,var(--A) 14%,transparent);color:light-dark(#a3162a,#ff8a99)}
+.mods li{margin:6px 0}
+footer{color:var(--mute);font-size:13px}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.viewport{height:62vh}}
+</style>
+
+<section class="band"><div class="wrap">
+  <h1 id="title">Ernakulam: new construction between the 2025 and 2026 dry seasons</h1>
+  <p class="lede" id="lede"></p>
+  <p class="sub" id="meta"></p>
+  <div class="kpis" id="kpis"></div>
+
+  <div class="grid">
+    <div class="plate">
+      <div class="bar" id="layers"></div>
+      <div class="viewport" id="vp">
+        <div class="stage" id="stage"><img id="base" alt="District satellite base map"><svg id="ov"></svg></div>
+        <div class="zoom"><button id="zin" aria-label="Zoom in">+</button><button id="zout" aria-label="Zoom out">−</button><button id="zre" aria-label="Reset view" style="font-size:13px">⤢</button></div>
+        <div class="cap" id="cap"></div>
+        <div class="legend"><span class="dot" style="background:var(--A)"></span>Tier A <span class="dot" style="background:var(--B);margin-left:8px"></span>Tier B <span class="dot" style="background:var(--C);margin-left:8px"></span>Tier C</div>
+      </div>
+    </div>
+    <aside class="side" id="detail"></aside>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>Village ranking for paint-market targeting</h2>
+  <p class="sub">Ranked within terrain group, as the methodology requires: percentile of new A+B hectares, number of A+B sites and recency (share dated Jun–Nov 2026), averaged. A+B sites still need the human Wayback check before they count as confirmed.</p>
+  <div class="tabs" id="vtabs"></div>
+  <div class="scroll"><table id="vtable"></table></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>Every Tier A and B site</h2>
+  <p class="sub">Click a row to open its evidence on the map. "Wayback covers change" means the newest high-resolution capture is dated after the detected change month.</p>
+  <div class="tabs" id="stabs"></div>
+  <div class="scroll"><table id="stable"></table></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap two">
+  <div>
+    <h2>Which months were used</h2>
+    <p class="sub" id="monthsub"></p>
+    <div class="scroll"><table class="heat" id="heat"></table></div>
+  </div>
+  <div>
+    <h2>What changed from the team document</h2>
+    <p class="sub">Six small changes, all to keep precision high without losing real houses.</p>
+    <ol class="mods" id="mods"></ol>
+  </div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <h2>The 20 steps, as run on this district</h2>
+  <ol class="steps" id="steps"></ol>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="wrap">
+  <footer id="foot"></footer>
+</div></section>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const TC={A:'var(--A)',B:'var(--B)',C:'var(--C)'};
+const fmt=(x,d=0)=>x==null||isNaN(x)?'–':Number(x).toLocaleString('en-IN',{maximumFractionDigits:d,minimumFractionDigits:d});
+const mlabel=m=>m?new Date(+m.slice(0,4),+m.slice(4,6)-1,1).toLocaleString('en-GB',{month:'short',year:'numeric'}):'–';
+let D,B,sel=null,show={A:true,B:true,C:false,bound:true},layer=0,sc=1,tx=0,ty=0;
+Promise.all([fetch('data.json').then(r=>r.json()),fetch('boundaries.json').then(r=>r.json())]).then(([d,b])=>{D=d;B=b;init()});
+
+function init(){
+  const k=D.kpis;
+  $('#lede').textContent=D.lede;
+  $('#meta').textContent=D.meta;
+  $('#kpis').innerHTML=[[k.A,'Tier A sites','A'],[k.B,'Tier B sites','B'],[fmt(k.ha_AB,1),'hectares new (A+B)'],[k.villages_AB,'villages with A/B sites'],[k.C,'Tier C leads','C'],[k.rejected,'rejected by persistence / shape']]
+    .map(([v,l,t])=>`<div class="kpi"><span class="big">${esc(v)}</span><span>${t?`<span class="dot" style="background:${TC[t]}"></span>`:''}${esc(l)}</span></div>`).join('');
+  $('#layers').innerHTML=D.layers.map((l,i)=>`<button data-l="${i}" aria-pressed="${i==0}">${esc(l.name)}</button>`).join('')+
+    '<span class="sep"></span>'+['A','B','C'].map(t=>`<button data-t="${t}" aria-pressed="${show[t]}"><span class="dot" style="background:${TC[t]}"></span>${t}</button>`).join('')+
+    `<button data-t="bound" aria-pressed="true">Villages</button>`;
+  $('#layers').onclick=e=>{const b=e.target.closest('button');if(!b)return;
+    if(b.dataset.l!=null){layer=+b.dataset.l;document.querySelectorAll('[data-l]').forEach(x=>x.setAttribute('aria-pressed',x==b));setLayer()}
+    else{const t=b.dataset.t;show[t]=!show[t];b.setAttribute('aria-pressed',show[t]);drawOv()}};
+  const img=$('#base');img.width=D.img.w;img.height=D.img.h;setLayer();
+  $('#ov').setAttribute('viewBox',`0 0 ${D.img.w} ${D.img.h}`);$('#ov').setAttribute('width',D.img.w);$('#ov').setAttribute('height',D.img.h);
+  fit();drawOv();panzoom();
+  vtabs();stabs();heat();
+  $('#mods').innerHTML=D.mods.map(m=>`<li><b>${esc(m.t)}.</b> ${esc(m.d)}</li>`).join('');
+  $('#steps').innerHTML=D.steps.map((s,i)=>`<li><b>${i+1}. ${esc(s.n)}</b><span class="st ${s.s}">${{done:'done',mod:'done, modified',pend:'pending'}[s.s]}</span><br>${esc(s.d)}</li>`).join('');
+  $('#foot').innerHTML=D.foot.map(esc).join('<br>');
+  const first=D.sites.find(s=>s.tier=='A')||D.sites[0];if(first)pick(first.id,false);else $('#detail').innerHTML='<div class="card">No Tier A or B sites.</div>';
+}
+function setLayer(){const l=D.layers[layer];$('#base').src=l.file;$('#cap').textContent=l.cap}
+const X=lon=>(lon-D.bbox[0])/(D.bbox[2]-D.bbox[0])*D.img.w, Y=lat=>(D.bbox[3]-lat)/(D.bbox[3]-D.bbox[1])*D.img.h;
+function drawOv(){
+  const r=7/sc;let h='';
+  if(show.bound)h+=B.map(v=>`<path d="${v.d}" fill="none" stroke="${v.named?'#ffffff':'#8fb3b8'}" stroke-opacity="${v.named?.55:.35}" stroke-width="${1.2/sc}" ${v.named?'':`stroke-dasharray="${4/sc} ${3/sc}"`}><title>${esc(v.name)}</title></path>`).join('');
+  if(show.C)h+=D.c.map(p=>`<circle cx="${X(p[0])}" cy="${Y(p[1])}" r="${r*.55}" fill="#4a90c2" fill-opacity=".8"/>`).join('');
+  for(const t of ['B','A'])if(show[t])h+=D.sites.filter(s=>s.tier==t).map(s=>`<circle data-id="${esc(s.id)}" cx="${X(s.lon)}" cy="${Y(s.lat)}" r="${s.id==sel?r*1.6:r}" fill="${t=='A'?'#d7263d':'#f08a24'}" stroke="${s.id==sel?'#ffd166':'#fff'}" stroke-width="${(s.id==sel?3:1.4)/sc}" style="cursor:pointer"><title>${esc(s.code)} ${esc(s.village)}</title></circle>`).join('');
+  $('#ov').innerHTML=h;
+}
+function apply(){$('#stage').style.transform=`translate(${tx}px,${ty}px) scale(${sc})`}
+function fit(){const v=$('#vp');sc=Math.min(v.clientWidth/D.img.w,v.clientHeight/D.img.h);tx=(v.clientWidth-D.img.w*sc)/2;ty=(v.clientHeight-D.img.h*sc)/2;apply();if(D)drawOv()}
+function zoomAt(f,cx,cy){const n=Math.max(.05,Math.min(8,sc*f));tx=cx-(cx-tx)*n/sc;ty=cy-(cy-ty)*n/sc;sc=n;apply();drawOv()}
+function panzoom(){
+  const v=$('#vp');let drag=null,moved=false;
+  v.addEventListener('wheel',e=>{e.preventDefault();const r=v.getBoundingClientRect();zoomAt(e.deltaY<0?1.2:1/1.2,e.clientX-r.left,e.clientY-r.top)},{passive:false});
+  v.addEventListener('pointerdown',e=>{if(e.target.closest('.zoom'))return;drag=[e.clientX,e.clientY,tx,ty];moved=false;v.setPointerCapture(e.pointerId)});
+  v.addEventListener('pointermove',e=>{if(!drag)return;const dx=e.clientX-drag[0],dy=e.clientY-drag[1];if(Math.abs(dx)+Math.abs(dy)>4)moved=true;tx=drag[2]+dx;ty=drag[3]+dy;apply()});
+  v.addEventListener('pointerup',e=>{const was=drag;drag=null;if(!moved&&was){const el=document.elementFromPoint(e.clientX,e.clientY);const c=el&&el.closest('circle[data-id]');if(c)pick(c.dataset.id,false)}});
+  $('#zin').onclick=()=>zoomAt(1.5,v.clientWidth/2,v.clientHeight/2);$('#zout').onclick=()=>zoomAt(1/1.5,v.clientWidth/2,v.clientHeight/2);$('#zre').onclick=fit;
+  new ResizeObserver(()=>fit()).observe(v);
+}
+function centerOn(s){const v=$('#vp');const n=Math.max(sc,1.6);sc=n;tx=v.clientWidth/2-X(s.lon)*n;ty=v.clientHeight/2-Y(s.lat)*n;apply()}
+function pick(id,scroll=true){
+  const s=D.sites.find(x=>x.id==id);if(!s)return;sel=id;centerOn(s);drawOv();
+  const wb=s.wb||{},s2=s.s2||{};
+  const zr=D.sig.map(k=>{const z=s.z[k];const w=z==null?0:Math.max(0,Math.min(100,z/8*100));return `<div class="zrow"><span>${esc(D.signame[k])}</span><span class="ztrack"><i style="width:${w}%;background:${s.agree.includes(k)?'var(--teal)':'color-mix(in srgb,var(--mute) 45%,transparent)'}"></i><b style="left:${3/8*100}%"></b></span><span style="text-align:right">${z==null?'–':fmt(z,1)}</span></div>`}).join('');
+  const chk=(v,l)=>v==null?`${l}: not applicable`:`${l}: ${v?'passed':'failed'}`;
+  $('#detail').innerHTML=`<div class="card">
+    <div><span class="tier" style="background:${TC[s.tier]}">Tier ${esc(s.tier)}</span><b>${esc(s.village)}</b> <span class="sub" style="display:inline">${esc(s.taluk||'')} · ${esc(s.terrain)}</span></div>
+    <dl class="kv"><dt>Site</dt><dd>${esc(s.code)} · ${fmt(s.lat,5)}, ${fmt(s.lon,5)}</dd><dt>Area</dt><dd>${fmt(s.area)} m² (${fmt(s.len)} × ${fmt(s.wid)} m)</dd><dt>Change month</dt><dd>${mlabel(s.jump)} (radar step ${s.step==null?'–':fmt(s.step,1)+' dB'})</dd>
+    <dt>Persistence</dt><dd>${esc(chk(s.rc,'radar'))}; ${esc(chk(s.nc,'greenness'))}; ${esc(chk(s.dc,'Dynamic World'))}</dd><dt>Status</dt><dd>${esc(s.status)}</dd>${s.vis?`<dt>First look</dt><dd><b>${esc(s.vis.label)}</b>: ${esc(s.vis.note.replace(/^[AB]\d: /,''))}</dd>`:''}</dl>
+  </div>
+  <div class="card"><b>High-resolution before / after (Esri Wayback)</b>
+    ${wb.before&&wb.after?`<div class="swipe" id="sw"><img src="${esc(wb.before.file)}" alt="before"><img class="after" src="${esc(wb.after.file)}" alt="after"><span class="lab" style="left:8px">Before · ${esc(wb.before.date||'?')}</span><span class="lab" style="right:8px">After · ${esc(wb.after.date||'?')}</span><input type="range" min="0" max="100" value="50" aria-label="Swipe before and after"></div>
+    <div class="note ${wb.covers?'ok':'warn'}">${esc(wb.note||'')}</div>`:'<div class="note warn">No Wayback chip for this site.</div>'}
+  </div>
+  <div class="card"><b>Sentinel-2 single scenes (10 m)</b>
+    <div class="pair">${['before','after'].map(t=>s2[t]?`<figure><img src="${esc(s2[t].file)}" alt="${t}"><figcaption>${t=='before'?'Before':'After'} · ${esc(s2[t].date)}</figcaption></figure>`:`<figure><figcaption>No clear ${t} scene</figcaption></figure>`).join('')}</div>
+  </div>
+  <div class="card"><b>Signals (z-score; line marks z = 3)</b>${zr}</div>
+  <div class="card"><b>Monthly series, Apr 2024 – Nov 2026</b><div class="chart" id="ch"></div></div>`;
+  const sw=$('#sw');if(sw){const a=sw.querySelector('.after'),r=sw.querySelector('input');r.oninput=()=>a.style.clipPath=`inset(0 0 0 ${r.value}%)`}
+  chart(s);
+  if(scroll)$('#vp').scrollIntoView({behavior:'smooth',block:'start'});
+}
+function chart(s){
+  const el=$('#ch');const ser=D.series[s.id];if(!ser){el.innerHTML='<p class="sub">No series.</p>';return}
+  const draw=()=>{const W=el.clientWidth,H=el.clientHeight,L=34,R=10,rows=[['vv','VV dB','#0b5d63'],['p','DW built','#d7263d'],['n','NDVI','#3f8f3a']];const h=(H-14)/3;const n=D.months.length;
+    let g='';rows.forEach(([k,lab,col],i)=>{const v=ser[k]||[];const vals=v.filter(x=>x!=null);if(!vals.length)return;let lo=Math.min(...vals),hi=Math.max(...vals);if(hi-lo<1e-6){hi+=.5;lo-=.5}
+      const y0=i*h+4,yy=x=>y0+(h-10)-(x-lo)/(hi-lo)*(h-14),xx=j=>L+j/(n-1)*(W-L-R);
+      let d='',pen=false;v.forEach((x,j)=>{if(x==null){pen=false;return}d+=(pen?'L':'M')+xx(j).toFixed(1)+','+yy(x).toFixed(1);pen=true});
+      g+=`<text x="2" y="${y0+12}">${lab}</text><path d="${d}" fill="none" stroke="${col}" stroke-width="1.8"/>`+v.map((x,j)=>x==null?'':`<circle cx="${xx(j)}" cy="${yy(x)}" r="1.8" fill="${col}"/>`).join('')});
+    const j=D.months.indexOf(s.jump);if(j>=0){const x=L+j/(n-1)*(W-L-R);g+=`<line x1="${x}" x2="${x}" y1="0" y2="${H-14}" stroke="#ffb000" stroke-dasharray="3 3"/><text x="${Math.min(x+4,W-60)}" y="${H-2}">change</text>`}
+    [0,9,21,31].forEach(j=>{if(j<n)g+=`<text x="${L+j/(n-1)*(W-L-R)-16}" y="${H-2}">${mlabel(D.months[j]).replace(' 20',' ’')}</text>`});
+    el.innerHTML=`<svg>${g}</svg>`};
+  draw();if(window._cro)window._cro.disconnect();window._cro=new ResizeObserver(draw);window._cro.observe(el);
+}
+function vtabs(){
+  const groups=['plain','rolling','hilly'];let cur=D.villages.some(v=>v.terrain=='rolling')?'rolling':'plain';
+  const render=()=>{$('#vtabs').innerHTML=groups.map(g=>`<button data-g="${g}" aria-pressed="${g==cur}">${g[0].toUpperCase()+g.slice(1)} · ${D.villages.filter(v=>v.terrain==g).length}</button>`).join('');
+    const rows=D.villages.filter(v=>v.terrain==cur);
+    $('#vtable').innerHTML=`<thead><tr><th class="n">Rank</th><th>Village</th><th>Taluk</th><th class="n">Slope °</th><th class="n">New ha (A+B)</th><th class="n">A</th><th class="n">B</th><th class="n">C</th><th class="n">Recent share</th><th class="n">Score</th></tr></thead><tbody>`+
+      rows.map(v=>`<tr><td class="n">${v.rank_in_group}</td><td>${esc(v.village)}</td><td>${esc(v.taluk)}</td><td class="n">${fmt(v.slope_deg,1)}</td><td class="n">${fmt(v.new_ha_AB,2)}</td><td class="n">${v.tierA}</td><td class="n">${v.tierB}</td><td class="n">${v.tierC}</td><td class="n">${fmt(v.recency_share*100)}%</td><td class="n"><b>${fmt(v.score,1)}</b></td></tr>`).join('')+'</tbody>'};
+  $('#vtabs').onclick=e=>{const b=e.target.closest('button');if(b){cur=b.dataset.g;render()}};render();
+}
+function stabs(){
+  let cur='A';
+  const render=()=>{$('#stabs').innerHTML=['A','B'].map(t=>`<button data-t="${t}" aria-pressed="${t==cur}">Tier ${t} · ${D.sites.filter(s=>s.tier==t).length}</button>`).join('');
+    const rows=D.sites.filter(s=>s.tier==cur);
+    $('#stable').innerHTML=`<thead><tr><th>Site</th><th>Village</th><th class="n">Area m²</th><th>Change month</th><th>Signals agreeing</th><th class="n">Score</th><th>Wayback after</th><th>Covers change</th><th>First look</th></tr></thead><tbody>`+
+      rows.map(s=>`<tr class="click" data-id="${esc(s.id)}"><td>${esc(s.code)}</td><td>${esc(s.village)}</td><td class="n">${fmt(s.area)}</td><td>${mlabel(s.jump)}</td><td>${esc(s.agree.map(k=>D.signame[k]).join(', '))}</td><td class="n">${fmt(s.score,1)}</td><td>${esc(s.wb&&s.wb.after?s.wb.after.date:'–')}</td><td>${s.wb?(s.wb.covers?'yes':'no'):'–'}</td><td>${s.vis?esc(s.vis.label):'pending'}</td></tr>`).join('')+'</tbody>'};
+  $('#stabs').onclick=e=>{const b=e.target.closest('button');if(b){cur=b.dataset.t;render()}};
+  $('#stable').onclick=e=>{const r=e.target.closest('tr[data-id]');if(r)pick(r.dataset.id)};render();
+}
+function heat(){
+  const M=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  $('#monthsub').textContent=D.monthsub;
+  $('#heat').innerHTML=`<thead><tr><th>District</th>${M.map(m=>`<th style="text-align:center">${m}</th>`).join('')}</tr></thead><tbody>`+
+    D.heat.map(r=>`<tr><td style="text-align:left;font-weight:${r.district==D.district?700:400}">${esc(r.district)}</td>${M.map((m,i)=>{const v=+r[i+1];const c=['transparent','color-mix(in srgb,var(--teal) 14%,transparent)','color-mix(in srgb,var(--teal) 30%,transparent)','color-mix(in srgb,var(--teal) 60%,transparent)','var(--teal)'][v];return `<td style="background:${c};color:${v>=3?'#fff':'inherit'};${D.common.includes(i+1)?'font-weight:700':''}">${v}</td>`}).join('')}</tr>`).join('')+'</tbody>';
+}
+}
+</script>

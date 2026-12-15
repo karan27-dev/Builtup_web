@@ -1,0 +1,26 @@
+[
+ {
+  "t": "M1 \u00b7 Wayback date check",
+  "d": "Every A/B site records the capture date of its Wayback before and after images. A site counts as visually confirmable only if the after image is dated after the detected change month; otherwise it is flagged 'cannot confirm on Wayback' and the dated Sentinel-2 scenes are shown instead."
+ },
+ {
+  "t": "M2 \u00b7 Dynamic World persistence only where DW agrees",
+  "d": "The DW floor check (P \u2265 0.3 in 80% of months, never < 0.2 twice) is applied only to sites where the DW built signal is one of the agreeing signals. Houses under coconut canopy often stay below 0.3 in DW, and the doc's rule would reject them although radar and NDVI show a clear, lasting change."
+ },
+ {
+  "t": "M3 \u00b7 Greenness check only where greenness fell",
+  "d": "The 'NDVI must not recover' test runs only when NDVI actually dropped (step \u2265 0.10). A house on an already-bare plot has no drop to recover from, so the test is not applicable there instead of failing."
+ },
+ {
+  "t": "M4 \u00b7 Coconut mask VH threshold",
+  "d": "The doc says 'VH is high' without a number. Used VH \u2265 \u221215 dB in every baseline year (pilot: vegetation VH \u2248 \u221214.2 dB), together with DW trees \u2265 0.6, NDVI \u2265 0.6 and stands \u2265 1 ha."
+ },
+ {
+  "t": "M5 \u00b7 Rolling terrain as its own group; radar layover masked",
+  "d": "45 of 61 named Ernakulam villages have median slope 5\u201310\u00b0 (an open point in the doc). They are kept as a third group, 'rolling', with their own \u03c3 floor and ranking. Radar pixels in layover or shadow (descending orbit only) are excluded from the radar signals, so a site there cannot reach Tier A."
+ },
+ {
+  "t": "M6 \u00b7 Minimum real change per signal",
+  "d": "Besides z > 3, a signal must also move by a real amount: DW built \u2265 0.10, VV and VV\u2212VH \u2265 1.5 dB, NDVI fall \u2265 0.10, BSI and NDBI \u2265 0.05. Reason: the \u03c3 floor for DW came out at only \u2248 0.01, so without this a 0.03 wobble would count as a signal."
+ }
+]

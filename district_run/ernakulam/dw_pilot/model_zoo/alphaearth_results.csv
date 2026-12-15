@@ -1,0 +1,25 @@
+features,model,AUC,human_AUC,FP_at_recall80,precision_at_recall80,recall_at_precision80,kept_at_precision80
+Our features (32),L2 logistic,0.82,0.845,69,0.67,0.437,95
+Ours + AlphaEarth change (100),LightGBM,0.818,0.829,69,0.67,0.282,61
+Ours + AlphaEarth change (100),L1 logistic,0.821,0.862,71,0.664,0.253,55
+Our features (32),L1 logistic,0.819,0.857,72,0.66,0.483,105
+Ours + AlphaEarth change (100),Random forest,0.813,0.804,74,0.654,0.069,15
+Our features (32),Random forest,0.796,0.795,75,0.651,0.0,0
+Ours + AlphaEarth all (162),Random forest,0.811,0.791,76,0.648,0.098,21
+Ours + AlphaEarth all (162),L1 logistic,0.819,0.844,76,0.648,0.351,76
+Our features (32),LightGBM,0.791,0.81,77,0.645,0.0,0
+Ours + AlphaEarth change (100),L2 logistic,0.819,0.819,77,0.645,0.305,66
+Ours + AlphaEarth all (162),LightGBM,0.818,0.798,78,0.642,0.282,61
+Ours + AlphaEarth all (162),L2 logistic,0.813,0.826,88,0.614,0.351,76
+AlphaEarth change 2024-25 (64+2),L2 logistic,0.743,0.763,103,0.576,0.138,30
+AlphaEarth change 2024-25 (64+2),Random forest,0.747,0.732,106,0.569,0.144,31
+AlphaEarth 2025 + change (130),L1 logistic,0.745,0.754,109,0.562,0.207,45
+AlphaEarth change 2024-25 (64+2),LightGBM,0.761,0.75,110,0.56,0.213,46
+AlphaEarth 2025 + change (130),Random forest,0.751,0.735,110,0.56,0.264,57
+AlphaEarth change 2024-25 (64+2),L1 logistic,0.737,0.767,112,0.556,0.167,36
+AlphaEarth 2025 + change (130),LightGBM,0.752,0.729,113,0.553,0.27,58
+AlphaEarth 2025 only (64),Random forest,0.714,0.678,117,0.545,0.236,51
+AlphaEarth 2025 + change (130),L2 logistic,0.738,0.757,118,0.543,0.138,30
+AlphaEarth 2025 only (64),L2 logistic,0.712,0.71,129,0.52,0.241,52
+AlphaEarth 2025 only (64),LightGBM,0.699,0.669,133,0.513,0.103,22
+AlphaEarth 2025 only (64),L1 logistic,0.701,0.706,136,0.507,0.236,51

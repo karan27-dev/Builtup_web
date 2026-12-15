@@ -1,0 +1,146 @@
+[
+ {
+  "id": 0,
+  "lon": 76.2759334481751,
+  "lat": 10.046229903117474,
+  "village": "town",
+  "before": "2024-02-23",
+  "after": "2026-01-28",
+  "our_sites_in_cell": 0
+ },
+ {
+  "id": 1,
+  "lon": 76.26075339803744,
+  "lat": 9.901951156778166,
+  "village": "town",
+  "before": "2024-02-04",
+  "after": "2026-01-28",
+  "our_sites_in_cell": 0
+ },
+ {
+  "id": 2,
+  "lon": 76.38719727724596,
+  "lat": 10.103939358635698,
+  "village": "town",
+  "before": "2024-02-17",
+  "after": "2025-12-26",
+  "our_sites_in_cell": 0
+ },
+ {
+  "id": 3,
+  "lon": 76.35983638939672,
+  "lat": 9.916536845640097,
+  "village": "town",
+  "before": "2024-02-17",
+  "after": "2025-12-26",
+  "our_sites_in_cell": 0
+ },
+ {
+  "id": 4,
+  "lon": 76.55507118524866,
+  "lat": 9.992626195457408,
+  "village": "town",
+  "before": "2023-12-22",
+  "after": "2026-01-03",
+  "our_sites_in_cell": 0
+ },
+ {
+  "id": 5,
+  "lon": 76.40442765531655,
+  "lat": 10.003576526504721,
+  "village": "town",
+  "before": "2024-02-17",
+  "after": "2025-12-26",
+  "our_sites_in_cell": 0
+ },
+ {
+  "id": 6,
+  "lon": 76.37300616516242,
+  "lat": 9.853233737836625,
+  "village": "town",
+  "before": "2024-02-17",
+  "after": "2025-12-26",
+  "our_sites_in_cell": 0
+ },
+ {
+  "id": 7,
+  "lon": 76.21125312579159,
+  "lat": 10.150679188283577,
+  "village": "town",
+  "before": "2023-01-30",
+  "after": "2026-04-30",
+  "our_sites_in_cell": 0
+ },
+ {
+  "id": 8,
+  "lon": 76.58691657553378,
+  "lat": 10.029122113049663,
+  "village": "Mulavoor",
+  "before": "2023-12-22",
+  "after": "2026-04-10",
+  "our_sites_in_cell": 0
+ },
+ {
+  "id": 9,
+  "lon": 76.56506288014606,
+  "lat": 9.93868314315763,
+  "village": "Marady (Part)",
+  "before": "2023-12-22",
+  "after": "2026-01-03",
+  "our_sites_in_cell": 0
+ },
+ {
+  "id": 10,
+  "lon": 76.58823455485343,
+  "lat": 10.056756658929205,
+  "village": "town",
+  "before": "2023-12-22",
+  "after": "2026-04-10",
+  "our_sites_in_cell": 0
+ },
+ {
+  "id": 11,
+  "lon": 76.40577876743193,
+  "lat": 10.037473586753817,
+  "village": "Kizhakkambalam",
+  "before": "2024-02-17",
+  "after": "2025-12-26",
+  "our_sites_in_cell": 0
+ },
+ {
+  "id": 12,
+  "lon": 76.45785534747728,
+  "lat": 10.260296594898533,
+  "village": "Malayattoor",
+  "before": "2024-02-17",
+  "after": "2026-04-06",
+  "our_sites_in_cell": 0
+ },
+ {
+  "id": 13,
+  "lon": 76.2568275168124,
+  "lat": 10.142758431990428,
+  "village": "town",
+  "before": "2023-01-30",
+  "after": "2026-01-28",
+  "our_sites_in_cell": 0
+ },
+ {
+  "id": 14,
+  "lon": 76.4116319777922,
+  "lat": 10.04411401687964,
+  "village": "Kizhakkambalam",
+  "before": "2024-02-17",
+  "after": "2025-12-26",
+  "our_sites_in_cell": 0
+ },
+ {
+  "id": 15,
+  "lon": 76.25525136169317,
+  "lat": 10.172839767661962,
+  "village": "town",
+  "before": "2024-01-02",
+  "after": "2026-01-28",
+  "our_sites_in_cell": 0
+ }
+]

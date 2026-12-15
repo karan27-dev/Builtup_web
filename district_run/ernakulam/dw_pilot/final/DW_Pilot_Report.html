@@ -1,0 +1,126 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Dynamic World-only pilot, Ernakulam</title><style>
+:root{--ink:#0b0b0b;--ink2:#52514e;--muted:#8a8984;--navy:#0d366b;--blue:#256abf;--sky:#e8f1fc;
+--line:#d9dee5;--band:#f6f8fb;--violet:#6250d6;--surface:#ffffff}
+@page{size:A4;margin:17mm 16mm 18mm 16mm;
+ @bottom-left{content:"Kerala New Built-up Detection \2014  Dynamic World-only pilot";font:8pt "Helvetica Neue";color:#8a8984}
+ @bottom-right{content:"Page " counter(page) " of " counter(pages);font:8pt "Helvetica Neue";color:#8a8984}}
+@page cover{margin:0;@bottom-left{content:none}@bottom-right{content:none}}
+*{box-sizing:border-box}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:9.6pt;line-height:1.5;color:var(--ink);background:var(--surface);margin:0}
+h1{font-size:21pt;line-height:1.15;color:var(--navy);margin:0 0 4mm;letter-spacing:-.2px}
+h2{font-size:15pt;color:var(--navy);margin:0 0 3mm;padding-top:1mm;break-after:avoid}
+h2 .n{color:var(--blue);margin-right:3mm}
+h3{font-size:11pt;color:var(--ink);margin:5mm 0 1.5mm;break-after:avoid}
+p{margin:0 0 2.6mm} ul,ol{margin:0 0 3mm;padding-left:5mm} li{margin-bottom:1mm}
+section{margin-top:9mm} section.pb{break-before:page;margin-top:0}
+.lead{font-size:11pt;color:var(--ink2);line-height:1.45}
+.muted{color:var(--muted)} .small{font-size:8.4pt}
+table{width:100%;border-collapse:collapse;margin:2mm 0 4mm;font-size:8.4pt;break-inside:auto}
+thead th{background:var(--navy);color:#fff;text-align:left;font-weight:600;padding:1.7mm 2mm;vertical-align:bottom}
+td{padding:1.5mm 2mm;border-bottom:.6px solid var(--line);vertical-align:top}
+tbody tr:nth-child(even) td{background:var(--band)}
+tr{break-inside:avoid} td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:3mm;margin:3mm 0 5mm}
+.kpi{border:1px solid var(--line);border-top:3px solid var(--blue);border-radius:2mm;padding:3mm 3.2mm}
+.kpi .v{font-size:17pt;font-weight:700;color:var(--navy);line-height:1.1}
+.kpi .l{font-size:7.8pt;color:var(--ink2);margin-top:1mm;line-height:1.3}
+.callout{break-inside:avoid;background:var(--sky);border-left:3px solid var(--blue);padding:3mm 4mm;margin:3mm 0 4mm;border-radius:0 2mm 2mm 0}
+.callout.v{background:#f1eefc;border-left-color:var(--violet)}
+.callout b{color:var(--navy)}
+.formula{break-inside:avoid;font-family:Menlo,monospace;font-size:8.8pt;background:var(--band);border:1px solid var(--line);border-radius:2mm;padding:3mm 4mm;margin:2mm 0 4mm;white-space:pre-wrap}
+figure{margin:2mm 0 4mm;break-inside:avoid} figcaption{font-size:8pt;color:var(--ink2);margin-top:1.2mm}
+figcaption b{color:var(--ink)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:5mm}
+.toc{list-style:none;padding:0;margin:4mm 0;columns:1}
+.toc li{display:flex;border-bottom:.6px dotted var(--line);padding:1.6mm 0;font-size:10pt}
+.toc li span.n{width:9mm;color:var(--blue);font-weight:700}
+.tag{display:inline-block;font-size:7.4pt;padding:.3mm 1.6mm;border-radius:1mm;background:var(--sky);color:var(--navy);font-weight:600}
+.cover{page:cover;height:297mm;width:210mm;position:relative;overflow:hidden;background:#0d366b;color:#fff;break-after:page}
+.cover .img{position:absolute;left:0;right:0;top:95mm;bottom:40mm;opacity:.95;background-size:contain;background-repeat:no-repeat;background-position:center}
+.cover .in{position:absolute;left:18mm;right:18mm;top:30mm}
+.cover .kicker{font-size:10pt;letter-spacing:2.5px;text-transform:uppercase;color:#9ec5f4;font-weight:600}
+.cover h1{color:#fff;font-size:34pt;margin:6mm 0 5mm;line-height:1.05}
+.cover .sub{font-size:13pt;color:#cde2fb;max-width:150mm;line-height:1.4}
+.cover .meta{position:absolute;left:18mm;right:18mm;bottom:22mm;display:grid;grid-template-columns:repeat(3,1fr);gap:6mm;font-size:9pt;color:#cde2fb;border-top:1px solid rgba(255,255,255,.3);padding-top:5mm}
+.cover .meta b{display:block;color:#fff;font-size:10.5pt;margin-bottom:1mm}
+.flow{width:100%;margin:2mm 0 3mm}
+
+.cover{background:#0d366b} img{max-width:100%}</style></head><body>
+<div class="cover"><div class="in">
+<div class="kicker">Kerala village built-up monitoring · method pilot</div>
+<h1>Can Dynamic World alone find new buildings? A six-village pilot in Ernakulam</h1>
+<div class="sub">Built probability from Google Dynamic World, January-March 2025 against January-March 2026, checked against dated high-resolution imagery. Prepared 03 December 2026.</div>
+</div>
+<div class="img" style="background-image:url('../../dw_pilot/final/maps/00_Pilot_Overview.png');background-color:#fff;top:105mm;bottom:55mm;left:12mm;right:12mm;border-radius:2mm"></div>
+</div>
+
+<section><h2><span class="n">1</span>Summary</h2>
+<p class="lead">Using only the Dynamic World built probability, we flagged 416 patches (126.0 ha) of new built-up land in six plain villages. About four in ten are real construction (new building or a freshly cleared building plot); about one in eight is a finished new building.</p>
+<div class="kpis">
+<div class="kpi"><div class="v">416</div><div class="l">candidate patches, 126.0 ha</div></div>
+<div class="kpi"><div class="v">0.39</div><div class="l">precision, construction (blocks)</div></div>
+<div class="kpi"><div class="v">0.70</div><div class="l">recall, construction (blocks)</div></div>
+<div class="kpi"><div class="v">0.50</div><div class="l">F1, construction (blocks)</div></div></div>
+<h3>Key findings</h3><ul>
+<li><b>P(built) is a confidence, not a building map.</b> Below 0.2 no pixel had a roof (0 of 24); between 0.2 and 0.5 only about one in five did; even above 0.5 only half.</li>
+<li><b>The 0.15 rise does the work.</b> Of 6,500 ha with base &lt; 0.3, the rise test leaves 184 ha; the February check, persistence, trees-fall and size tests remove about another 30% (to 126 ha).</li>
+<li><b>Compare the same month only.</b> DW built in November is about half of February everywhere, so mixing months rejects real buildings.</li>
+<li><b>Tree cutting is the main false alarm.</b> When trees are cut, DW moves the lost tree probability into built, not into bare soil or crops, so DW alone cannot tell clearing for a house from clearing for a crop.</li>
+<li><b>Recall is reasonable for sites, low for single houses.</b> In 162 random 100 m blocks the rule found 7 of 10 construction blocks, but only 2 of 4 new houses.</li></ul>
+<div class="callout"><b>Status.</b> All labels were made by one labeller (Claude) on Esri Wayback and Sentinel-2. Samples are small (40 patches, 162 blocks, 72 pixels), so every figure has a wide error bar. A human check of the same samples is the next step.</div>
+</section>
+
+<section class="pb"><h2><span class="n">2</span>Study area: the six pilot villages</h2>
+<p>All six are in the plain terrain group of Ernakulam district (mean slope below 5°), so slope and shadow do not distort the signal. They cover inland Aluva and Kunnathunad, the Periyar side of Paravur and the coastal island of Edavanakkad, and range from low to high building activity.</p>
+<table><thead><tr><th class="">Village</th><th class="">Taluk</th><th class="num">Patches</th><th class="num">New ha</th><th class="num">of which base &lt; 0.2 (ha)</th><th class="num">Pending, Nov only (ha)</th></tr></thead><tbody><tr><td class="">Karukutty</td><td class="">Aluva</td><td class="num">115</td><td class="num">36.6</td><td class="num">21.4</td><td class="num">8.0</td></tr><tr><td class="">Parakkadavu</td><td class="">Aluva</td><td class="num">100</td><td class="num">29.7</td><td class="num">15.6</td><td class="num">6.7</td></tr><tr><td class="">Kunnukara</td><td class="">Paravur</td><td class="num">27</td><td class="num">5.5</td><td class="num">2.3</td><td class="num">1.2</td></tr><tr><td class="">Kizhakkambalam</td><td class="">Kunnathunad</td><td class="num">37</td><td class="num">8.0</td><td class="num">5.5</td><td class="num">0.0</td></tr><tr><td class="">Mookkannoor</td><td class="">Aluva</td><td class="num">135</td><td class="num">45.5</td><td class="num">27.8</td><td class="num">3.4</td></tr><tr><td class="">Edavanakkad</td><td class="">Kochi</td><td class="num">2</td><td class="num">0.6</td><td class="num">0.1</td><td class="num">0.1</td></tr></tbody></table>
+<figure><img src="../../dw_pilot/final/maps/00_Pilot_Overview.png" style="width:100%"><figcaption><b>Figure 1.</b> Pilot villages within Ernakulam district.</figcaption></figure>
+</section>
+
+<section class="pb"><h2><span class="n">3</span>Data and months</h2>
+<ul><li><b>Dynamic World V1</b> (Google): per-pixel probability of 9 land-cover classes from every Sentinel-2 scene with &lt; 35% cloud, 10 m. We use the <i>built</i> and <i>trees</i> bands, averaged per month.</li>
+<li><b>Months:</b> January, February and March, the months that are cloud-free in all 14 districts in at least 4 of 5 years (2021-2025). November is used only to flag changes after March 2026.</li>
+<li><b>Checks:</b> Esri World Imagery Wayback (0.3-0.5 m), the latest capture on or before March 2025 and the latest capture (December 2025 - April 2026), and Sentinel-2 February 2025 and 2026 composites (Cloud Score+ cs_cdf &ge; 0.6).</li></ul>
+<h3>What P(built) means on the ground</h3>
+<p>72 random pixels, 12 in each band of P(built), were shown on Wayback February 2025 without their values and labelled roof, part roof, paved or none.</p>
+<table><thead><tr><th class="">P(built), median Jan-Mar 2025</th><th class="">0-0.1</th><th class="">0.1-0.2</th><th class="">0.2-0.3</th><th class="">0.3-0.4</th><th class="">0.4-0.5</th><th class="">&amp;ge; 0.5</th></tr></thead><tbody><tr><td class="">roof / part roof / paved</td><td class="">0 of 12</td><td class="">0 of 12</td><td class="">3 of 12</td><td class="">2 of 12</td><td class="">2 of 12</td><td class="">6 of 12</td></tr></tbody></table>
+</section>
+
+<section class="pb"><h2><span class="n">4</span>The rule and how we got there</h2>
+<div class="formula" style="white-space:pre;font-size:8pt">base   = median of monthly mean P(built), Jan, Feb, Mar 2025
+now    = median of monthly mean P(built), Jan, Feb, Mar 2026
+drift  = village median of the per-pixel change (removed before testing)
+
+NEW BUILT-UP if   base &lt; 0.30                                 (not built before)
+              and now - base - drift &ge; 0.15                    (large rise)
+              and Feb 2026 - Feb 2025 - drift &ge; 0.15            (team check, clearest month)
+              and the same-month rise &ge; 0.15 in &ge; 2 of Jan/Feb/Mar 2026   (it lasts)
+              and P(trees) falls                               (trees replaced)
+              and the patch is &ge; 4 pixels (400 m&sup2;)
+PENDING   if   base &lt; 0.30 and only Nov 2026 - Nov 2025 &ge; 0.15  (confirm in Feb 2027)</div>
+<table><thead><tr><th class="">Run</th><th class="">Rule</th><th class="">What we learned</th></tr></thead><tbody><tr><td class="">1</td><td class="">base &lt; 0.3 and now &ge; 0.3 (median of Jan, Feb, Mar, Nov), crops fall</td><td class="">14% of patches were new buildings; 0.3 is crossed by small noise; crops are ~0.06 everywhere so the crop test does nothing</td></tr><tr><td class="">2</td><td class="">Feb 2025 base, every later month +0.15, next 2 months must hold</td><td class="">November is half of February: 5 of 9 real buildings were thrown out as "temporary"</td></tr><tr><td class="">3</td><td class="">median Jan-Mar base and now, same-month persistence, trees fall</td><td class="">final rule; precision 0.39 and recall 0.70 for construction</td></tr><tr><td class="">test</td><td class="">add bare, grass, crops, shrub changes</td><td class="">F1 0.73 on training labels but 0.44-0.47 on new labels: does not generalise, not used</td></tr></tbody></table>
+</section>
+
+<section class="pb"><h2><span class="n">5</span>Results by village</h2>
+<p>Every patch has its own card (Wayback before and latest, Sentinel-2 February 2025 and 2026, DW values, coordinates as longitude, latitude) in the village PDFs listed in section 8.</p></section>
+<section class="pb"><h3>Karukutty</h3><figure><img src="../../dw_pilot/final/maps/01_Karukutty.png" style="width:100%"><figcaption><b>Figure 3.</b> Karukutty: detected patches (red, yellow ring scaled by area) on the latest Esri Wayback mosaic; right: key numbers, rule funnel and the three largest patches before and after.</figcaption></figure></section><section class="pb"><h3>Parakkadavu</h3><figure><img src="../../dw_pilot/final/maps/02_Parakkadavu.png" style="width:100%"><figcaption><b>Figure 4.</b> Parakkadavu: detected patches (red, yellow ring scaled by area) on the latest Esri Wayback mosaic; right: key numbers, rule funnel and the three largest patches before and after.</figcaption></figure></section><section class="pb"><h3>Kunnukara</h3><figure><img src="../../dw_pilot/final/maps/03_Kunnukara.png" style="width:100%"><figcaption><b>Figure 5.</b> Kunnukara: detected patches (red, yellow ring scaled by area) on the latest Esri Wayback mosaic; right: key numbers, rule funnel and the three largest patches before and after.</figcaption></figure></section><section class="pb"><h3>Kizhakkambalam</h3><figure><img src="../../dw_pilot/final/maps/04_Kizhakkambalam.png" style="width:100%"><figcaption><b>Figure 6.</b> Kizhakkambalam: detected patches (red, yellow ring scaled by area) on the latest Esri Wayback mosaic; right: key numbers, rule funnel and the three largest patches before and after.</figcaption></figure></section><section class="pb"><h3>Mookkannoor</h3><figure><img src="../../dw_pilot/final/maps/05_Mookkannoor.png" style="width:100%"><figcaption><b>Figure 7.</b> Mookkannoor: detected patches (red, yellow ring scaled by area) on the latest Esri Wayback mosaic; right: key numbers, rule funnel and the three largest patches before and after.</figcaption></figure></section><section class="pb"><h3>Edavanakkad</h3><figure><img src="../../dw_pilot/final/maps/06_Edavanakkad.png" style="width:100%"><figcaption><b>Figure 8.</b> Edavanakkad: detected patches (red, yellow ring scaled by area) on the latest Esri Wayback mosaic; right: key numbers, rule funnel and the three largest patches before and after.</figcaption></figure></section>
+
+<section class="pb"><h2><span class="n">6</span>Evaluation</h2>
+<figure><img src="../../dw_pilot/final/maps/07_Evaluation.png" style="width:100%"><figcaption><b>Figure 9.</b> Four independent checks: calibration, rule funnel, patch precision and block confusion matrices.</figcaption></figure>
+<table><thead><tr><th class="">Check</th><th class="">Sample</th><th class="num">Precision</th><th class="num">Recall</th><th class="num">F1</th></tr></thead><tbody><tr><td class="">Random detected patches: new building</td><td class="">38 patches</td><td class="num">0.13</td><td class="num">-</td><td class="num">-</td></tr><tr><td class="">Random detected patches: construction-related</td><td class="">38 patches</td><td class="num">0.39</td><td class="num">-</td><td class="num">-</td></tr><tr><td class="">Random blocks: new building + cleared site</td><td class="">162 blocks (10 with change)</td><td class="num">0.39</td><td class="num">0.70</td><td class="num">0.50</td></tr><tr><td class="">Random blocks: new building only</td><td class="">162 blocks (4 with change)</td><td class="num">0.11</td><td class="num">0.50</td><td class="num">0.18</td></tr></tbody></table>
+<h3>Confusion matrix, random blocks (new building + cleared site)</h3>
+<table><thead><tr><th class=""></th><th class="num">Detected</th><th class="num">Not detected</th></tr></thead><tbody><tr><td class="">Change on Wayback</td><td class="num">TP 7</td><td class="num">FN 3</td></tr><tr><td class="">No change</td><td class="num">FP 11</td><td class="num">TN 141</td></tr></tbody></table>
+<p>False positives in the patch sample: 9 tree cutting or new planting, 14 with no change visible at 0.5 m. Missed: one house under construction, one new house and one small clearing.</p>
+</section>
+
+<section class="pb"><h2><span class="n">7</span>Limitations and next steps</h2><ul>
+<li><b>One labeller, small samples.</b> Precision and recall can move by &plusmn;0.15. A person should re-label the same 40 patches and 162 blocks.</li>
+<li><b>Imagery dates.</b> Wayback latest is December 2025 - April 2026; anything built after that cannot be confirmed yet.</li>
+<li><b>DW cannot separate tree cutting from construction.</b> To raise precision above ~0.4 a second sensor is needed (Sentinel-1 radar rises only for hard structures) or a manual check of each candidate.</li>
+<li><b>Use for targeting:</b> treat patches as leads, sorted by size; cleared sites are useful early leads because a building usually follows within months.</li>
+<li><b>Next:</b> human check, then the same rule on the remaining plain villages, then rolling and hilly villages, where trees and slope will make DW noisier.</li></ul></section>
+
+<section class="pb"><h2><span class="n">8</span>Files</h2>
+<table><thead><tr><th class="">File</th><th class="">Content</th></tr></thead><tbody><tr><td class="">PDF_Reports/7_DW_Pilot/&lt;village&gt;_all_patches.pdf</td><td class="">a before/after card for every detected patch</td></tr><tr><td class="">PDF_Reports/7_DW_Pilot/DW_Pilot_Map_Plates.pdf</td><td class="">overview, six village plates and the evaluation plate</td></tr><tr><td class="">dw_pilot/final/patches_all.csv / .geojson</td><td class="">every patch: id, village, lon, lat, area, DW values, Wayback dates</td></tr><tr><td class="">dw_pilot/OBSERVATIONS.md</td><td class="">observation log of every run</td></tr><tr><td class="">dw_pilot/calib, run3, eval</td><td class="">calibration pixels, patch sample and block labels</td></tr><tr><td class="">scripts/s32-s42</td><td class="">all code for the pilot</td></tr></tbody></table>
+<p class="small muted">Data: Google Dynamic World V1, Copernicus Sentinel-2, Esri World Imagery Wayback. Boundaries: census village layer.</p>
+</section></body></html>

@@ -1,0 +1,221 @@
+id,br,village,label,score,score_core,bscore,area_m2,note
+DW-628210-004,A,Kadakkarappally,CLR,0.198,0.398,,3100,vegetated plot cleared; material/structure appearing
+DW-628210-007,A,Kadakkarappally,NEW,0.213,0.721,,1900,small new white roof in trees
+DW-628210-014,A,Kadakkarappally,CLR,0.265,0.759,,1400,garden cleared to bare plot by water
+DW-628210-017,A,Kadakkarappally,CLR,0.265,0.413,,800,trees cut; bare levelled plot near houses
+DW-628509-008,A,Menamkulam,NEW,0.764,0.869,,3000,small new grey/white roof among trees
+DW-627178-004,A,Peralam,NEW,0.755,0.951,,5400,foundation in 2025 now roofed building
+DW-627178-008,A,Peralam,CLR,0.577,0.882,,4600,trees cleared; bare plot with small structure
+DW-627178-016,A,Peralam,CLR,0.315,0.715,,2000,levelled bare plot by road
+DW-628144-004,A,Vadayar,NEW,0.714,0.977,,3600,earthwork and new white building at edge
+DW-628144-005,A,Vadayar,CLR,0.391,0.699,,3400,excavation and levelled building site
+DW-628144-006,A,Vadayar,NEW,0.559,0.949,,2900,new white roofs among trees
+DW-628144-007,A,Vadayar,NEW,0.836,0.994,,2800,new white buildings completed
+DW-628144-011,A,Vadayar,CLR,0.171,0.286,,1000,trees cleared; white materials/small structure
+DW-628144-012,A,Vadayar,NEW,0.677,0.864,,1000,new building on previously bare plot
+DW-628151-001,A,Kallara,CLR,0.86,0.971,,9200,trees cleared; walled levelled plot
+DW-628151-002,A,Kallara,NEW,0.652,0.952,,7700,new roofed structures in grove
+DW-628151-011,A,Kallara,NEW,0.796,0.974,,600,new white roof building
+DW-627341-004,A,Onchiam,NEW,0.594,0.883,,7100,new white roof amid trees
+DW-627341-006,A,Onchiam,NEW,0.481,0.727,,6300,new small white roof
+DW-627341-007,A,Onchiam,NEW,0.655,0.901,,5900,new building on cleared plot
+DW-627341-013,A,Onchiam,NEW,0.52,0.864,,3500,new white building with compound
+DW-627341-015,A,Onchiam,NEW,0.444,0.703,,2600,new white roof in trees
+DW-627341-018,A,Onchiam,CLR,0.61,0.91,,2200,levelled bare building plot among houses
+DW-627341-019,A,Onchiam,NEW,0.4,0.856,,1900,2025 site now roofed white building
+DW-627341-021,A,Onchiam,CLR,0.49,0.773,,1800,light cleared ground/material in tree patch
+DW-627341-023,A,Onchiam,NEW,0.292,0.573,,1700,new brown roof amid trees
+DW-627341-025,A,Onchiam,CLR,0.552,0.906,,1600,rectangular levelled bare plot
+DW-627341-027,A,Onchiam,NEW,0.249,0.422,,1300,new white roof at outline corner
+DW-627341-032,A,Onchiam,NEW,0.435,0.75,,1000,small new white roof in trees
+DW-627341-034,A,Onchiam,CLR,0.562,0.752,,800,cleared plot with material
+DW-627341-035,A,Onchiam,CLR,0.526,0.694,,700,ground cleared; structure being rebuilt
+DW-627341-038,A,Onchiam,CLR,0.803,0.826,,600,cleared bare plot beside new house
+DW-628147-001,A,Naduvile (Part),NEW,0.553,0.963,,2800,new white roof in trees
+DW-628207-010,A,Panavally,NEW,0.043,0.14,,700,small new white roof at edge
+INF-628210-002,B,Kadakkarappally,NEW,,,0.719,400,new white roof building
+INF-628210-005,B,Kadakkarappally,NEW,,,0.481,600,2025 foundation now white building
+INF-628210-006,B,Kadakkarappally,NEW,,,0.433,1200,new long white building
+INF-628210-007,B,Kadakkarappally,NEW,,,0.428,500,new white roof amid trees
+INF-628210-008,B,Kadakkarappally,NEW,,,0.163,600,partial 2025 structure now complete building
+INF-628210-009,B,Kadakkarappally,NEW,,,0.272,1400,new white roofs beside old house
+INF-628210-020,B,Kadakkarappally,NEW,,,0.453,800,new white roof on cleared spot
+INF-628210-021,B,Kadakkarappally,CLR,,,0.468,400,cleared light patch among trees
+INF-628210-024,B,Kadakkarappally,NEW,,,0.425,400,2025 partial structure now roofed
+INF-628210-031,B,Kadakkarappally,NEW,,,0.264,400,new light roof on empty plot
+INF-628210-036,B,Kadakkarappally,CLR,,,0.424,400,trees cleared light ground patch
+INF-628210-039,B,Kadakkarappally,NEW,,,0.504,500,new white roof on cleared spot
+INF-628210-049,B,Kadakkarappally,NEW,,,0.435,500,new roof on vegetated plot
+INF-628146-006,B,Vadakkemuri (Part),NEW,,,0.246,600,new white roof amid trees
+INF-628146-007,B,Vadakkemuri (Part),NEW,,,0.217,400,new white roof between houses
+INF-628146-011,B,Vadakkemuri (Part),NEW,,,0.265,1400,new white roof on tree plot
+INF-628146-018,B,Vadakkemuri (Part),NEW,,,0.377,1500,large new white roof beside houses
+INF-628146-023,B,Vadakkemuri (Part),NEW,,,0.508,500,new small roof amid trees
+INF-628146-036,B,Vadakkemuri (Part),NEW,,,0.413,600,2025 foundation now white roof
+INF-628509-008,B,Menamkulam,NEW,,,0.473,1100,2025 construction now white building
+INF-628509-009,B,Menamkulam,NEW,,,0.417,900,2025 plot now white building
+INF-628509-010,B,Menamkulam,NEW,,,0.262,300,new white roof on green spot
+INF-628509-013,B,Menamkulam,NEW,,,0.151,800,new building on bare plot
+INF-628509-017,B,Menamkulam,NEW,,,0.43,400,new white building with materials
+INF-628509-018,B,Menamkulam,NEW,,,0.691,400,new white roof amid trees
+INF-628509-023,B,Menamkulam,NEW,,,0.437,400,new white roof on cleared plot
+INF-628509-031,B,Menamkulam,NEW,,,0.592,1000,new white building on bare plot
+INF-628509-036,B,Menamkulam,NEW,,,0.524,900,new large white building in trees
+INF-628509-042,B,Menamkulam,NEW,,,0.258,600,new white building on bare plot
+INF-628509-049,B,Menamkulam,NEW,,,0.073,600,partial 2025 structure now roofed building
+INF-628509-051,B,Menamkulam,NEW,,,0.124,400,2025 frame now roofed building
+INF-628509-058,B,Menamkulam,NEW,,,0.483,400,new white roof on bare plot
+INF-628509-060,B,Menamkulam,NEW,,,0.552,400,new white roof in trees
+INF-628509-062,B,Menamkulam,NEW,,,0.402,600,new white roof on bare ground
+INF-628509-066,B,Menamkulam,CLR,,,0.753,900,plot cleared and levelled
+INF-628509-067,B,Menamkulam,NEW,,,0.365,800,new building on open plot
+INF-628509-072,B,Menamkulam,NEW,,,0.239,400,new white roof amid trees
+INF-628509-084,B,Menamkulam,CLR,,,0.741,5000,large plot levelled bare near housing
+INF-628509-085,B,Menamkulam,NEW,,,0.468,600,new grey roof on bare plot
+INF-628509-092,B,Menamkulam,NEW,,,0.639,1400,two new white buildings in trees
+INF-628509-098,B,Menamkulam,NEW,,,0.218,500,new white roof building
+INF-628509-099,B,Menamkulam,NEW,,,0.182,400,new white roof beside blue roof
+INF-628509-106,B,Menamkulam,CLR,,,0.759,900,trees cleared bare plot by road
+INF-628509-109,B,Menamkulam,NEW,,,0.371,600,2025 foundation now white roof
+INF-628509-111,B,Menamkulam,NEW,,,0.593,300,new light roof in trees
+INF-628509-112,B,Menamkulam,NEW,,,0.658,1800,plot cleared plus new white roof
+INF-628509-116,B,Menamkulam,NEW,,,0.193,300,white roof where trees were
+INF-628509-117,B,Menamkulam,NEW,,,0.433,300,new white building in tree cover
+INF-628509-118,B,Menamkulam,NEW,,,0.088,400,white roof replaces grey patch
+INF-628509-121,B,Menamkulam,NEW,,,0.056,500,new white roof north of existing house
+INF-628509-122,B,Menamkulam,NEW,,,0.181,400,new light roof in vacant plot
+INF-628509-123,B,Menamkulam,NEW,,,0.228,400,new white building among trees
+INF-628509-125,B,Menamkulam,CLR,,,0.396,1400,trees and old structure cleared levelled plot
+INF-628509-129,B,Menamkulam,NEW,,,0.294,400,white roof where trees were
+INF-628509-136,B,Menamkulam,CLR,,,0.613,400,cleared plot with bare earth
+INF-628509-139,B,Menamkulam,NEW,,,0.074,400,new white roof among cluster
+INF-628509-141,B,Menamkulam,NEW,,,0.159,400,new white building near road
+INF-628509-142,B,Menamkulam,NEW,,,0.4,600,new white roof in tree area
+INF-628509-147,B,Menamkulam,CLR,,,0.548,400,plot cleared to bare light soil
+INF-628509-149,B,Menamkulam,NEW,,,0.163,500,new white roofs on bare ground
+INF-628509-151,B,Menamkulam,NEW,,,0.47,300,new white roof among trees
+INF-628509-155,B,Menamkulam,NEW,,,0.029,500,new white roof on dark plot
+INF-628509-158,B,Menamkulam,NEW,,,0.28,300,small new white roof
+INF-628509-167,B,Menamkulam,NEW,,,0.144,400,new white roof where trees were
+INF-628509-174,B,Menamkulam,CLR,,,0.445,300,trees cleared bare plot in residential area
+INF-628509-179,B,Menamkulam,NEW,,,0.672,1200,two new white buildings
+INF-628509-192,B,Menamkulam,NEW,,,0.178,700,new white building near road
+INF-628509-193,B,Menamkulam,NEW,,,0.157,400,new white building in trees
+INF-628509-197,B,Menamkulam,NEW,,,0.397,300,new grey roof structure
+INF-628509-203,B,Menamkulam,NEW,,,0.16,600,unroofed structure now roofed white
+INF-628509-205,B,Menamkulam,NEW,,,0.306,300,new roof where trees were
+INF-628509-211,B,Menamkulam,NEW,,,0.787,500,new grey-white building
+INF-628509-213,B,Menamkulam,NEW,,,0.62,1300,new grey shed and beach clearing
+INF-628509-225,B,Menamkulam,NEW,,,0.502,500,new white roof among trees
+INF-628509-230,B,Menamkulam,NEW,,,0.356,300,new small white building on bare land
+INF-628509-243,B,Menamkulam,NEW,,,0.222,600,new white roof among trees
+INF-628509-244,B,Menamkulam,CLR,,,0.477,400,small plot cleared bare near houses
+INF-628509-246,B,Menamkulam,NEW,,,0.359,300,new white roof in sandy area
+INF-628509-251,B,Menamkulam,NEW,,,0.318,300,new light-grey roof
+INF-628509-261,B,Menamkulam,NEW,,,0.801,700,foundation site now multi-storey building
+INF-628509-264,B,Menamkulam,NEW,,,0.354,400,new white-grey roof
+INF-628509-273,B,Menamkulam,CLR,,,0.643,1600,trees cleared long bare plot
+INF-628509-276,B,Menamkulam,NEW,,,0.759,400,new grey roof building
+INF-628509-304,B,Menamkulam,NEW,,,0.167,300,new small white structure
+INF-628509-311,B,Menamkulam,NEW,,,0.232,400,small new white roof by road
+INF-628509-313,B,Menamkulam,CLR,,,0.53,700,trees cleared bare soil plot
+INF-628509-314,B,Menamkulam,NEW,,,0.351,500,old house replaced by concrete building
+INF-628509-321,B,Menamkulam,NEW,,,0.475,400,new grey-white roofs in trees
+INF-628509-323,B,Menamkulam,NEW,,,0.21,300,new white roof among houses
+INF-628509-326,B,Menamkulam,NEW,,,0.285,1000,new grey roof in west part
+INF-628509-329,B,Menamkulam,CLR,,,0.208,300,trees cleared bare plot
+INF-627178-015,B,Peralam,NEW,,,0.657,700,unroofed structure now concrete roofed
+INF-627178-017,B,Peralam,NEW,,,0.85,500,new concrete structure on bare plot
+INF-628144-002,B,Vadayar,NEW,,,0.285,2600,old buildings replaced large white shed
+INF-628144-003,B,Vadayar,NEW,,,0.413,500,new white roof over grey slab
+INF-628144-004,B,Vadayar,NEW,,,0.367,700,larger new white building
+INF-628144-005,B,Vadayar,NEW,,,0.148,1000,grey structure now white roofed building
+INF-628144-006,B,Vadayar,NEW,,,0.797,400,new white roof where trees were
+INF-628144-009,B,Vadayar,NEW,,,0.79,600,new white building by road
+INF-628144-010,B,Vadayar,NEW,,,0.309,300,new white roof
+INF-628144-016,B,Vadayar,NEW,,,0.111,1600,old buildings replaced large white building
+INF-628144-017,B,Vadayar,NEW,,,0.635,500,new white roof near paddy
+INF-628144-020,B,Vadayar,NEW,,,0.354,500,new white roof where trees were
+INF-628144-021,B,Vadayar,NEW,,,0.209,400,new white house on brown patch
+INF-628144-024,B,Vadayar,NEW,,,0.295,600,new white roof
+INF-628144-027,B,Vadayar,NEW,,,0.118,700,new larger white building
+INF-628144-028,B,Vadayar,NEW,,,0.168,400,new white roof
+INF-628144-032,B,Vadayar,NEW,,,0.28,900,new building larger than before
+INF-628144-038,B,Vadayar,NEW,,,0.21,500,new roofs on bare ground
+INF-628144-041,B,Vadayar,NEW,,,0.484,800,new white roof
+INF-628144-046,B,Vadayar,NEW,,,0.345,500,new white roof by road
+INF-628144-047,B,Vadayar,NEW,,,0.595,900,new white building on bare land
+INF-628144-050,B,Vadayar,NEW,,,0.136,500,grey shell now white roofed building
+INF-628144-052,B,Vadayar,NEW,,,0.159,400,new white building on bare plot
+INF-628144-054,B,Vadayar,NEW,,,0.104,900,new white roof south part
+INF-628144-056,B,Vadayar,NEW,,,0.598,400,new white roof among trees
+INF-628144-058,B,Vadayar,NEW,,,0.148,800,new white roof on plot
+INF-628144-059,B,Vadayar,NEW,,,0.465,800,new building under construction
+INF-628144-062,B,Vadayar,NEW,,,0.249,300,new white roof on bare plot
+INF-628144-067,B,Vadayar,NEW,,,0.211,300,new white building
+INF-628144-070,B,Vadayar,NEW,,,0.293,800,new long white shed
+INF-628144-071,B,Vadayar,NEW,,,0.461,700,larger new white building
+INF-628144-072,B,Vadayar,NEW,,,0.046,500,new white roof
+INF-628144-080,B,Vadayar,NEW,,,0.532,400,new white roof where trees were
+INF-628144-084,B,Vadayar,NEW,,,0.146,300,new small white roof
+INF-628144-085,B,Vadayar,NEW,,,0.501,400,new small grey-white roof
+INF-628144-096,B,Vadayar,NEW,,,0.415,900,new white roof and structure
+INF-628144-098,B,Vadayar,NEW,,,0.346,1300,new white building
+INF-628144-112,B,Vadayar,NEW,,,0.429,400,new white roof on brown patch
+INF-628144-113,B,Vadayar,NEW,,,0.336,800,new white buildings
+INF-628144-121,B,Vadayar,NEW,,,0.135,400,new dark roof on bare plot
+INF-628144-129,B,Vadayar,NEW,,,0.509,1000,new white building on bare plot
+INF-628144-130,B,Vadayar,NEW,,,0.242,400,new roof on brown patch
+INF-628151-001,B,Kallara,NEW,,,0.495,1100,large new white roofs on bare plot
+INF-628151-003,B,Kallara,NEW,,,0.504,400,new white roof where trees were
+INF-628151-006,B,Kallara,NEW,,,0.361,400,new white roof
+INF-628151-007,B,Kallara,NEW,,,0.242,700,new white roof among trees
+INF-628151-008,B,Kallara,NEW,,,0.674,600,small house replaced larger white building
+INF-628151-012,B,Kallara,NEW,,,0.229,500,new long white roof
+INF-628151-015,B,Kallara,NEW,,,0.279,300,new small white roof
+INF-628151-016,B,Kallara,NEW,,,0.178,400,new white roof
+INF-628151-023,B,Kallara,NEW,,,0.696,400,new white roof where trees were
+INF-628151-026,B,Kallara,NEW,,,0.527,300,new white roof in tree cover
+INF-628151-028,B,Kallara,NEW,,,0.462,400,new white roof on open plot
+INF-628151-031,B,Kallara,CLR,,,0.132,300,"old house removed, plot cleared bare"
+INF-628151-033,B,Kallara,NEW,,,0.661,600,new white building among trees
+INF-628151-035,B,Kallara,NEW,,,0.72,300,grey roof building on former brown plot
+INF-628151-048,B,Kallara,NEW,,,0.413,300,new white roof where dark trees
+INF-628151-058,B,Kallara,NEW,,,0.239,600,new flat roof building in trees
+INF-628151-063,B,Kallara,NEW,,,0.306,400,new grey roof house in trees
+INF-628151-068,B,Kallara,NEW,,,0.419,300,new white roof beside existing house
+INF-628151-073,B,Kallara,NEW,,,0.72,900,walled compound built on cleared site
+INF-628151-082,B,Kallara,CLR,,,0.511,400,partly built structure on cleared plot
+INF-628151-088,B,Kallara,NEW,,,0.275,400,new white roof among trees
+INF-628151-114,B,Kallara,NEW,,,0.486,300,new building on green plot
+INF-628211-008,B,Cherthala North (Part),NEW,,,0.098,600,small red roof replaced by large building
+INF-628211-011,B,Cherthala North (Part),NEW,,,0.285,900,walls in 2025 now roofed building
+INF-628211-017,B,Cherthala North (Part),NEW,,,0.588,1300,new white building on vegetated plot
+INF-628211-023,B,Cherthala North (Part),NEW,,,0.33,600,new large roof where trees were
+INF-627341-008,B,Onchiam,NEW,,,0.868,1300,large new building on vacant plot
+INF-627341-011,B,Onchiam,NEW,,,0.599,600,new white roof in trees
+INF-627341-015,B,Onchiam,NEW,,,0.54,500,new white roof in tree cover
+INF-627341-030,B,Onchiam,NEW,,,0.799,600,new white roof among trees
+INF-627341-042,B,Onchiam,NEW,,,0.547,400,new white roof in trees
+INF-627341-045,B,Onchiam,NEW,,,0.39,300,new white roof in trees
+INF-627341-049,B,Onchiam,NEW,,,0.413,600,new white building on brown plot
+INF-627341-056,B,Onchiam,NEW,,,0.392,600,"new shed added, roof changed"
+INF-627341-059,B,Onchiam,NEW,,,0.324,800,new white building beside existing roof
+INF-627341-082,B,Onchiam,NEW,,,0.554,1500,new white roofs among existing houses
+INF-627341-092,B,Onchiam,NEW,,,0.579,800,large new building in tree cover
+INF-627341-097,B,Onchiam,NEW,,,0.912,300,new building beside cleared earth
+INF-627341-108,B,Onchiam,NEW,,,0.601,400,new white building on bare plot
+INF-628147-004,B,Naduvile (Part),NEW,,,0.463,800,new house on bare brown plot
+INF-628147-007,B,Naduvile (Part),NEW,,,0.476,2000,new white building where trees were
+INF-628147-009,B,Naduvile (Part),NEW,,,0.539,300,new grey roof in trees
+INF-628147-011,B,Naduvile (Part),NEW,,,0.861,300,new white roof in trees
+INF-628147-015,B,Naduvile (Part),NEW,,,0.651,600,new pale roof on dark plot
+INF-628147-016,B,Naduvile (Part),NEW,,,0.532,900,new white roof on bare plot
+INF-628207-005,B,Panavally,NEW,,,0.277,400,new white building on bare plot
+INF-628207-007,B,Panavally,NEW,,,0.318,300,new white building on brown plot
+INF-628207-018,B,Panavally,CLR,,,0.566,900,levelled slab on grass field
+INF-628207-021,B,Panavally,NEW,,,0.617,800,large new building replaced small shed
+INF-628207-028,B,Panavally,NEW,,,0.14,400,new small white roof in trees
+INF-628207-039,B,Panavally,NEW,,,0.36,400,small new white structure in trees
+INF-628207-052,B,Panavally,NEW,,,0.757,900,new grey roof in tree cover
+INF-628207-062,B,Panavally,NEW,,,0.207,1300,new white building among trees

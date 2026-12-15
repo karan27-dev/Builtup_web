@@ -1,0 +1,94 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>plain_model · Wayback compare</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<style>
+*{box-sizing:border-box}body{margin:0;font:13px/1.4 -apple-system,Helvetica,Arial,sans-serif;color:#111;display:flex;height:100vh}
+aside{width:330px;border-right:1px solid #ddd;display:flex;flex-direction:column}
+header{padding:10px 12px;border-bottom:1px solid #ddd}h1{font-size:15px;margin:0 0 2px}.sub{color:#666;font-size:12px}
+.filters{padding:8px 12px;border-bottom:1px solid #eee;display:flex;gap:6px;flex-wrap:wrap}select,button{font:inherit;padding:3px 6px}
+.stats{padding:6px 12px;font-size:12px;color:#444;border-bottom:1px solid #eee}
+ul{list-style:none;margin:0;padding:0;overflow:auto;flex:1}li{padding:6px 12px;border-bottom:1px solid #f2f2f2;cursor:pointer;display:flex;gap:8px;align-items:center}
+li:hover{background:#f6f6f6}li.on{background:#e8f0ff}.sw{width:12px;height:12px;border-radius:2px;flex:none;border:1px solid #0003}
+li .id{font-weight:600}li .meta{color:#666;font-size:11px;margin-left:auto;text-align:right}
+main{flex:1;display:flex;flex-direction:column;min-width:0}
+.bar{padding:8px 12px;border-bottom:1px solid #ddd;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.bar b{font-size:15px}.tag{padding:2px 8px;border-radius:10px;color:#fff;font-weight:600;font-size:12px}
+.maps{flex:1;display:flex;gap:4px;padding:4px;min-height:0}.mw{flex:1;display:flex;flex-direction:column;min-width:0}
+.mh{padding:4px 2px;display:flex;gap:6px;align-items:center;font-weight:600}.mh select{flex:1;font-weight:400}
+.map{flex:1;border:1px solid #ccc}
+.leaflet-container img{max-width:none!important}
+.legend{display:flex;gap:10px;font-size:12px;align-items:center}.legend span{display:flex;gap:4px;align-items:center}
+.lab button{margin-right:3px}.lab button.cur{outline:2px solid #000}
+.info{font-size:12px;color:#333}
+</style></head><body>
+<aside><header><h1 id="ttl">plain_model · Wayback compare</h1><div class="sub">Branch A and Branch B patches · Jan–Mar 2025 vs 2026</div></header>
+<div class="filters"><select id="fb"><option value="">All branches</option><option value="A">Branch A</option><option value="B">Branch B</option></select>
+<select id="fl"><option value="">All labels</option></select><select id="fs"><option value="score">Sort: score</option><option value="area">Sort: area</option><option value="id">Sort: ID</option></select></div>
+<div class="stats" id="stats"></div><ul id="list"></ul></aside>
+<main><div class="bar"><b id="pid">–</b><span class="tag" id="ptag"></span><span class="info" id="pinfo"></span>
+<span class="legend" id="legend"></span>
+<label><input type="checkbox" id="spx" checked> pixels</label><label><input type="checkbox" id="sol" checked> outline</label>
+<span class="lab" id="labbtn"></span><span class="info">keys: ← → next · 1–6 relabel</span></div>
+<div class="maps"><div class="mw"><div class="mh">Before <select id="rl"></select></div><div id="mL" class="map"></div></div>
+<div class="mw"><div class="mh">After <select id="rr"></select></div><div id="mR" class="map"></div></div></div></main>
+<script>
+const $=id=>document.getElementById(id);
+const LAB={NEW:['New built-up','#d62020'],CLR:['Construction / cleared plot','#ff8c00'],RENO:['Renovation (existing building)','#2a7fd4'],
+ NC:['No construction','#8a8a8a'],VEG:['Vegetation / crop change','#2e8b2e'],NOIMG:['No 2026 image','#c8c8c8']};
+const KEYS=Object.keys(LAB);
+const TURL=id=>`https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/${id}/{z}/{y}/{x}`;
+let D,REL,COR={},cur=null,view=[],tL,tR,gL=[],gR=[];
+const mL=L.map('mL',{zoomControl:true}),mR=L.map('mR',{zoomControl:false});
+let sync=false;function link(a,b){a.on('move zoom',()=>{if(sync)return;sync=true;b.setView(a.getCenter(),a.getZoom(),{animate:false});sync=false})}link(mL,mR);link(mR,mL);
+$('legend').innerHTML=KEYS.slice(0,5).map(k=>`<span><i class="sw" style="background:${LAB[k][1]}"></i>${k}</span>`).join('');
+$('labbtn').innerHTML=KEYS.map((k,i)=>`<button data-k="${k}" title="${i+1}">${k}</button>`).join('');
+$('fl').innerHTML+=KEYS.map(k=>`<option value="${k}">${k} – ${LAB[k][0]}</option>`).join('');
+const labOf=p=>(COR[p.id]&&COR[p.id].label)||p.label;
+function render(){
+ const b=$('fb').value,l=$('fl').value,s=$('fs').value;
+ view=D.patches.filter(p=>(!b||p.br==b)&&(!l||labOf(p)==l));
+ view.sort((x,y)=>s=='id'?x.id.localeCompare(y.id):s=='area'?y.area-x.area:((y.score??-1)-(x.score??-1)));
+ $('list').innerHTML=view.map(p=>`<li data-id="${p.id}" class="${cur&&cur.id==p.id?'on':''}"><i class="sw" style="background:${LAB[labOf(p)][1]}"></i>
+  <div><div class="id">${p.id}</div><div style="font-size:11px;color:#555">${labOf(p)}${COR[p.id]?' (edited)':''}</div></div>
+  <div class="meta">${p.br=='A'?'A · '+(p.score??0).toFixed(2):'B'}<br>${p.area} m²</div></li>`).join('');
+ const c=(br,k)=>D.patches.filter(p=>p.br==br&&k.includes(labOf(p))).length, n=br=>D.patches.filter(p=>p.br==br).length;
+ $('stats').innerHTML=`<b>${D.village}</b> · ${D.patches.length} patches · showing ${view.length}<br>
+  Branch A ${n('A')}: NEW ${c('A',['NEW'])}, CLR ${c('A',['CLR'])}, RENO ${c('A',['RENO'])}, NC/VEG ${c('A',['NC','VEG'])}<br>
+  Branch B ${n('B')}: NEW ${c('B',['NEW'])}, CLR ${c('B',['CLR'])}, RENO ${c('B',['RENO'])}, NC/VEG ${c('B',['NC','VEG'])}<br>
+  <b>NEW + CLR total: ${c('A',['NEW','CLR'])+c('B',['NEW','CLR'])}</b>`;
+}
+function sq(x,y){const dy=5/111320,dx=5/(111320*Math.cos(y*Math.PI/180));return [[y-dy,x-dx],[y-dy,x+dx],[y+dy,x+dx],[y+dy,x-dx]]}
+function overlay(){[...gL,...gR].forEach(g=>g.remove());gL=[];gR=[];if(!cur)return;const col=LAB[labOf(cur)][1];
+ for(const m of [mL,mR]){const arr=m===mL?gL:gR;
+  if($('spx').checked&&m===mR) cur.px.forEach(([x,y])=>arr.push(L.polygon(sq(x,y),{color:'#000',weight:.6,fillColor:col,fillOpacity:.45}).addTo(m)));
+  if($('sol').checked) arr.push(L.geoJSON(cur.geom,{style:{color:m===mL?'#00e5ff':col,weight:2.5,fill:false}}).addTo(m));}}
+function pick(caps,lo,hi,tgt){const w=caps.filter(c=>c.d>=lo&&c.d<=hi);const t=new Date(tgt);
+ if(w.length)return w.reduce((a,c)=>Math.abs(new Date(c.d)-t)<Math.abs(new Date(a.d)-t)?c:a);return null}
+function setTiles(side,id){const m=side=='l'?mL:mR;if(side=='l'){if(tL)tL.remove();tL=L.tileLayer(TURL(id),{maxZoom:21,maxNativeZoom:19}).addTo(m)}else{if(tR)tR.remove();tR=L.tileLayer(TURL(id),{maxZoom:21,maxNativeZoom:19}).addTo(m)}tL&&tL.bringToBack();tR&&tR.bringToBack()}
+function show(p){cur=p;render();
+ $('pid').textContent=p.id;const lb=labOf(p);$('ptag').textContent=`${lb} – ${LAB[lb][0]}`;$('ptag').style.background=LAB[lb][1];
+ $('pinfo').innerHTML=`${p.br=='A'?'Branch A · score <b>'+p.score.toFixed(2)+'</b>':'Branch B'} · ${p.area} m² · ${p.px.length} px · ${p.lat.toFixed(5)}, ${p.lon.toFixed(5)} · <a target="_blank" href="/cards/${p.id}.jpg">card</a>`;
+ document.querySelectorAll('#labbtn button').forEach(b=>b.classList.toggle('cur',b.dataset.k==lb));
+ const z=p.area>6000?17:18;mL.setView([p.lat,p.lon],z,{animate:false});overlay();
+ ['rl','rr'].forEach(s=>$(s).innerHTML='<option>loading captures…</option>');
+ if(REL){const r=d=>REL.filter(x=>x.d<=d).pop();setTiles('l',r('2025-05-31').id);setTiles('r',REL[REL.length-1].id);}
+ fetch(`/api/captures?lon=${p.lon}&lat=${p.lat}`).then(r=>r.json()).then(caps=>{if(cur!==p)return;
+  const opt=c=>`<option value="${c.id}">${c.d}${(c.d.slice(5)>='12'||c.d.slice(5)<='04-31')?' ★':''} (release ${c.rel})</option>`;
+  $('rl').innerHTML=$('rr').innerHTML=caps.map(opt).join('');
+  const b=pick(caps,'2024-12-01','2025-04-30','2025-02-15')||caps.filter(c=>c.d<'2025-05-01').pop()||caps[0];
+  const a=pick(caps,'2025-12-01','2026-04-30','2026-02-15')||caps[caps.length-1];
+  $('rl').value=b.id;$('rr').value=a.id;setTiles('l',b.id);setTiles('r',a.id);});
+ const li=document.querySelector(`li[data-id="${p.id}"]`);li&&li.scrollIntoView({block:'nearest'})}
+$('rl').onchange=e=>setTiles('l',e.target.value);$('rr').onchange=e=>setTiles('r',e.target.value);
+['fb','fl','fs'].forEach(i=>$(i).onchange=render);['spx','sol'].forEach(i=>$(i).onchange=overlay);
+$('list').onclick=e=>{const li=e.target.closest('li');if(li)show(D.patches.find(p=>p.id==li.dataset.id))};
+function relabel(k){if(!cur)return;const body={id:cur.id,label:k==cur.label?'':k};
+ fetch('/api/label',{method:'POST',body:JSON.stringify(body)}).then(()=>{if(body.label)COR[cur.id]={label:k};else delete COR[cur.id];show(cur)})}
+$('labbtn').onclick=e=>{if(e.target.dataset.k)relabel(e.target.dataset.k)};
+document.onkeydown=e=>{if(e.target.tagName=='SELECT')return;const i=view.indexOf(cur);
+ if(e.key=='ArrowRight'||e.key=='ArrowDown'){e.preventDefault();view[i+1]&&show(view[i+1])}
+ else if(e.key=='ArrowLeft'||e.key=='ArrowUp'){e.preventDefault();view[i-1]&&show(view[i-1])}
+ else if(/^[1-6]$/.test(e.key))relabel(KEYS[+e.key-1])};
+Promise.all([fetch('data.json').then(r=>r.json()),fetch('/api/corrections').then(r=>r.json()),fetch('releases.json').then(r=>r.json())]).then(([d,c,rl])=>{D=d;COR=c;REL=rl;
+ $('ttl').textContent=`${d.village} · plain_model Wayback compare`;document.title=$('ttl').textContent;render();show(view[0])});
+</script></body></html>

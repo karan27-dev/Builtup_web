@@ -1,0 +1,41 @@
+pid,label,note
+R001,CLR,Wayback Dec25 unchanged; S2 Feb26 shows large bare patch (cleared after Dec25)
+R002,VEG,trees replaced by planted plot
+R003,NC,
+R004,NC,
+R005,CLR,S2 Feb26 bare patch; Wayback Dec25 not yet
+R006,NEAR,new apartment/houses right next to patch
+R007,UNC,no Wayback after Feb 2025
+R008,CLR,cleared bare plot
+R009,NC,
+R010,NC,
+R011,CLR,cleared and laid out in rows
+R012,VEG,crop field change; house existed
+R013,CLR,small clearing beside house
+R014,NEAR,new large building just north
+R015,UNC,before tile missing
+R016,NC,existing house
+R017,NC,
+R018,VEG,trees cut/browned
+R019,NC,
+R020,NEW,new white building in patch
+R021,NC,
+R022,NC,
+R023,VEG,plot cultivated
+R024,VEG,trees cleared/brown
+R025,NC,
+R026,NC,existing house
+R027,CLR,trees cleared around structure
+R028,NC,
+R029,VEG,
+R030,NEW,new white building in patch
+R031,NEAR,new large shed just north
+R032,VEG,trees cut
+R033,NC,
+R034,VEG,trees to crop rows
+R035,NEW,small new roof in patch (low confidence)
+R036,NC,existing house
+R037,NEW,two new buildings in patch
+R038,NEW,apartment block extension into patch
+R039,CLR,plot walled and cleared by river
+R040,VEG,trees cut to field

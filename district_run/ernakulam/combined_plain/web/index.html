@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script src="https://unpkg.com/@turf/turf@6.5.0/turf.min.js"></script>
+<title>Combined pipeline · Ernakulam plain units · check portal</title>
+<style>
+:root{--ink:#111;--ink2:#4a4a46;--muted:#86857f;--line:#dedcd6;--bg:#f6f5f2;--acc:#1d3f6e;--tp:#1a9850;--fp:#d73027;--fn:#f28e2b;--tn:#8c8c8c}
+*{box-sizing:border-box}body{margin:0;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);font-size:13.5px}
+header{background:var(--acc);color:#fff;padding:10px 18px;display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+header h1{font-size:16px;margin:0;font-weight:600}header .sub{opacity:.85;font-size:12px}
+.tabs{display:flex;gap:4px;margin-left:auto}.tabs button{font:inherit;border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;padding:5px 12px;border-radius:5px;cursor:pointer}
+.tabs button.on{background:#fff;color:var(--acc);font-weight:600}
+select,input,textarea{font:inherit;padding:5px 7px;border:1px solid #c9c7c0;border-radius:5px;background:#fff}
+.ctrl{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding:10px 18px;background:#fff;border-bottom:1px solid var(--line)}
+.ctrl label{font-size:12px;color:var(--ink2)}
+#metrics{padding:14px 18px;max-width:1300px}
+h2{font-size:12px;letter-spacing:1.2px;text-transform:uppercase;color:var(--acc);margin:22px 0 8px}
+table{border-collapse:collapse;background:#fff;font-size:12.5px;width:100%}td,th{border:1px solid var(--line);padding:5px 7px;text-align:right}
+th{background:#f0efeb;font-weight:600;text-align:center}td:first-child,th:first-child{text-align:left}
+tr.sel td{background:#e8eef7;font-weight:600}
+.note{color:var(--ink2);font-size:12px;line-height:1.5;max-width:1100px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:8px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:6px;padding:9px 11px}.kpi .h{font-size:10.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.8px}
+.kpi .v{font-size:20px;font-weight:700;margin-top:3px}.kpi .s{font-size:11.5px;color:var(--ink2)}
+#check{display:none;grid-template-columns:300px 1fr 330px;height:calc(100vh - 100px)}
+aside{border-right:1px solid var(--line);background:#fff;display:flex;flex-direction:column;min-height:0}
+.filters{padding:8px;border-bottom:1px solid var(--line);display:grid;gap:5px}.filters select{width:100%}
+.list{overflow:auto;flex:1}.item{padding:6px 10px;border-bottom:1px solid #f0efeb;cursor:pointer;display:flex;justify-content:space-between;gap:6px}
+.item:hover{background:#f3f6fb}.item.on{background:#e2eaf6}.item .id{font-weight:700;font-size:12.5px}.item .v{color:var(--muted);font-size:11px}
+.tags{display:flex;flex-direction:column;align-items:flex-end;gap:3px}
+.tag{font-size:10.5px;padding:1px 6px;border-radius:8px;background:#e6e5e1;color:#333;white-space:nowrap}
+.o-TP{background:var(--tp);color:#fff}.o-FP{background:var(--fp);color:#fff}.o-FN{background:var(--fn);color:#fff}.o-TN{background:var(--tn);color:#fff}
+.b-A{background:#1d3f6e;color:#fff}.b-B{background:#7a4b9c;color:#fff}
+main{overflow:auto;padding:12px 16px}main img{width:100%;max-width:1010px;border:1px solid var(--line);background:#fff;display:block}
+.links{margin:8px 0;display:flex;gap:14px}.links a{color:var(--acc);font-size:12.5px}
+.panel{border-left:1px solid var(--line);background:#fff;padding:10px 13px;overflow:auto}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:3px 10px;font-size:12.5px}.kv b{color:var(--ink2);font-weight:500}
+.btns{display:grid;gap:5px}.btns button{font:inherit;text-align:left;padding:7px 9px;border:1px solid #ccc;border-radius:5px;background:#fff;cursor:pointer;display:flex;justify-content:space-between}
+.btns button.sel{border-color:var(--acc);background:#e2eaf6;font-weight:700}.btns kbd{font-size:11px;color:var(--muted)}
+.nav{display:flex;gap:6px;margin-top:8px}.nav button{flex:1;font:inherit;padding:7px;border:none;border-radius:5px;background:var(--acc);color:#fff;cursor:pointer}
+.wb{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px}.wb .m{height:min(62vh,640px);border:1px solid var(--line);background:#222}
+.wbbar{display:flex;gap:10px;align-items:center;margin-bottom:6px;font-size:12.5px;flex-wrap:wrap}.wbbar b{color:var(--acc)}
+main .leaflet-container img{border:0!important;max-width:none!important;background:none!important}
+.nocard{padding:40px;background:#fff;border:1px dashed #bbb;color:var(--muted);text-align:center;max-width:1010px}
+</style></head><body>
+<header><h1>Combined new-construction pipeline · Ernakulam · plain units</h1><span class="sub" id="sub"></span>
+<div class="tabs"><button id="tM" class="on">Metrics</button><button id="tC">Check patches</button></div></header>
+<div class="ctrl">
+<label>Branch A cut-off <select id="cut"></select></label>
+<label>Truth <select id="truth"><option value="c">Claude visual</option><option value="h">Human where checked, else Claude</option></select></label>
+<label>Counts <select id="view"><option value="w">Weighted estimate (all patches)</option><option value="r">Judged patches only (raw)</option></select></label>
+<input id="who" placeholder="Your name" style="width:150px">
+</div>
+<div id="metrics"></div>
+<div id="check">
+<aside><div class="filters">
+<select id="fb"><option value="">Both branches</option><option value="A" selected>Branch A · DW rule + L1</option><option value="B">Branch B · infill rule</option></select>
+<select id="fv"><option value="">All units</option></select>
+<select id="fo"><option value="">All outcomes</option><option>TP</option><option>FP</option><option>FN</option><option>TN</option></select>
+<select id="fj"><option value="">All patches</option><option value="todo">Not human-labelled yet</option><option value="done">Human-labelled</option><option value="redo">Re-check: labelled before date fix</option><option value="j">Claude-judged only</option><option value="dis">Human ≠ Claude</option></select>
+</div><div class="list" id="list"></div></aside>
+<main><div class="wbbar"><b>Live Wayback (zoom/pan synced)</b><label>Left <select id="rl"></select></label><label>Right <select id="rr"></select></label><label><input type="checkbox" id="ol" checked> outline</label><span class="note" id="capn"></span><span class="note">Scroll to zoom · drag to pan · </span></div>
+<div class="wb"><div class="m" id="mL"></div><div class="m" id="mR"></div></div>
+<details><summary class="note" style="cursor:pointer">Static card (Wayback chips + Sentinel-2)</summary><div id="img"></div></details><div class="links" id="links"></div>
+<p class="note">Dropdowns list the actual Wayback capture dates available at this patch (★ = Nov–Apr dry-season window). Default: capture closest to mid-Feb 2025 (left) and mid-Feb 2026 (right). Yellow outline = detected patch. Cyan dashed = 20 m buffer (2 Sentinel-2 pixels): judge the whole area inside the cyan ring — a new building anywhere inside it counts as NEW.</p></main>
+<div class="panel"><h2 style="margin-top:4px">Patch</h2><div class="kv" id="info"></div>
+<h2>Your label</h2><div class="btns" id="btns"></div>
+<textarea id="notes" rows="2" placeholder="Notes" style="margin-top:6px;width:100%"></textarea>
+<div class="nav"><button id="prev">← Prev</button><button id="next">Next →</button></div>
+<p class="note">Keys 1–6 label · ← → move. Positive = NEW or CLR. RENO = existing roof renovated (not new).</p></div>
+</div>
+<script>
+const $=i=>document.getElementById(i);const CUTS=[0.3,0.4,0.5,0.6,0.65,0.7,0.8,0.9];
+const LABELS=[['NEW','New building / roof'],['CLR','Cleared / under construction'],['RENO','Existing roof renovated'],['NC','No change'],['VEG','Vegetation / season'],['UNSURE','Unsure']];
+const POS=x=>x==='NEW'||x==='CLR';let P=[],Lb={},view=[],cur=0;
+CUTS.forEach(c=>$('cut').insertAdjacentHTML('beforeend',`<option value="${c}" ${c==0.5?'selected':''}>${c.toFixed(2)}</option>`));
+$('who').value=localStorage.getItem('who')||'';$('who').oninput=()=>localStorage.setItem('who',$('who').value);
+const truth=p=>{const h=Lb[p.id];return ($('truth').value==='h'&&h)?h.label:p.c};
+const judged=p=>{const t=truth(p);return !!t&&t!=='UNSURE'};
+const keptA=(p,c)=>p.s==null||p.s>=c;
+const keep=p=>p.br==='A'?keptA(p,+$('cut').value):p.ex===0;
+const OUT=p=>{if(!judged(p))return'';const k=keep(p),t=POS(truth(p));return k?(t?'TP':'FP'):(t?'FN':'TN')};
+const f1=(a,b)=>a+b?2*a*b/(a+b):0, pct=x=>isNaN(x)?'–':(100*x).toFixed(1)+'%', n0=x=>Math.round(x).toLocaleString();
+function cm(rows,k,W){let tp=0,fp=0,fn=0,tn=0;rows.forEach(p=>{const w=W?p.w:1,t=POS(truth(p)),kk=k(p);if(kk&&t)tp+=w;else if(kk)fp+=w;else if(t)fn+=w;else tn+=w});
+ const pr=tp/(tp+fp),rc=tp/(tp+fn);return{tp,fp,fn,tn,pr,rc,f:f1(pr,rc),acc:(tp+tn)/(tp+fp+fn+tn)}}
+function render(){
+ const W=$('view').value==='w',c=+$('cut').value,A=P.filter(p=>p.br==='A'),B=P.filter(p=>p.br==='B');
+ const Aj=A.filter(judged),Bj=B.filter(judged);
+ const units=new Set(P.map(p=>p.v)).size;
+ $('sub').textContent=`${units} plain units · Branch A ${A.length} patches (${A.filter(judged).length} judged) · Branch B ${B.length} patches (${Bj.length} judged)`;
+ // KPIs at chosen cut-off
+ const a=cm(Aj,p=>keptA(p,c),W), b=cm(Bj,p=>p.ex===0,W), b0=cm(Bj,p=>true,W);
+ const totTP=a.tp+b.tp, totFP=a.fp+b.fp;
+ let h=`<h2>Summary at Branch A cut-off ${c.toFixed(2)} (${W?'weighted estimate for all patches':'judged patches only'})</h2><div class="kpis">
+ <div class="kpi"><div class="h">Real construction found</div><div class="v">${n0(totTP)}</div><div class="s">A ${n0(a.tp)} + B ${n0(b.tp)}</div></div>
+ <div class="kpi"><div class="h">Combined precision</div><div class="v">${pct(totTP/(totTP+totFP))}</div><div class="s">kept ${n0(totTP+totFP)}, false ${n0(totFP)}</div></div>
+ <div class="kpi"><div class="h">Branch A precision / recall</div><div class="v">${pct(a.pr)}</div><div class="s">recall ${pct(a.rc)} of DW-rule construction</div></div>
+ <div class="kpi"><div class="h">Branch B precision</div><div class="v">${pct(b.pr)}</div><div class="s">rule only ${pct(b0.pr)} · after 2023-building removal</div></div>
+ <div class="kpi"><div class="h">Added by Branch B</div><div class="v">+${n0(b.tp)}</div><div class="s">real new buildings missed by DW rule</div></div>
+ <div class="kpi"><div class="h">Repaint list (B, existed 2023)</div><div class="v">${n0(B.filter(p=>p.ex===1).length)}</div><div class="s">patches, kept separately</div></div></div>`;
+ // Branch A table
+ h+=`<h2>Branch A · DW rule + L1 logistic · every cut-off</h2><table><tr><th>Cut-off</th><th>Patches kept (all)</th><th>Real construction in kept</th><th>TP</th><th>FP</th><th>FN</th><th>TN</th><th>Precision</th><th>Recall</th><th>F1</th><th>Accuracy</th></tr>`;
+ [null,...CUTS].forEach(cc=>{const k=cc==null?()=>true:p=>keptA(p,cc),m=cm(Aj,k,W),all=cc==null?A.length:A.filter(p=>keptA(p,cc)).length;
+  h+=`<tr class="${cc===c?'sel':''}"><td>${cc==null?'Rule only':'p ≥ '+cc.toFixed(2)}</td><td>${all}</td><td>${n0(m.tp)}</td><td>${n0(m.tp)}</td><td>${n0(m.fp)}</td><td>${n0(m.fn)}</td><td>${n0(m.tn)}</td><td>${pct(m.pr)}</td><td>${pct(m.rc)}</td><td>${m.f.toFixed(3)}</td><td>${pct(m.acc)}</td></tr>`});
+ h+=`</table><p class="note">Positive = NEW or CLR. Recall is relative to construction the DW rule found (Branch A cannot see what the rule missed). Weighted = each judged patch counts for N/n patches of its sampling stratum; pilot and Test-A units were fully judged (weight 1). Pilot and Test-A scores are 5-fold out-of-fold.</p>`;
+ // Branch B table
+ h+=`<h2>Branch B · infill brightness rule + 2023 building check</h2><table><tr><th>Step</th><th>Patches (all)</th><th>Kept as new</th><th>TP</th><th>FP</th><th>FN</th><th>TN</th><th>Precision</th><th>Recall</th></tr>`;
+ const bb=[['5-check rule (no 2023 check)',p=>true],['+ remove 2023 buildings (t ≥ 0.30)',p=>p.ex===0]];
+ bb.forEach(([nm,k])=>{const m=cm(Bj,k,W);h+=`<tr><td>${nm}</td><td>${B.length}</td><td>${B.filter(k).length}</td><td>${n0(m.tp)}</td><td>${n0(m.fp)}</td><td>${n0(m.fn)}</td><td>${n0(m.tn)}</td><td>${pct(m.pr)}</td><td>${pct(m.rc)}</td></tr>`});
+ const lab={};Bj.forEach(p=>{const t=truth(p);lab[t]=(lab[t]||0)+(W?p.w:1)});
+ h+=`</table><p class="note">Judged label mix (${W?'weighted':'raw'}): ${Object.entries(lab).map(([k,v])=>k+' '+n0(v)).join(' · ')}. FN here = real new building moved to the repaint list by the 2023 check.</p>`;
+ // per unit
+ const U={};P.forEach(p=>{const u=U[p.v]||(U[p.v]={A:0,Ak:0,B:0,Bk:0,ja:0,ta:0,jb:0,tb:0});if(p.br==='A'){u.A++;if(keptA(p,c))u.Ak++;if(judged(p)&&keptA(p,c)){u.ja++;if(POS(truth(p)))u.ta++}}else{u.B++;if(p.ex===0)u.Bk++;if(judged(p)&&p.ex===0){u.jb++;if(POS(truth(p)))u.tb++}}});
+ h+=`<h2>Per unit (cut-off ${c.toFixed(2)})</h2><table><tr><th>Unit</th><th>A rule patches</th><th>A kept</th><th>A judged kept</th><th>A precision</th><th>B rule patches</th><th>B kept (new)</th><th>B judged kept</th><th>B precision</th><th>Total kept</th></tr>`;
+ Object.entries(U).sort((x,y)=>(y[1].Ak+y[1].Bk)-(x[1].Ak+x[1].Bk)).forEach(([v,u])=>{h+=`<tr><td>${v}</td><td>${u.A}</td><td>${u.Ak}</td><td>${u.ja}</td><td>${u.ja?pct(u.ta/u.ja):'–'}</td><td>${u.B}</td><td>${u.Bk}</td><td>${u.jb}</td><td>${u.jb?pct(u.tb/u.jb):'–'}</td><td>${u.Ak+u.Bk}</td></tr>`});
+ $('metrics').innerHTML=h+'</table>';
+ if($('check').style.display==='grid')filter();
+}
+function filter(){const b=$('fb').value,v=$('fv').value,o=$('fo').value,j=$('fj').value;
+ view=P.filter(p=>(!b||p.br===b)&&(!v||p.v===v)&&(!o||OUT(p)===o)&&(j===''||(j==='j'&&p.c)||(j==='todo'&&!Lb[p.id])||(j==='done'&&Lb[p.id])||(j==='redo'&&Lb[p.id]&&(Lb[p.id].at||'')<'2026-12-09T16:12')||(j==='dis'&&Lb[p.id]&&p.c&&Lb[p.id].label!==p.c)));
+ $('list').innerHTML=view.slice(0,3000).map((p,i)=>`<div class="item" data-i="${i}"><div><div class="id">${p.id}</div><div class="v">${p.v} · ${p.area} m²${p.s!=null?' · p '+p.s.toFixed(2):''}</div></div><div class="tags"><span class="tag b-${p.br}">${p.br==='A'?'A · DW':(p.ex?'B · repaint list':'B · infill')}</span>${OUT(p)?`<span class="tag o-${OUT(p)}">${OUT(p)}</span>`:''}${truth(p)?`<span class="tag">${truth(p)}</span>`:''}</div></div>`).join('');
+ document.querySelectorAll('.item').forEach(e=>e.onclick=()=>go(+e.dataset.i));go(Math.min(cur,view.length-1))}
+function go(i){if(!view.length){$('img').innerHTML='';return}cur=Math.max(0,Math.min(view.length-1,i));const p=view[cur],l=Lb[p.id];showPatch(p);
+ document.querySelectorAll('.item').forEach(e=>e.classList.toggle('on',+e.dataset.i===cur));const on=document.querySelector('.item.on');on&&on.scrollIntoView({block:'nearest'});
+ $('img').innerHTML=`<img src="/cards/${p.id}.jpg" onerror="this.outerHTML='<div class=nocard>Card still being generated — use Wayback / Google Earth links below.</div>'">`;
+ $('links').innerHTML=`<a target="_blank" href="https://livingatlas.arcgis.com/wayback/#mapCenter=${p.lon.toFixed(6)}%2C${p.lat.toFixed(6)}%2C18">Esri Wayback ↗</a><a target="_blank" href="https://earth.google.com/web/@${p.lat.toFixed(6)},${p.lon.toFixed(6)},60a,400d,35y,0h,0t,0r">Google Earth ↗</a>`;
+ $('info').innerHTML=`<b>ID</b><span>${p.id}</span><b>Unit</b><span>${p.v}</span><b>Branch</b><span>${p.br==='A'?'A · DW rule + L1':'B · infill rule'}</span><b>Area</b><span>${p.area} m²</span><b>L1 score</b><span>${p.s==null?'–':p.s.toFixed(3)}${p.br==='B'?' (info only)':''}</span>${p.br==='B'?`<b>2023 building</b><span>${p.ex?'yes → repaint list':'no → new infill'} (t=${p.t})</span>`:''}<b>Decision</b><span>${keep(p)?'kept as new':'not kept'}</span><b>Claude</b><span>${p.c||'not judged'}${p.cn?' · '+p.cn:''}</span><b>Outcome</b><span>${OUT(p)||'–'}</span><b>Weight</b><span>${p.w==null?'–':(+p.w).toFixed(2)}</span><b>lon, lat</b><span>${p.lon.toFixed(5)}, ${p.lat.toFixed(5)}</span>`;
+ $('notes').value=l?l.notes:'';$('btns').innerHTML=LABELS.map(([k,t],j)=>`<button data-k="${k}" class="${l&&l.label===k?'sel':''}">${t}<kbd>${j+1}</kbd></button>`).join('');
+ document.querySelectorAll('#btns button').forEach(b=>b.onclick=()=>save(b.dataset.k))}
+function save(k){const p=view[cur];if(!p)return;fetch('/api/label',{method:'POST',body:JSON.stringify({id:p.id,label:k,notes:$('notes').value,by:$('who').value})}).then(()=>{Lb[p.id]={label:k,notes:$('notes').value,by:$('who').value};render();go(cur+1)})}
+$('prev').onclick=()=>go(cur-1);$('next').onclick=()=>go(cur+1);
+document.onkeydown=e=>{if($('check').style.display!=='grid'||['INPUT','TEXTAREA','SELECT'].includes(document.activeElement.tagName))return;if(e.key>='1'&&e.key<='6')save(LABELS[+e.key-1][0]);else if(e.key==='ArrowRight')go(cur+1);else if(e.key==='ArrowLeft')go(cur-1)};
+['cut','truth','view'].forEach(i=>$(i).onchange=render);['fb','fv','fo','fj'].forEach(i=>$(i).onchange=()=>{cur=0;filter()});
+$('tM').onclick=()=>{$('tM').classList.add('on');$('tC').classList.remove('on');$('metrics').style.display='block';$('check').style.display='none'};
+$('tC').onclick=()=>{setTimeout(()=>{initMaps();showPatch(view[cur])},60);$('tC').classList.add('on');$('tM').classList.remove('on');$('metrics').style.display='none';$('check').style.display='grid';filter()};
+fetch('/api/data').then(r=>r.json()).then(d=>{P=d.patches;Lb=d.labels;[...new Set(P.map(p=>p.v))].sort().forEach(v=>$('fv').insertAdjacentHTML('beforeend',`<option>${v}</option>`));render();if(location.hash==='#check')$('tC').click()});
+
+// ---------- live Wayback viewer ----------
+let GEO={},REL=[],mL,mR,tL,tR,oL,oR,bL,bR,sync=false;
+const TURL=id=>`https://wayback.maptiles.arcgis.com/arcgis/rest/services/World_Imagery/WMTS/1.0.0/default028mm/MapServer/tile/${id}/{z}/{y}/{x}`;
+function pickRel(prefix){const r=REL.filter(x=>x.d<=prefix);return (r.length?r[r.length-1]:REL[0]).id}
+function initMaps(){
+ if(mL||!window.L)return;
+ const o={zoomControl:true,attributionControl:false,maxZoom:20};
+ mL=L.map('mL',o);mR=L.map('mR',o);
+
+ tL=L.tileLayer(TURL(pickRel('2025-04-30')),{maxZoom:20,maxNativeZoom:19}).addTo(mL);tR=L.tileLayer(TURL(pickRel('2026-04-30')),{maxZoom:20,maxNativeZoom:19}).addTo(mR);
+ $('rl').onchange=()=>tL.setUrl(TURL($('rl').value));$('rr').onchange=()=>tR.setUrl(TURL($('rr').value));
+ const s=(a,b)=>a.on('move',()=>{if(sync)return;sync=true;b.setView(a.getCenter(),a.getZoom(),{animate:false});sync=false});s(mL,mR);s(mR,mL);
+ $('ol').onchange=()=>showPatch(view[cur]);
+}
+function pickCap(caps,target,lo,hi){const w=caps.filter(c=>c.d>=lo&&c.d<=hi);const pool=w.length?w:caps;const t=Date.parse(target);return pool.reduce((a,b)=>Math.abs(Date.parse(b.d)-t)<Math.abs(Date.parse(a.d)-t)?b:a)}
+function loadCaps(p){
+ ['rl','rr'].forEach(s=>$(s).innerHTML='<option>loading captures…</option>');
+ fetch(`/api/captures?lon=${p.lon}&lat=${p.lat}`).then(r=>r.json()).then(caps=>{
+  if(view[cur]!==p)return;
+  if(!caps.length){['rl','rr'].forEach(s=>$(s).innerHTML='<option>no capture info</option>');return}
+  const win=d=>(d>='2024-11-01'&&d<='2025-04-30')?' ★2025':(d>='2025-11-01'&&d<='2026-04-30')?' ★2026':'';
+  const opts=caps.map(c=>`<option value="${c.id}">${c.d}${win(c.d)}  (rel ${c.rel})</option>`).join('');
+  $('rl').innerHTML=opts;$('rr').innerHTML=opts;
+  const a=pickCap(caps,'2025-02-15','2024-11-01','2025-04-30');let b=pickCap(caps,'2026-02-15','2025-11-01','2026-04-30');if(b.id===a.id){const later=caps.filter(c=>c.rel>a.rel);if(later.length)b=later[later.length-1]}
+  $('rl').value=a.id;$('rr').value=b.id;tL.setUrl(TURL(a.id));tR.setUrl(TURL(b.id));
+  $('capn').textContent=`${caps.length} distinct images here · ★ = Nov–Apr window`+(a.id===b.id?' · ⚠ no new capture for 2026 window':'');
+ });
+}
+function showPatch(p){
+ if(!p||!mL)return;const g=GEO[p.id];loadCaps(p);
+ [oL,oR,bL,bR].forEach(o=>o&&o.remove());oL=oR=bL=bR=null;
+ if(g&&$('ol').checked){const st={color:'#ffe600',weight:2,fill:false};oL=L.geoJSON(g,{style:st}).addTo(mL);oR=L.geoJSON(g,{style:st}).addTo(mR);try{const b=turf.buffer(g,20,{units:'meters'});const sb={color:'#00e5ff',weight:1.5,dashArray:'5 5',fill:false};bL=L.geoJSON(b,{style:sb}).addTo(mL);bR=L.geoJSON(b,{style:sb}).addTo(mR)}catch(e){}}
+ const z=p.area>5000?17:p.area>1500?18:19;mL.setView([p.lat,p.lon],z,{animate:false});mR.setView([p.lat,p.lon],z,{animate:false});
+ setTimeout(()=>{mL.invalidateSize();mR.invalidateSize()},50);
+}
+Promise.all([fetch('/geoms.json').then(r=>r.json()),fetch('/releases.json').then(r=>r.json())]).then(([g,r])=>{GEO=g;REL=r;});
+document.addEventListener('keydown',e=>{if(!mL||['INPUT','TEXTAREA','SELECT'].includes(document.activeElement.tagName))return;
+ const m={q:'2024-04-30',w:'2025-04-30',e:'2026-04-30'}[e.key.toLowerCase()];if(m){$('rl').value=pickRel(m);tL.setUrl(TURL($('rl').value))}});
+</script></body></html>

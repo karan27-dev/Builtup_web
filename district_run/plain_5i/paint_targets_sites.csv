@@ -1,0 +1,161 @@
+id,br,village,label,category,a,area_m2,note
+DW-628145-001,A,Kulasekharamangalam,CLR,new_construction,0.911,7600,trees cleared; levelled bare plot among houses
+DW-628145-002,A,Kulasekharamangalam,NEW,new_construction,0.65,4900,small new grey roof inside; trees thinned
+DW-628139-001,A,Chempu,CLR,new_construction,0.565,800,coconut plot cleared and levelled with tracks
+DW-628139-004,A,Chempu,CLR,new_construction,0.959,700,cleared plot with foundation and blue sheets
+DW-627898-009,A,Kodakara,NEW,new_construction,0.91,3400,new white-roof building in cleared patch
+DW-627898-013,A,Kodakara,CLR,new_construction,0.994,2800,land levelled; plot layout with internal roads
+DW-627898-015,A,Kodakara,NEW,new_construction,0.976,2800,new white-roof building at plot edge
+DW-627898-018,A,Kodakara,RENO,repaint,0.571,2600,old roof replaced by white roof
+DW-627898-019,A,Kodakara,NEW,new_construction,0.976,2500,large new white building replacing small shed
+DW-627898-032,A,Kodakara,RENO,repaint,0.783,1200,existing grey structure now white roof
+DW-627898-036,A,Kodakara,CLR,new_construction,0.601,1000,trees cleared; small white structure; site work
+DW-627898-038,A,Kodakara,NEW,new_construction,0.734,700,new white roof beside old shed
+DW-627898-042,A,Kodakara,RENO,repaint,0.106,500,existing roof replaced/recoloured white
+DW-627898-043,A,Kodakara,NEW,new_construction,0.132,500,new structure on 2025 cleared plot
+DW-628148-001,A,Vaikom (Part),RENO,repaint,0.764,2000,existing grey roof now white; palms
+INF-628145-003,B,Kulasekharamangalam,NEW,new_construction,,600,new white-roof house on bare ground
+INF-628145-004,B,Kulasekharamangalam,RENO,repaint,,600,existing roof footprint now white
+INF-628145-007,B,Kulasekharamangalam,RENO,repaint,,400,brown roof now white same footprint
+INF-628145-008,B,Kulasekharamangalam,RENO,repaint,,700,grey roof now white same footprint
+INF-628145-010,B,Kulasekharamangalam,RENO,repaint,,600,existing roof brightened same footprint
+INF-628145-012,B,Kulasekharamangalam,RENO,repaint,,800,existing roof now white
+INF-628145-014,B,Kulasekharamangalam,RENO,repaint,,700,existing roof changed colour
+INF-628145-016,B,Kulasekharamangalam,NEW,new_construction,,800,new white house on 2025 cleared plot
+INF-628145-017,B,Kulasekharamangalam,RENO,repaint,,800,existing roofs; colour change
+INF-628145-018,B,Kulasekharamangalam,RENO,repaint,,400,grey roof now bright white
+INF-628145-019,B,Kulasekharamangalam,NEW,new_construction,,1100,new white house on 2025 bare plot
+INF-628145-022,B,Kulasekharamangalam,RENO,repaint,,700,grey roof turned white same footprint
+INF-628145-024,B,Kulasekharamangalam,NEW,new_construction,,500,new white roof in vegetation
+INF-628145-025,B,Kulasekharamangalam,RENO,repaint,,800,grey roof now white same footprint
+INF-628145-027,B,Kulasekharamangalam,NEW,new_construction,,500,cleared plot now white building
+INF-628145-030,B,Kulasekharamangalam,NEW,new_construction,,600,new white roof under trees
+INF-628145-039,B,Kulasekharamangalam,RENO,repaint,,500,existing grey roof now white
+INF-628145-043,B,Kulasekharamangalam,NEW,new_construction,,400,new small white roof
+INF-628145-046,B,Kulasekharamangalam,CLR,new_construction,,500,vegetated plot cleared to bare soil
+INF-628145-053,B,Kulasekharamangalam,NEW,new_construction,,500,new small white roof
+INF-628145-054,B,Kulasekharamangalam,NEW,new_construction,,700,cleared plot now built house
+INF-628145-057,B,Kulasekharamangalam,CLR,new_construction,,1400,bare plot with tarp and materials
+INF-628145-058,B,Kulasekharamangalam,RENO,repaint,,400,existing grey roof now white
+INF-628145-060,B,Kulasekharamangalam,RENO,repaint,,400,existing roof brightened
+INF-628145-065,B,Kulasekharamangalam,RENO,repaint,,900,existing building roof changed
+INF-628145-069,B,Kulasekharamangalam,RENO,repaint,,500,existing grey roofs now white
+INF-628145-070,B,Kulasekharamangalam,RENO,repaint,,500,existing building roof now white
+INF-628145-072,B,Kulasekharamangalam,RENO,repaint,,400,white roof at edge over prior structure
+INF-628145-073,B,Kulasekharamangalam,RENO,repaint,,500,grey roof now white
+INF-628139-002,B,Chempu,RENO,repaint,,400,grey roof now white
+INF-628139-009,B,Chempu,RENO,repaint,,400,light roof existed now whiter
+INF-628139-016,B,Chempu,RENO,repaint,,900,existing roof tree removed
+INF-628139-019,B,Chempu,NEW,new_construction,,400,new white roof in trees
+INF-628139-020,B,Chempu,NEW,new_construction,,400,new white roof in trees
+INF-628139-024,B,Chempu,RENO,repaint,,300,grey roof now white
+INF-628139-029,B,Chempu,RENO,repaint,,700,existing roof now white
+INF-628139-030,B,Chempu,RENO,repaint,,700,grey roof now white
+INF-628139-033,B,Chempu,RENO,repaint,,600,existing building roof whiter
+INF-628139-035,B,Chempu,NEW,new_construction,,700,new white building on bare patch
+INF-628139-036,B,Chempu,RENO,repaint,,400,existing roof now white
+INF-628139-038,B,Chempu,RENO,repaint,,800,existing roof now whiter
+INF-628139-039,B,Chempu,RENO,repaint,,400,grey roof now white
+INF-628139-042,B,Chempu,RENO,repaint,,600,grey roof now white
+INF-628139-050,B,Chempu,RENO,repaint,,400,existing building roof changed
+INF-628139-051,B,Chempu,RENO,repaint,,300,small grey structure now white
+INF-628139-052,B,Chempu,RENO,repaint,,1500,existing building roof now white
+INF-628139-054,B,Chempu,NEW,new_construction,,300,new small white roof
+INF-628139-061,B,Chempu,RENO,repaint,,600,grey roof now white
+INF-628139-073,B,Chempu,RENO,repaint,,400,existing roof now white
+INF-628206-001,B,Perumbalam,RENO,repaint,,700,grey roof now white
+INF-627898-006,B,Kodakara,RENO,repaint,,400,grey roof now white
+INF-627898-013,B,Kodakara,NEW,new_construction,,2000,large new building on cleared plot
+INF-627898-016,B,Kodakara,RENO,repaint,,400,existing roof tree cleared
+INF-627898-018,B,Kodakara,RENO,repaint,,800,existing roofs changed colour
+INF-627898-022,B,Kodakara,RENO,repaint,,700,grey roof now white
+INF-627898-026,B,Kodakara,RENO,repaint,,300,grey roof now white
+INF-627898-032,B,Kodakara,RENO,repaint,,500,grey roof now white
+INF-627898-034,B,Kodakara,NEW,new_construction,,600,new white roof where trees were
+INF-627898-036,B,Kodakara,NEW,new_construction,,1000,white building on brown open plot
+INF-627898-037,B,Kodakara,RENO,repaint,,400,existing structure roof now white
+INF-627898-038,B,Kodakara,RENO,repaint,,400,existing roof now white
+INF-627898-039,B,Kodakara,RENO,repaint,,3400,existing buildings re-roofed sheet shed
+INF-627898-044,B,Kodakara,NEW,new_construction,,1300,new white building on red plot
+INF-627898-045,B,Kodakara,NEW,new_construction,,600,new white roof
+INF-627898-046,B,Kodakara,NEW,new_construction,,600,foundation in 2025 now roofed house
+INF-627898-047,B,Kodakara,NEW,new_construction,,1200,new white house in vegetation
+INF-627898-050,B,Kodakara,RENO,repaint,,900,grey roof now white
+INF-627898-051,B,Kodakara,NEW,new_construction,,700,new white building
+INF-627898-057,B,Kodakara,RENO,repaint,,800,red roof replaced by sheet roof
+INF-627898-061,B,Kodakara,RENO,repaint,,800,grey roof now white
+INF-627898-063,B,Kodakara,RENO,repaint,,600,grey roof now white
+INF-627898-066,B,Kodakara,RENO,repaint,,400,dark roof now beige
+INF-627898-068,B,Kodakara,RENO,repaint,,500,grey roof now cream
+INF-627898-069,B,Kodakara,NEW,new_construction,,800,new large white roof on plot
+INF-627898-078,B,Kodakara,RENO,repaint,,900,existing building roof now white
+INF-627898-080,B,Kodakara,RENO,repaint,,600,existing roof now white sheet
+INF-627898-082,B,Kodakara,RENO,repaint,,800,existing buildings roof now white
+INF-627898-083,B,Kodakara,NEW,new_construction,,500,new white building on bare plot
+INF-627898-084,B,Kodakara,NEW,new_construction,,600,new white roof on cleared ground
+INF-627898-087,B,Kodakara,RENO,repaint,,300,small existing structure; roof now white
+INF-627898-089,B,Kodakara,NEW,new_construction,,900,new white roofs; low confidence
+INF-627898-094,B,Kodakara,NEW,new_construction,,400,new white roof on brown plot
+INF-627898-096,B,Kodakara,NEW,new_construction,,1000,new white building on laterite plot
+INF-627898-097,B,Kodakara,NEW,new_construction,,800,new white roofs; partial prior structure
+INF-627898-099,B,Kodakara,RENO,repaint,,500,same structure; minor roof change
+INF-627898-102,B,Kodakara,RENO,repaint,,500,grey roof now white; same footprint
+INF-627898-104,B,Kodakara,NEW,new_construction,,300,small white roof among trees; low confidence
+INF-627898-105,B,Kodakara,RENO,repaint,,600,existing house; roof brighter
+INF-627898-112,B,Kodakara,RENO,repaint,,1600,long existing roof re-sheeted
+INF-627898-113,B,Kodakara,RENO,repaint,,700,existing building roof lightened
+INF-627898-116,B,Kodakara,RENO,repaint,,400,existing small building; white patch
+INF-627898-126,B,Kodakara,RENO,repaint,,600,existing roof now white; low confidence
+INF-627898-128,B,Kodakara,RENO,repaint,,300,existing narrow roof now white
+INF-627898-132,B,Kodakara,RENO,repaint,,700,existing grey roof now white
+INF-627898-136,B,Kodakara,RENO,repaint,,400,existing roof now white
+INF-627898-139,B,Kodakara,NEW,new_construction,,800,new white building on cleared plot
+INF-627898-144,B,Kodakara,NEW,new_construction,,400,white roof where dark ground; low confidence
+INF-627898-145,B,Kodakara,RENO,repaint,,300,existing grey roof now white
+INF-627898-149,B,Kodakara,NEW,new_construction,,1500,new white building in garden
+INF-627898-150,B,Kodakara,RENO,repaint,,300,existing roof brighter
+INF-627898-154,B,Kodakara,RENO,repaint,,1300,existing house; roof changed/extended
+INF-627898-162,B,Kodakara,NEW,new_construction,,800,new small roof on bare ground
+INF-627898-163,B,Kodakara,RENO,repaint,,400,existing grey roof now white
+INF-627898-168,B,Kodakara,RENO,repaint,,500,existing roof colour change
+INF-627898-169,B,Kodakara,RENO,repaint,,400,existing small house; roof lighter
+INF-627898-174,B,Kodakara,RENO,repaint,,800,existing grey roof now white
+INF-627898-176,B,Kodakara,RENO,repaint,,500,existing roof partly white
+INF-627898-180,B,Kodakara,CLR,new_construction,,1000,old house replaced; new walls rising
+INF-627898-181,B,Kodakara,RENO,repaint,,300,existing narrow white roof; minor change
+INF-627898-186,B,Kodakara,NEW,new_construction,,400,unroofed walls in 2025 now roofed
+INF-627898-190,B,Kodakara,NEW,new_construction,,600,new roof on cleared ground
+INF-627898-191,B,Kodakara,NEW,new_construction,,400,unroofed structure now roofed
+INF-627898-195,B,Kodakara,RENO,repaint,,300,existing roof brighter
+INF-627898-198,B,Kodakara,RENO,repaint,,400,small existing structure now white
+INF-627898-202,B,Kodakara,NEW,new_construction,,600,unfinished structure now white roof
+INF-627898-204,B,Kodakara,NEW,new_construction,,1800,new white roof upper part
+INF-627898-205,B,Kodakara,RENO,repaint,,600,existing grey roof partly white
+INF-627898-206,B,Kodakara,RENO,repaint,,900,existing roofs brighter
+INF-628148-003,B,Vaikom (Part),RENO,repaint,,400,existing grey roof lighter
+INF-628148-005,B,Vaikom (Part),NEW,new_construction,,600,new white roof on cleared plot
+INF-628148-006,B,Vaikom (Part),RENO,repaint,,500,existing building roof now white
+INF-628148-012,B,Vaikom (Part),RENO,repaint,,600,grey slab now bright white; low confidence
+INF-628148-013,B,Vaikom (Part),NEW,new_construction,,400,new white building on bare plot
+INF-628148-015,B,Vaikom (Part),NEW,new_construction,,600,new white roof; before unclear
+INF-628148-017,B,Vaikom (Part),NEW,new_construction,,600,new roof/slab on bare plot
+INF-628148-020,B,Vaikom (Part),NEW,new_construction,,300,new small white roof by yard
+INF-628148-021,B,Vaikom (Part),RENO,repaint,,300,existing narrow white roof
+INF-628148-023,B,Vaikom (Part),RENO,repaint,,1500,existing grey roofs now white; low confidence
+INF-628148-025,B,Vaikom (Part),NEW,new_construction,,700,new white roof among trees
+INF-628148-028,B,Vaikom (Part),NEW,new_construction,,600,new white roof
+INF-628148-029,B,Vaikom (Part),RENO,repaint,,500,existing grey roof now white
+INF-628148-032,B,Vaikom (Part),NEW,new_construction,,900,new building on cleared ground
+INF-628148-034,B,Vaikom (Part),NEW,new_construction,,700,new white sheets roof; low confidence
+INF-628148-036,B,Vaikom (Part),RENO,repaint,,400,existing grey roof now white
+INF-628148-039,B,Vaikom (Part),RENO,repaint,,800,existing roof same footprint
+INF-628148-040,B,Vaikom (Part),NEW,new_construction,,600,new white building in trees
+INF-628148-044,B,Vaikom (Part),NEW,new_construction,,700,new small white roof; low confidence
+INF-628148-051,B,Vaikom (Part),RENO,repaint,,400,existing roof lighter
+INF-628148-053,B,Vaikom (Part),NEW,new_construction,,800,small new white roof; low confidence
+INF-628148-059,B,Vaikom (Part),RENO,repaint,,500,existing grey roof now white
+INF-628148-061,B,Vaikom (Part),NEW,new_construction,,300,new white roof among trees
+INF-628148-063,B,Vaikom (Part),RENO,repaint,,500,existing grey roof now white
+INF-628148-064,B,Vaikom (Part),NEW,new_construction,,1200,new large building on open plot
+INF-628148-066,B,Vaikom (Part),NEW,new_construction,,700,small new white roof; low confidence
+INF-628148-069,B,Vaikom (Part),RENO,repaint,,300,existing grey roof now white

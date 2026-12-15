@@ -1,0 +1,58 @@
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+/opt/homebrew/lib/python3.14/site-packages/ee/data.py:335: UserWarning: Your project has exceeded the compute quota of its noncommercial tier and is currently in restricted mode.
+  warnings.warn(
+{'village_code': 627960, 'village': 'town 627960', 'candidates': 820, 'selected': 64}
+{'village_code': 627973, 'village': 'town 627973', 'candidates': 297, 'selected': 26}
+{'village_code': 627980, 'village': 'town 627980', 'candidates': 421, 'selected': 68}
+{'village_code': 627985, 'village': 'town 627985', 'candidates': 478, 'selected': 39}
+{'village_code': 627992, 'village': 'town 627992', 'candidates': 499, 'selected': 57}
+{'village_code': 627997, 'village': 'Chellanam', 'candidates': 174, 'selected': 3}
+{'village_code': 628010, 'village': 'town 628010', 'candidates': 33, 'selected': 1}
+{'village_code': 628017, 'village': 'town 628017', 'candidates': 878, 'selected': 59}
+{'village_code': 627968, 'village': 'Manjapra', 'candidates': 927, 'selected': 75}
+{'village_code': 627975, 'village': 'town 627975', 'candidates': 1059, 'selected': 138}
+{'village_code': 803286, 'village': 'town 803286', 'candidates': 615, 'selected': 98}
+{'village_code': 627987, 'village': 'town 627987', 'candidates': 648, 'selected': 91}
+{'village_code': 803288, 'village': 'town 803288', 'candidates': 41, 'selected': 0}
+{'village_code': 627999, 'village': 'town 627999', 'candidates': 616, 'selected': 82}
+{'village_code': 628012, 'village': 'town 628012', 'candidates': 429, 'selected': 51}
+{'village_code': 628019, 'village': 'town 628019', 'candidates': 413, 'selected': 30}
+{'village_code': 627956, 'village': 'town 627956', 'candidates': 1092, 'selected': 116}
+{'village_code': 627976, 'village': 'town 627976', 'candidates': 638, 'selected': 68}
+{'village_code': 627988, 'village': 'town 627988', 'candidates': 759, 'selected': 110}
+{'village_code': 627993, 'village': 'Kuzhuppilly', 'candidates': 218, 'selected': 12}
+{'village_code': 628000, 'village': 'town 628000', 'candidates': 34, 'selected': 5}
+{'village_code': 627974, 'village': 'town 627974', 'candidates': 372, 'selected': 42}
+{'village_code': 803285, 'village': 'town 803285', 'candidates': 712, 'selected': 102}
+{'village_code': 627986, 'village': 'town 627986', 'candidates': 353, 'selected': 25}
+{'village_code': 803287, 'village': 'town 803287', 'candidates': 891, 'selected': 115}
+{'village_code': 627998, 'village': 'town 627998', 'candidates': 352, 'selected': 27}
+{'village_code': 628011, 'village': 'town 628011', 'candidates': 42, 'selected': 3}
+{'village_code': 627972, 'village': 'town 627972', 'candidates': 570, 'selected': 87}
+{'village_code': 627979, 'village': 'town 627979', 'candidates': 1788, 'selected': 326}
+{'village_code': 627984, 'village': 'town 627984', 'candidates': 563, 'selected': 32}
+{'village_code': 627991, 'village': 'town 627991', 'candidates': 481, 'selected': 53}
+{'village_code': 627996, 'village': 'Nayarambalam', 'candidates': 366, 'selected': 24}
+{'village_code': 628009, 'village': 'town 628009', 'candidates': 424, 'selected': 50}
+{'village_code': 628016, 'village': 'town 628016', 'candidates': 580, 'selected': 44}
+{'village_code': 627957, 'village': 'town 627957', 'candidates': 429, 'selected': 56}
+{'village_code': 803284, 'village': 'town 803284', 'candidates': 674, 'selected': 116}
+{'village_code': 627970, 'village': 'Thuravoor', 'candidates': 780, 'selected': 104}
+{'village_code': 627977, 'village': 'town 627977', 'candidates': 340, 'selected': 28}
+{'village_code': 627982, 'village': 'Ezhikkara', 'candidates': 131, 'selected': 11}
+{'village_code': 627989, 'village': 'town 627989', 'candidates': 1173, 'selected': 135}
+{'village_code': 627994, 'village': 'Pallippuram', 'candidates': 729, 'selected': 74}
+{'village_code': 628001, 'village': 'town 628001', 'candidates': 592, 'selected': 62}
+{'village_code': 628007, 'village': 'town 628007', 'candidates': 389, 'selected': 78}
+{'village_code': 628014, 'village': 'town 628014', 'candidates': 256, 'selected': 35}
+{'village_code': 803289, 'village': 'town 803289', 'candidates': 1018, 'selected': 211}
+{'village_code': 627958, 'village': 'town 627958', 'candidates': 511, 'selected': 71}
+{'village_code': 627971, 'village': 'town 627971', 'candidates': 507, 'selected': 54}
+{'village_code': 627978, 'village': 'town 627978', 'candidates': 355, 'selected': 33}
+{'village_code': 627983, 'village': 'town 627983', 'candidates': 996, 'selected': 40}
+{'village_code': 627990, 'village': 'town 627990', 'candidates': 1153, 'selected': 101}
+{'village_code': 628008, 'village': 'town 628008', 'candidates': 753, 'selected': 126}
+{'village_code': 628015, 'village': 'town 628015', 'candidates': 654, 'selected': 92}
+{'village_code': 803290, 'village': 'town 803290', 'candidates': 745, 'selected': 83}
+Branch B candidates 30768 selected 3633

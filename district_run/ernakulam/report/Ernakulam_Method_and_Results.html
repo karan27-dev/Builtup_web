@@ -1,0 +1,194 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Ernakulam New Construction - Method and Results</title><style>
+:root{--ink:#0b0b0b;--ink2:#52514e;--muted:#8a8984;--navy:#0d366b;--blue:#256abf;--sky:#e8f1fc;
+--line:#d9dee5;--band:#f6f8fb;--violet:#6250d6;--surface:#ffffff}
+@page{size:A4;margin:17mm 16mm 18mm 16mm;
+ @bottom-left{content:"Kerala New Built-up Detection \2014  Ernakulam \2014  Method and results";font:8pt "Helvetica Neue";color:#8a8984}
+ @bottom-right{content:"Page " counter(page) " of " counter(pages);font:8pt "Helvetica Neue";color:#8a8984}}
+@page cover{margin:0;@bottom-left{content:none}@bottom-right{content:none}}
+*{box-sizing:border-box}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;font-size:9.6pt;line-height:1.5;color:var(--ink);background:var(--surface);margin:0}
+h1{font-size:21pt;line-height:1.15;color:var(--navy);margin:0 0 4mm;letter-spacing:-.2px}
+h2{font-size:15pt;color:var(--navy);margin:0 0 3mm;padding-top:1mm;break-after:avoid}
+h2 .n{color:var(--blue);margin-right:3mm}
+h3{font-size:11pt;color:var(--ink);margin:5mm 0 1.5mm;break-after:avoid}
+p{margin:0 0 2.6mm} ul,ol{margin:0 0 3mm;padding-left:5mm} li{margin-bottom:1mm}
+section{margin-top:9mm} section.pb{break-before:page;margin-top:0}
+.lead{font-size:11pt;color:var(--ink2);line-height:1.45}
+.muted{color:var(--muted)} .small{font-size:8.4pt}
+table{width:100%;border-collapse:collapse;margin:2mm 0 4mm;font-size:8.4pt;break-inside:auto}
+thead th{background:var(--navy);color:#fff;text-align:left;font-weight:600;padding:1.7mm 2mm;vertical-align:bottom}
+td{padding:1.5mm 2mm;border-bottom:.6px solid var(--line);vertical-align:top}
+tbody tr:nth-child(even) td{background:var(--band)}
+tr{break-inside:avoid} td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:3mm;margin:3mm 0 5mm}
+.kpi{border:1px solid var(--line);border-top:3px solid var(--blue);border-radius:2mm;padding:3mm 3.2mm}
+.kpi .v{font-size:17pt;font-weight:700;color:var(--navy);line-height:1.1}
+.kpi .l{font-size:7.8pt;color:var(--ink2);margin-top:1mm;line-height:1.3}
+.callout{break-inside:avoid;background:var(--sky);border-left:3px solid var(--blue);padding:3mm 4mm;margin:3mm 0 4mm;border-radius:0 2mm 2mm 0}
+.callout.v{background:#f1eefc;border-left-color:var(--violet)}
+.callout b{color:var(--navy)}
+.formula{break-inside:avoid;font-family:Menlo,monospace;font-size:8.8pt;background:var(--band);border:1px solid var(--line);border-radius:2mm;padding:3mm 4mm;margin:2mm 0 4mm;white-space:pre-wrap}
+figure{margin:2mm 0 4mm;break-inside:avoid} figcaption{font-size:8pt;color:var(--ink2);margin-top:1.2mm}
+figcaption b{color:var(--ink)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:5mm}
+.toc{list-style:none;padding:0;margin:4mm 0;columns:1}
+.toc li{display:flex;border-bottom:.6px dotted var(--line);padding:1.6mm 0;font-size:10pt}
+.toc li span.n{width:9mm;color:var(--blue);font-weight:700}
+.tag{display:inline-block;font-size:7.4pt;padding:.3mm 1.6mm;border-radius:1mm;background:var(--sky);color:var(--navy);font-weight:600}
+.cover{page:cover;height:297mm;width:210mm;position:relative;overflow:hidden;background:#0d366b;color:#fff;break-after:page}
+.cover .img{position:absolute;left:0;right:0;top:95mm;bottom:40mm;opacity:.95;background-size:contain;background-repeat:no-repeat;background-position:center}
+.cover .in{position:absolute;left:18mm;right:18mm;top:30mm}
+.cover .kicker{font-size:10pt;letter-spacing:2.5px;text-transform:uppercase;color:#9ec5f4;font-weight:600}
+.cover h1{color:#fff;font-size:34pt;margin:6mm 0 5mm;line-height:1.05}
+.cover .sub{font-size:13pt;color:#cde2fb;max-width:150mm;line-height:1.4}
+.cover .meta{position:absolute;left:18mm;right:18mm;bottom:22mm;display:grid;grid-template-columns:repeat(3,1fr);gap:6mm;font-size:9pt;color:#cde2fb;border-top:1px solid rgba(255,255,255,.3);padding-top:5mm}
+.cover .meta b{display:block;color:#fff;font-size:10.5pt;margin-bottom:1mm}
+.flow{width:100%;margin:2mm 0 3mm}
+
+.cover{background:#0d366b} img{max-width:100%} .steps td:first-child{width:9mm;font-weight:700;color:var(--blue)}
+.stage{font-size:8pt;letter-spacing:1.5px;text-transform:uppercase;color:var(--blue);font-weight:700;margin-bottom:1mm}
+</style></head><body>
+
+<div class="cover"><div class="in">
+<div class="kicker">Kerala village built-up monitoring · District 1 of 14</div>
+<h1>New construction in Ernakulam, February 2025 to February 2026</h1>
+<div class="sub">How the analysis was done, step by step, and what it found. Rule-based method with no trained model, following the team's final methodology of 2 December 2026.</div>
+</div>
+<div class="img" style="background-image:url('../maps/03_Latest_Imagery_with_Sites.png');background-color:#fff;top:105mm;bottom:55mm;left:12mm;right:12mm;border-radius:2mm"></div>
+<div class="meta"><div><b>Area</b>Ernakulam district: 61 villages and 58 towns</div><div><b>Period</b>Feb 2025 vs Feb 2026; monthly radar Apr 2024 to Nov 2026</div><div><b>Prepared</b>02 December 2026</div></div>
+</div>
+
+<section><h1>Contents</h1><ul class="toc">
+<li><span class="n">1</span>Summary</li><li><span class="n">2</span>The method in one picture</li><li><span class="n">3</span>Stage A: set-up (steps 1-4)</li>
+<li><span class="n">4</span>Stage B: signals and baseline (steps 5-7)</li><li><span class="n">5</span>Stage C: masks (step 8)</li>
+<li><span class="n">6</span>Stage D: change detection (steps 9-11)</li><li><span class="n">7</span>Stage E: cleaning and confidence (steps 12-16)</li>
+<li><span class="n">8</span>Stage F: validation and outputs (steps 17-20)</li><li><span class="n">9</span>Results by village</li>
+<li><span class="n">10</span>Changes made to the team document</li><li><span class="n">11</span>Limitations and next steps</li><li><span class="n">12</span>Glossary and files</li></ul></section>
+
+<section class="pb"><h2><span class="n">1</span>Summary</h2>
+<p class="lead">We compared the February 2025 and February 2026 satellite pictures of every 10 m square in Ernakulam, kept only changes that were large, agreed across several sensors and lasted for months, and checked the survivors on dated high-resolution imagery.</p>
+<div class="kpis">
+<div class="kpi"><div class="v">11</div><div class="l">Tier A sites: lasting radar step plus 4 or more signals</div></div>
+<div class="kpi"><div class="v">56</div><div class="l">Tier B sites: 3 signals plus lasting change</div></div>
+<div class="kpi"><div class="v">8.8 ha</div><div class="l">new built area in Tier A + B</div></div>
+<div class="kpi"><div class="v">26 of 61</div><div class="l">villages with an A/B site (+30 sites in towns)</div></div></div>
+<h3>Key findings</h3><ul>
+<li><b>February is the only usable month.</b> Of all 12 months, only February was dry (&lt; 50 mm rain) and clear (&ge; 60% cloud-free) in at least 3 of 4 years in all 14 Kerala districts.</li>
+<li><b>Most raw change is not construction.</b> 13,900 candidate sites passed the first test; 13,655 (98%) were rejected because the change did not last or had no radar step. They were mostly crop cuts, replanting and land clearing.</li>
+<li><b>What remains is mostly real.</b> A first visual look at 17 sites found 7 real new buildings or construction sites, 2 that were not buildings and 8 that could not be decided.</li>
+<li><b>Recall is low.</b> In 8 random 500 m cells, about 24 new roofs were visible on Esri Wayback imagery, and none of them was detected. The method finds larger new sites well but misses most single houses.</li>
+<li><b>High-resolution imagery is often too old to confirm.</b> Only 24 of 67 A/B sites have a Wayback image dated after the detected change.</li></ul>
+<div class="callout"><b>Status.</b> Tier A and B are candidates until a person checks them (step 16). The 2022&rarr;2023 backtest (step 17) and the 200-site accuracy sample (step 18) have not been run, so no precision figure is claimed in this document.</div>
+</section>
+
+<section class="pb"><h2><span class="n">2</span>The method in one picture</h2>
+<div class="formula" style="font-size:6.9pt;white-space:pre;overflow:hidden">Stage A  Set-up        villages + terrain  ->  rain/cloud test  ->  February only  ->  composites
+Stage B  Signals       6 signals per 10 m pixel  ->  each pixel's normal noise (sigma) from Feb 2021-2024
+Stage C  Masks         water, coconut/plantation stands, steep slopes, quarries, existing buildings
+Stage D  Detect        z = (Feb 2026 - Feb 2025) / sigma  ->  signal on if z > 3  ->  >= 2 signals  ->  sites >= 400 m2
+Stage E  Clean         monthly persistence (radar, NDVI, Dynamic World)  ->  shape  ->  score  ->  Tier A / B / C  ->  image check
+Stage F  Validate      backtest (pending)  ->  accuracy sample (pending)  ->  dating  ->  village ranking  ->  maps and files</div>
+<table><thead><tr><th class="">Stage</th><th class="">What goes in</th><th class="">What comes out</th><th class="">Ernakulam result</th></tr></thead><tbody><tr><td class="">A Set-up</td><td class="">119 polygons, DEM, CHIRPS, Cloud Score+</td><td class="">terrain groups, usable months</td><td class="">13 plain, 45 rolling, 3 hilly villages; February</td></tr><tr><td class="">B Signals</td><td class="">Sentinel-1, Sentinel-2, Dynamic World</td><td class="">6 change signals, sigma per pixel</td><td class="">sigma floor per terrain group</td></tr><tr><td class="">C Masks</td><td class="">JRC water, DW, Open Buildings, DEM</td><td class="">pixels to ignore</td><td class="">water, plantations, steep, quarry, built</td></tr><tr><td class="">D Detect</td><td class="">change / sigma</td><td class="">candidate sites</td><td class="">13,900 sites</td></tr><tr><td class="">E Clean</td><td class="">monthly series Apr 2024 - Nov 2026</td><td class="">tiers</td><td class="">A 11, B 56, C 178, rejected 13,655</td></tr><tr><td class="">F Validate</td><td class="">Wayback, random cells</td><td class="">ranking, maps, files</td><td class="">26 villages ranked; recall low</td></tr></tbody></table>
+</section>
+
+<section class="pb"><div class="stage">Stage A</div><h2><span class="n">3</span>Set-up (steps 1-4)</h2>
+<h3>Step 1. Village boundaries and terrain</h3>
+<p>The census village layer gives Ernakulam 119 polygons: 61 named villages (the scope of the study) and 58 unnamed polygons, which are towns. Towns are processed too and reported separately. For every polygon we took the median slope from the Copernicus 30 m elevation model and placed it in a terrain group, because radar and optical signals behave differently on slopes. Every later threshold and the ranking are applied within the group.</p>
+<table><thead><tr><th class="">Group</th><th class="">Median slope</th><th class="num">Named villages</th></tr></thead><tbody><tr><td class="">Plain</td><td class="">&lt; 5&deg;</td><td class="num">13</td></tr><tr><td class="">Rolling</td><td class="">5-10&deg;</td><td class="num">45</td></tr><tr><td class="">Hilly</td><td class="">&ge; 10&deg;</td><td class="num">3</td></tr></tbody></table>
+<p class="small muted">The team document left the 5-10&deg; case open. Because 45 of 61 villages fall there, they form their own group.</p>
+<h3>Step 2. Rain and cloud test for every district and month</h3>
+<p>For each of the 14 districts and each month of 2021-2024 we computed the total rainfall from CHIRPS daily data and the share of Sentinel-2 pixels that were cloud-free (Cloud Score+ cs_cdf &ge; 0.6). A month is <b>good</b> for a district if, in at least 3 of the 4 years, rain was below 50 mm and at least 60% of pixels were clear.</p>
+<h3>Step 3. Common good months</h3>
+<p>Only months that are good in <b>all</b> 14 districts are used, so every village in Kerala is compared over the same months. Only <b>February</b> passed. January failed in Idukki, Kozhikode and Malappuram; March failed in most southern districts because of pre-monsoon rain; December failed almost everywhere because of north-east monsoon rain.</p>
+<h3>Step 4. Composites</h3>
+<p>For every year 2021-2026 we made a February median image from Sentinel-2 (cloud-masked), Dynamic World and Sentinel-1 radar. For February 2025 and February 2026 this used 34 Sentinel-2 scenes each, dated 1-26 February. We also made monthly images from April 2024 to November 2026: radar for every month, optical for the clear months.</p>
+<figure><img src="../maps/04_Terrain_and_Month_Selection.png" style="width:100%"><figcaption><b>Figure 1.</b> Left: terrain group of each village. Right: number of baseline years in which each month passed the rain and cloud test, for all 14 districts. February (red box) is the only month that passes everywhere.</figcaption></figure>
+</section>
+
+<section class="pb"><div class="stage">Stage B</div><h2><span class="n">4</span>Signals and baseline (steps 5-7)</h2>
+<h3>Step 5. Six change signals per 10 m pixel</h3>
+<table><thead><tr><th class="">Signal</th><th class="">Source</th><th class="">What it measures</th><th class="">On new construction</th></tr></thead><tbody><tr><td class="">P</td><td class="">Dynamic World</td><td class="">probability the pixel is built-up</td><td class="">rises</td></tr><tr><td class="">VV</td><td class="">Sentinel-1 radar</td><td class="">echo from hard surfaces; a wall and the ground form a corner reflector (double bounce)</td><td class="">rises</td></tr><tr><td class="">VV - VH</td><td class="">Sentinel-1 radar</td><td class="">building-like versus vegetation-like echo</td><td class="">rises</td></tr><tr><td class="">NDVI</td><td class="">Sentinel-2</td><td class="">greenness</td><td class="">falls</td></tr><tr><td class="">BSI</td><td class="">Sentinel-2</td><td class="">bare soil (cleared or excavated land)</td><td class="">rises</td></tr><tr><td class="">NDBI</td><td class="">Sentinel-2</td><td class="">roofs and concrete</td><td class="">rises</td></tr></tbody></table>
+<p>Only the descending Sentinel-1 orbit covers Ernakulam. Radar pixels in layover or shadow on steep slopes facing or away from the satellite were removed from the two radar signals.</p>
+<h3>Step 6. Each pixel's normal noise</h3>
+<p>Pixels change a little every year even when nothing is built (sun angle, soil moisture, radar speckle). We measured this for every pixel from the four baseline Februaries:</p>
+<div class="formula">sigma = standard deviation of (Feb2022 - Feb2021, Feb2023 - Feb2022, Feb2024 - Feb2023)
+sigma used = max(sigma, sigma floor)      sigma floor = 25th percentile of sigma in the pixel's terrain group</div>
+<p>Three differences give an unstable estimate, so the floor stops a very quiet pixel from producing an enormous z-score. Floors used (plain group): VV 1.44 dB, VV-VH 1.94 dB, NDVI 0.053, BSI 0.041, NDBI 0.045, DW 0.0096.</p>
+<h3>Step 7. What already existed, and what is unstable</h3>
+<ul><li><b>Already built:</b> pixels where Dynamic World P &ge; 0.5 in at least 75% of the months of 2023-2024, plus Google Open Buildings v3 footprints (confidence &ge; 0.75). These cannot be "new".</li>
+<li><b>Seasonally unstable:</b> pixels that jumped and returned to normal within 3 months at least twice in Dec 2020 - Mar 2024 (a VV rise &ge; 3 dB, a DW rise &ge; 0.25 or an NDVI fall &ge; 0.2). Typical causes are paddy flooding, harvests and palm-frond cutting. They are kept but need a stricter test in step 9.</li></ul>
+</section>
+
+<section><div class="stage">Stage C</div><h2><span class="n">5</span>Masks (step 8)</h2>
+<p>These areas were removed before any change was searched for:</p>
+<table><thead><tr><th class="">Mask</th><th class="">Rule</th></tr></thead><tbody><tr><td class="">Water</td><td class="">JRC Global Surface Water occurrence &ge; 50%, or Dynamic World water in most baseline months. Seasonally flooded paddy is not masked; persistence deals with it.</td></tr><tr><td class="">Coconut and plantations</td><td class="">Dynamic World trees &ge; 0.6, NDVI &ge; 0.6 and VH &ge; -15 dB in every baseline year, in stands of &ge; 1 ha. Small homestead groves are kept because Kerala houses sit under them.</td></tr><tr><td class="">Steep slopes</td><td class="">slope &gt; 30&deg;</td></tr><tr><td class="">Quarries and mines</td><td class="">ground that stayed bare (DW bare &ge; 0.4) through the whole baseline; the OpenStreetMap server was unavailable</td></tr><tr><td class="">Existing buildings</td><td class="">step 7</td></tr></tbody></table>
+</section>
+
+<section class="pb"><div class="stage">Stage D</div><h2><span class="n">6</span>Change detection (steps 9-11)</h2>
+<h3>Step 9. Noise test</h3>
+<div class="formula">z = (Feb 2026 value - Feb 2025 value) / sigma          (sign flipped for NDVI, so a fall counts as positive)
+signal ON  if  z &gt; 3   (z &gt; 4 on seasonally unstable pixels)
+          and the raw change is at least: DW 0.10 | VV 1.5 dB | VV-VH 1.5 dB | NDVI 0.10 | BSI 0.05 | NDBI 0.05</div>
+<p>If changes were pure noise with a bell-shaped spread, z &gt; 3 would happen about 1 time in 1,000. The minimum raw change was added because the Dynamic World floor came out at only about 0.01: without it, a meaningless 0.03 wobble would count as a signal.</p>
+<h3>Step 10. Vote</h3><p>Pixels where at least 2 of the 6 signals are on are kept.</p>
+<h3>Step 11. Sites</h3><p>Touching kept pixels (8-connected) are joined into sites. Sites smaller than 4 pixels (400 m&sup2;, about one house plot) are dropped. Result: <b>13,900 candidate sites</b>.</p>
+<div class="callout v"><b>Worked example.</b> A pixel whose February VV was -7.5, -7.1, -8.0 and -7.4 dB in 2021-2024 has a small sigma (about 0.6 dB, floored to 1.44 dB). If it reads -7.4 dB in 2025 and -2.9 dB in 2026, the change is +4.5 dB, z = 4.5 / 1.44 = 3.1, and the change exceeds 1.5 dB, so the VV signal is on.</div>
+</section>
+
+<section class="pb"><div class="stage">Stage E</div><h2><span class="n">7</span>Cleaning and confidence (steps 12-16)</h2>
+<h3>Step 12. Persistence: does the change last?</h3>
+<p>For every site we read the monthly series from April 2024 to November 2026. A building does not go away; a crop, a cut or a flood does.</p>
+<ul><li><b>Radar:</b> find the month of the largest step up in VV. After it, VV must stay at least 2 sigma above its earlier level for 3 or more months in a row and in at least 80% of the months.</li>
+<li><b>Greenness:</b> if NDVI fell, it must not recover to its earlier level. Recovery means a crop cut or replanting.</li>
+<li><b>Dynamic World:</b> where the DW signal agreed, P must stay &ge; 0.3 in 80% of months and never drop below 0.2 for two clear months in a row.</li></ul>
+<h3>Step 13. Shape</h3><p>Long thin sites (length/width &gt; 4 and width &lt; 15 m) are roads and are rejected. Sites over 1 ha go to a review list.</p>
+<h3>Step 14. Site score</h3><div class="formula">score = mean votes x share of pixels that agree x months persisted (capped at 6)</div>
+<h3>Step 15. Tiers</h3>
+<table><thead><tr><th class="">Tier</th><th class="">Rule</th><th class="">Meaning</th><th class="num">Ernakulam</th></tr></thead><tbody><tr><td class=""><b style="color:#d62728">A</b></td><td class="">lasting radar step + at least 4 signals agree</td><td class="">a new hard structure, highest confidence</td><td class="num">11</td></tr><tr><td class=""><b style="color:#f28e2b">B</b></td><td class="">3 signals agree + change lasts</td><td class="">likely new structure or active site; check on imagery</td><td class="num">56</td></tr><tr><td class=""><b style="color:#4e79a7">C</b></td><td class="">2 signals agree</td><td class="">weak lead; recheck next season</td><td class="num">178</td></tr><tr><td class="">rejected</td><td class="">change did not last, or road-like shape</td><td class="">crop cut, replanting, clearing, noise</td><td class="num">13,655</td></tr></tbody></table>
+<p class="small muted">A signal agrees at site level when at least half of the site's pixels pass it.</p>
+<figure><img src="../maps/02_Candidates_vs_Kept_1km.png" style="width:100%"><figcaption><b>Figure 2.</b> Left: where the 13,655 rejected candidates were, summed on a 1 km grid. Right: the 245 sites kept as Tier A, B or C.</figcaption></figure>
+<h3>Step 16. Checking on dated imagery</h3>
+<p>For every A/B site we produced four dated images: Esri Wayback (0.3 m) before (the latest capture before December 2024) and after (the newest capture), and the clearest single Sentinel-2 scene before and after. If the newest Wayback capture is older than the detected change month, the site cannot be confirmed on Wayback and is flagged. This applies to 43 of the 67 sites.</p>
+<p>A first visual look at 17 sites (all 11 Tier A and 6 Tier B): 4 new building, 3 under construction, 2 not a building, 8 unclear. This look is not a substitute for the team's human check.</p>
+<figure><img src="../maps/05_Site_Evidence_01.png" style="width:100%"><figcaption><b>Figure 3.</b> Evidence page for the first five Tier A sites. Each row shows Wayback before/after and Sentinel-2 before/after, with the capture date above every image. All 67 A/B sites are in the map plates PDF.</figcaption></figure>
+</section>
+
+<section class="pb"><div class="stage">Stage F</div><h2><span class="n">8</span>Validation and outputs (steps 17-20)</h2>
+<h3>Step 17. Backtest on 2022 &rarr; 2023</h3><p><span class="tag">Not run yet</span> The same steps should be run on February 2022 vs February 2023, with seasons 2019-2021 as baseline, and checked against Wayback. If Tier A precision is below 95%, the rules are tightened (for example z &gt; 3.5 or 5 signals) and rerun.</p>
+<h3>Step 18. Accuracy</h3><p><span class="tag">Precision sample not run</span> A random 200 sites per tier is needed for precision with a 95% confidence interval.</p>
+<p><b>Recall spot check (done, small).</b> 16 random 500 m cells were drawn inside the district. For the 8 cells on settled land we counted new roofs between Wayback captures of early 2024 and Dec 2025 - Apr 2026 and overlaid our sites:</p>
+<table><thead><tr><th class="">Cell</th><th class="">Area</th><th class="">Before</th><th class="">After</th><th class="num">New roofs seen</th><th class="num">Our sites in cell</th></tr></thead><tbody><tr><td class="">0</td><td class="">town</td><td class="">2024-02-23</td><td class="">2026-01-28</td><td class="num">3</td><td class="num">0</td></tr><tr><td class="">1</td><td class="">town</td><td class="">2024-02-04</td><td class="">2026-01-28</td><td class="num">0</td><td class="num">0</td></tr><tr><td class="">2</td><td class="">town</td><td class="">2024-02-17</td><td class="">2025-12-26</td><td class="num">4</td><td class="num">0</td></tr><tr><td class="">3</td><td class="">town</td><td class="">2024-02-17</td><td class="">2025-12-26</td><td class="num">3</td><td class="num">0</td></tr><tr><td class="">8</td><td class="">Mulavoor</td><td class="">2023-12-22</td><td class="">2026-04-10</td><td class="num">6</td><td class="num">0</td></tr><tr><td class="">9</td><td class="">Marady (Part)</td><td class="">2023-12-22</td><td class="">2026-01-03</td><td class="num">2</td><td class="num">0</td></tr><tr><td class="">10</td><td class="">town</td><td class="">2023-12-22</td><td class="">2026-04-10</td><td class="num">3</td><td class="num">0</td></tr><tr><td class="">11</td><td class="">Kizhakkambalam</td><td class="">2024-02-17</td><td class="">2025-12-26</td><td class="num">3</td><td class="num">0</td></tr></tbody></table>
+<div class="callout v"><b>Reading.</b> About 24 new roofs, 0 detected. The Wayback window (about 2 years) is longer than our one-year window, so some of those roofs were built before February 2025 and could not be found by design. Even so, recall for single houses is clearly very low. Three causes: a typical house (100-200 m&sup2;) is below the 400 m&sup2; minimum site; infill next to existing roofs falls inside the "already built" mask; and the radar persistence rule rejects most changes.</div>
+<h3>Step 19. Dating</h3><p>Each site is dated by the month of its radar step (or the NDVI or DW step where radar is not available).</p>
+<h3>Step 20. Village ranking and delivery</h3>
+<div class="formula">for each village: new A+B hectares, number of A+B sites, recency (share of A+B sites dated Jun-Nov 2026)
+each turned into a percentile within its terrain group (0 if the value is 0)
+village score = average of the three percentiles</div>
+<figure><img src="../maps/01_District_Sheet_Village_Score.png" style="width:100%"><figcaption><b>Figure 4.</b> District sheet: village score within terrain group, A/B/C sites, top five villages (red rings), A/B sites by month of change, and key facts.</figcaption></figure>
+</section>
+
+<section class="pb"><h2><span class="n">9</span>Results by village</h2>
+<p>Only villages with at least one A/B site are listed. Scores compare villages within the same terrain group only.</p>
+<h3>Rolling villages (5-10&deg;)</h3><table><thead><tr><th class="num">Rank</th><th class="">Village</th><th class="">Taluk</th><th class="num">New ha (A+B)</th><th class="num">A</th><th class="num">B</th><th class="num">C</th><th class="num">Recent share</th><th class="num">Score</th></tr></thead><tbody><tr><td class="num">1</td><td class="">Rayamangalam</td><td class="">Kunnathunad</td><td class="num">0.41</td><td class="num">1</td><td class="num">1</td><td class="num">2</td><td class="num">50%</td><td class="num"><b>90.7</b></td></tr><tr><td class="num">2</td><td class="">Enanalloor</td><td class="">Muvattupuzha</td><td class="num">0.22</td><td class="num">0</td><td class="num">2</td><td class="num">5</td><td class="num">50%</td><td class="num"><b>90.0</b></td></tr><tr><td class="num">3</td><td class="">Vengoor</td><td class="">Kunnathunad</td><td class="num">0.14</td><td class="num">1</td><td class="num">0</td><td class="num">0</td><td class="num">100%</td><td class="num"><b>81.8</b></td></tr><tr><td class="num">4</td><td class="">Kuttamangalam</td><td class="">Kothamangalam</td><td class="num">0.12</td><td class="num">0</td><td class="num">1</td><td class="num">5</td><td class="num">100%</td><td class="num"><b>79.3</b></td></tr><tr><td class="num">5</td><td class="">Keecherry</td><td class="">Kanayannur</td><td class="num">0.07</td><td class="num">0</td><td class="num">1</td><td class="num">0</td><td class="num">100%</td><td class="num"><b>77.4</b></td></tr><tr><td class="num">6</td><td class="">Onakkoor</td><td class="">Muvattupuzha</td><td class="num">0.07</td><td class="num">0</td><td class="num">1</td><td class="num">1</td><td class="num">100%</td><td class="num"><b>77.4</b></td></tr><tr><td class="num">7</td><td class="">Arakapady</td><td class="">Kunnathunad</td><td class="num">0.05</td><td class="num">0</td><td class="num">1</td><td class="num">3</td><td class="num">100%</td><td class="num"><b>75.9</b></td></tr><tr><td class="num">8</td><td class="">Maneed</td><td class="">Muvattupuzha</td><td class="num">0.04</td><td class="num">0</td><td class="num">1</td><td class="num">3</td><td class="num">100%</td><td class="num"><b>73.0</b></td></tr><tr><td class="num">9</td><td class="">Manjalloor</td><td class="">Muvattupuzha</td><td class="num">0.51</td><td class="num">1</td><td class="num">2</td><td class="num">2</td><td class="num">0%</td><td class="num"><b>65.9</b></td></tr><tr><td class="num">10</td><td class="">Asamannoor</td><td class="">Kunnathunad</td><td class="num">0.15</td><td class="num">0</td><td class="num">2</td><td class="num">1</td><td class="num">0%</td><td class="num"><b>59.6</b></td></tr></tbody></table>
+<h3>Plain villages (&lt; 5&deg;)</h3><table><thead><tr><th class="num">Rank</th><th class="">Village</th><th class="">Taluk</th><th class="num">New ha (A+B)</th><th class="num">A</th><th class="num">B</th><th class="num">C</th><th class="num">Recent share</th><th class="num">Score</th></tr></thead><tbody><tr><td class="num">1</td><td class="">Karukutty</td><td class="">Aluva</td><td class="num">0.14</td><td class="num">0</td><td class="num">2</td><td class="num">0</td><td class="num">100%</td><td class="num"><b>92.3</b></td></tr><tr><td class="num">2</td><td class="">Parakkadavu</td><td class="">Aluva</td><td class="num">0.22</td><td class="num">0</td><td class="num">2</td><td class="num">6</td><td class="num">0%</td><td class="num"><b>62.8</b></td></tr><tr><td class="num">3</td><td class="">Kunnukara</td><td class="">Paravur</td><td class="num">0.06</td><td class="num">0</td><td class="num">1</td><td class="num">4</td><td class="num">0%</td><td class="num"><b>53.9</b></td></tr></tbody></table>
+<h3>Hilly villages (&ge; 10&deg;)</h3><table><thead><tr><th class="num">Rank</th><th class="">Village</th><th class="">Taluk</th><th class="num">New ha (A+B)</th><th class="num">A</th><th class="num">B</th><th class="num">C</th><th class="num">Recent share</th><th class="num">Score</th></tr></thead><tbody><tr><td class="num">1</td><td class="">Ayyampuzha</td><td class="">Aluva</td><td class="num">0.05</td><td class="num">0</td><td class="num">1</td><td class="num">1</td><td class="num">0%</td><td class="num"><b>55.5</b></td></tr></tbody></table>
+<figure><img src="../maps/03_Latest_Imagery_with_Sites.png" style="width:100%"><figcaption><b>Figure 5.</b> All sites on the latest Esri Wayback release (18 Nov 2026). Capture dates vary by place; the chart shows the capture month at each village centre.</figcaption></figure>
+</section>
+
+<section class="pb"><h2><span class="n">10</span>Changes made to the team document</h2>
+<table><thead><tr><th class=""></th><th class="">Change</th><th class="">Why</th></tr></thead><tbody><tr><td class="">M1</td><td class="">Wayback date check</td><td class="">Every A/B site records the capture date of its Wayback before and after images. A site counts as visually confirmable only if the after image is dated after the detected change month; otherwise it is flagged &#x27;cannot confirm on Wayback&#x27; and the dated Sentinel-2 scenes are shown instead.</td></tr><tr><td class="">M2</td><td class="">Dynamic World persistence only where DW agrees</td><td class="">The DW floor check (P ≥ 0.3 in 80% of months, never &lt; 0.2 twice) is applied only to sites where the DW built signal is one of the agreeing signals. Houses under coconut canopy often stay below 0.3 in DW, and the doc&#x27;s rule would reject them although radar and NDVI show a clear, lasting change.</td></tr><tr><td class="">M3</td><td class="">Greenness check only where greenness fell</td><td class="">The &#x27;NDVI must not recover&#x27; test runs only when NDVI actually dropped (step ≥ 0.10). A house on an already-bare plot has no drop to recover from, so the test is not applicable there instead of failing.</td></tr><tr><td class="">M4</td><td class="">Coconut mask VH threshold</td><td class="">The doc says &#x27;VH is high&#x27; without a number. Used VH ≥ −15 dB in every baseline year (pilot: vegetation VH ≈ −14.2 dB), together with DW trees ≥ 0.6, NDVI ≥ 0.6 and stands ≥ 1 ha.</td></tr><tr><td class="">M5</td><td class="">Rolling terrain as its own group; radar layover masked</td><td class="">45 of 61 named Ernakulam villages have median slope 5–10° (an open point in the doc). They are kept as a third group, &#x27;rolling&#x27;, with their own σ floor and ranking. Radar pixels in layover or shadow (descending orbit only) are excluded from the radar signals, so a site there cannot reach Tier A.</td></tr><tr><td class="">M6</td><td class="">Minimum real change per signal</td><td class="">Besides z &gt; 3, a signal must also move by a real amount: DW built ≥ 0.10, VV and VV−VH ≥ 1.5 dB, NDVI fall ≥ 0.10, BSI and NDBI ≥ 0.05. Reason: the σ floor for DW came out at only ≈ 0.01, so without this a 0.03 wobble would count as a signal.</td></tr></tbody></table>
+<h2 style="margin-top:8mm"><span class="n">11</span>Limitations and next steps</h2><ul>
+<li><b>Recall.</b> The method is tuned for precision and finds larger new sites. Counting every new house needs high-resolution building detection on 0.3 m imagery, which lies outside a no-model method.</li>
+<li><b>One month per year.</b> February-only composites have fewer scenes, so noise is higher than with a longer season.</li>
+<li><b>Imagery age.</b> Many Wayback captures predate the change, so a newer image or a field visit is needed for those sites.</li>
+<li><b>Descending radar only.</b> Hilly sites in layover or shadow cannot reach Tier A.</li>
+<li><b>Student Earth Engine project.</b> The run used a noncommercial project; client deliverables must be rerun on the company project.</li></ul>
+<h3>Next steps</h3><ol><li>Human check of all 67 A/B sites on Wayback.</li><li>Backtest 2022 &rarr; 2023 and tune the radar persistence threshold.</li><li>200-site precision sample per tier and a 100-cell recall sample.</li><li>Decide whether the target is every new house or larger developments, then run the other 13 districts.</li></ol>
+</section>
+
+<section class="pb"><h2><span class="n">12</span>Glossary and files</h2>
+<table><thead><tr><th class="">Term</th><th class="">Meaning</th></tr></thead><tbody><tr><td class="">Pixel</td><td class="">one 10 m x 10 m square of the satellite image</td></tr><tr><td class="">Season</td><td class="">the February composite of a year</td></tr><tr><td class="">Baseline</td><td class="">Februaries 2021-2024, used to learn each pixel's normal behaviour</td></tr><tr><td class="">sigma</td><td class="">a pixel's normal year-to-year variation</td></tr><tr><td class="">z-score</td><td class="">change divided by sigma; z &gt; 3 means the change is very unusual</td></tr><tr><td class="">Persistence</td><td class="">the change lasts for months, as a building does</td></tr><tr><td class="">Double bounce</td><td class="">radar echo returned by a wall and the ground acting as a corner reflector</td></tr><tr><td class="">Site</td><td class="">a group of touching changed pixels, at least 400 m&sup2;</td></tr><tr><td class="">Tier</td><td class="">confidence level A (high), B (medium), C (low)</td></tr><tr><td class="">Wayback</td><td class="">Esri archive of dated 0.3-0.5 m imagery</td></tr><tr><td class="">Precision</td><td class="">of the sites we called new, the share that really are</td></tr><tr><td class="">Recall</td><td class="">of all real new buildings, the share we found</td></tr></tbody></table>
+<table><thead><tr><th class="">File</th><th class="">Content</th></tr></thead><tbody><tr><td class="">sites_all.csv / .geojson</td><td class="">all 13,900 candidates with tier, signals, z-scores, persistence checks, change month</td></tr><tr><td class="">village_ranking.csv</td><td class="">ranking within plain / rolling / hilly</td></tr><tr><td class="">gis/</td><td class="">Tier A/B/C sites (GeoJSON, KML), ranked village polygons</td></tr><tr><td class="">maps/Ernakulam_Map_Plates.pdf</td><td class="">map plates and site evidence for all 67 A/B sites</td></tr><tr><td class="">images/sites/</td><td class="">dated before/after images per site</td></tr><tr><td class="">rasters/</td><td class="">10 m GeoTIFF tiles: Feb 2025 and Feb 2026 true colour, change bands, masks</td></tr><tr><td class="">../statewide_month_check.csv</td><td class="">rain and cloud test, 14 districts x 48 months</td></tr><tr><td class="">../scripts/</td><td class="">all code, run in order s00-s13</td></tr></tbody></table>
+<p class="small muted">Data: Google Dynamic World V1, Copernicus Sentinel-1/-2, CHIRPS, Copernicus DEM GLO-30, JRC GSW 1.4, Google Open Buildings v3, Esri World Imagery Wayback. Boundaries: census village layer.</p>
+</section></body></html>

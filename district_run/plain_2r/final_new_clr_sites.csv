@@ -1,0 +1,56 @@
+id,br,village,label,score,score_core,bscore,area_m2,note
+DW-628157-001,A,Onamthuruth,NEW,0.982,0.997,,13400,long new building on bare plot
+DW-628157-003,A,Onamthuruth,NEW,0.902,0.997,,5600,new white house among trees
+DW-628157-004,A,Onamthuruth,CLR,0.622,0.89,,5000,levelled bare plot cleared in scrub
+DW-628157-005,A,Onamthuruth,NEW,0.649,0.917,,3800,trees cleared new dark roof structure
+DW-628157-006,A,Onamthuruth,NEW,0.818,0.991,,3300,new roofs vs 2017 before image
+DW-628157-012,A,Onamthuruth,NEW,0.777,0.969,,1200,new orange-roof house at outline edge
+DW-628157-014,A,Onamthuruth,NEW,0.322,0.611,,1100,new red roof where trees were
+DW-628157-020,A,Onamthuruth,NEW,0.506,0.819,,800,new white house in cleared field
+DW-628157-021,A,Onamthuruth,CLR,0.592,0.783,,700,edge of large earthwork building site
+DW-627196-001,A,Pattuvam,NEW,0.887,0.987,,15300,new building and structure in plot
+DW-627196-002,A,Pattuvam,CLR,0.954,0.995,,14600,foundation walls on cleared site
+DW-627196-004,A,Pattuvam,CLR,0.934,0.994,,7900,slope cleared beside active building site
+DW-627196-008,A,Pattuvam,NEW,0.89,0.979,,3300,new building plus earthwork at plot
+DW-627196-011,A,Pattuvam,NEW,0.721,0.931,,2600,2025 foundation now roofed building
+DW-627196-014,A,Pattuvam,NEW,0.688,0.973,,2300,new white building on cleared plot
+DW-627196-015,A,Pattuvam,CLR,0.959,0.995,,2100,trees cleared levelled earth plot
+DW-627196-021,A,Pattuvam,CLR,0.992,0.999,,1300,trees cleared levelled plot among houses
+DW-627196-030,A,Pattuvam,CLR,0.768,0.94,,700,trees cleared levelled bare plot
+DW-627196-031,A,Pattuvam,CLR,0.447,0.612,,600,new foundation walls near house
+DW-627196-032,A,Pattuvam,NEW,0.813,0.9,,500,new white building on 2025 site
+INF-628157-006,B,Onamthuruth,NEW,,,0.42,300,new white roof where trees were
+INF-628157-013,B,Onamthuruth,NEW,,,0.405,700,new white roof where trees were
+INF-628157-015,B,Onamthuruth,NEW,,,0.046,500,white building vs 2017 hazy uncertain
+INF-628157-020,B,Onamthuruth,NEW,,,0.545,800,new white house where trees were
+INF-628157-023,B,Onamthuruth,NEW,,,0.723,900,new light-roof building on open land
+INF-628157-027,B,Onamthuruth,NEW,,,0.295,400,new white roof among trees
+INF-628157-028,B,Onamthuruth,NEW,,,0.318,1100,large new white building replacing trees
+INF-628157-040,B,Onamthuruth,NEW,,,0.114,300,larger white roof over former small roof
+INF-628157-053,B,Onamthuruth,NEW,,,0.122,300,new white roof on dark plot
+INF-628157-054,B,Onamthuruth,NEW,,,0.605,400,new white building on bare plot
+INF-628157-060,B,Onamthuruth,NEW,,,0.063,600,larger white building on former bare area
+INF-628157-064,B,Onamthuruth,NEW,,,0.205,600,new white roof among trees; haze nearby
+INF-628157-066,B,Onamthuruth,NEW,,,0.678,2100,large new concrete building replacing trees
+INF-628157-070,B,Onamthuruth,NEW,,,0.498,2900,trees cleared; new white roofs in strip
+INF-628157-074,B,Onamthuruth,CLR,,,0.176,400,trees cleared; possible structure; haze
+INF-628157-078,B,Onamthuruth,CLR,,,0.593,400,partly built walls on bare plot
+INF-628157-093,B,Onamthuruth,CLR,,,0.797,1300,grass plot filled/levelled beside road
+INF-627196-001,B,Pattuvam,NEW,,,0.7,500,foundation in 2025 now roofed building
+INF-627196-011,B,Pattuvam,NEW,,,0.743,700,new white roof where trees were
+INF-627196-013,B,Pattuvam,NEW,,,0.953,500,new building on bare land
+INF-627196-016,B,Pattuvam,NEW,,,0.358,500,new white slab on open plot
+INF-627196-018,B,Pattuvam,NEW,,,0.475,800,large new building beside small house
+INF-627196-029,B,Pattuvam,CLR,,,0.831,1200,cleared plot with foundation among houses
+INF-627196-031,B,Pattuvam,NEW,,,0.838,800,new white building on open plot
+INF-627196-032,B,Pattuvam,NEW,,,0.54,500,new white roof among trees
+INF-627196-034,B,Pattuvam,NEW,,,0.603,300,new building on bare plot by road
+INF-627196-036,B,Pattuvam,NEW,,,0.598,400,new light roof where trees were
+INF-627196-040,B,Pattuvam,NEW,,,0.499,300,new light-roof building at field edge
+INF-627196-046,B,Pattuvam,NEW,,,0.904,1100,new building on bare ground
+INF-627196-056,B,Pattuvam,NEW,,,0.621,1200,small new white structure among trees
+INF-627196-062,B,Pattuvam,CLR,,,0.822,900,grass plot cleared and levelled among houses
+INF-627196-070,B,Pattuvam,CLR,,,0.814,900,cleared land with new structure near factory
+INF-627196-075,B,Pattuvam,NEW,,,0.851,400,new building on bare plot
+INF-627196-079,B,Pattuvam,NEW,,,0.727,400,2025 foundation now roofed structure
+INF-627196-080,B,Pattuvam,CLR,,,0.955,2900,foundation walls on cleared plot

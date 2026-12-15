@@ -1,0 +1,365 @@
+id,claude_label,note
+PKD-001,CLR,large earthwork with sheds
+PKD-002,NEW,new white building in patch
+PKD-003,CLR,cleared plot
+PKD-004,CLR,cleared with foundation grid
+PKD-005,VEG,trees cleared to grass
+PKD-006,NEW,large warehouse built
+PKD-007,VEG,planted rows
+PKD-008,VEG,plantation rows
+PKD-009,NC,
+PKD-010,NC,
+PKD-011,NEW,small white building in patch
+PKD-012,CLR,trees cleared; plot marked out
+PKD-013,NEW,new white building at east end
+PKD-015,NC,
+PKD-016,NEW,white building in patch
+PKD-017,CLR,housing layout with roads
+PKD-018,NEW,new buildings in patch
+PKD-020,NEW,new long white roof
+PKD-021,VEG,trees thinned
+PKD-022,NC,
+PKD-024,NC,
+PKD-025,NC,
+PKD-026,NC,
+PKD-027,NC,
+PKD-028,VEG,trees thinned/dried
+PKD-029,VEG,trees cut to grass
+PKD-030,NEW,new grey roof on cleared plot
+PKD-031,VEG,plot cleared to crop
+PKD-032,VEG,trees browned
+PKD-033,NC,
+PKD-034,VEG,field change
+PKD-035,NC,clearing next to patch only
+PKD-036,NEW,small white roof at east end
+PKD-037,VEG,trees thinned
+PKD-038,NC,
+PKD-039,NEW,new white buildings along road
+PKD-040,VEG,plot cultivated
+PKD-041,NC,
+PKD-042,NEW,building extended / new white roof
+PKD-043,VEG,trees browned
+PKD-044,VEG,crop rows
+PKD-045,NC,
+PKD-046,NC,existing houses
+PKD-047,VEG,trees thinned
+PKD-048,NC,
+PKD-049,NEW,new roof in patch
+PKD-050,NC,
+PKD-051,NEW,new white building
+PKD-053,NEW,new buildings beside pond
+PKD-055,NC,
+PKD-056,NEW,warehouse built on construction site
+PKD-057,VEG,trees cleared to bare ground
+PKD-058,CLR,plot cleared
+PKD-059,NC,
+PKD-060,NEW,small white house appears (low confidence)
+PKD-061,NC,existing house
+PKD-062,VEG,plot to crop
+PKD-063,VEG,
+PKD-064,NC,
+PKD-065,NEW,new roof by pond
+PKD-066,VEG,field change
+PKD-068,NC,
+PKD-069,NC,
+PKD-071,NC,
+PKD-072,NC,
+PKD-073,VEG,
+PKD-074,NC,
+PKD-075,NC,
+PKD-076,NC,existing house
+PKD-077,NEW,new walled structure
+PKD-078,NEW,white roof in patch
+PKD-079,NC,existing building
+PKD-080,NC,
+PKD-081,NC,
+PKD-082,CLR,plotted layout with roads
+PKD-083,NC,
+PKD-084,NC,
+PKD-086,VEG,small clearing
+PKD-087,NC,
+PKD-089,NEW,small white roof appears (low confidence)
+PKD-090,NC,
+PKD-091,NC,
+PKD-092,NC,
+PKD-093,VEG,
+PKD-094,NC,
+PKD-095,VEG,trees cleared
+PKD-096,CLR,small plot cleared (low confidence)
+PKD-098,NEW,new white roof
+PKD-099,CLR,bare area expanded
+PKD-100,VEG,crop plot
+KRK-001,UNSURE,no Wayback after 2025
+KRK-002,NEW,new structure on cleared land
+KRK-003,VEG,trees cut to crop
+KRK-004,VEG,terracing / crop
+KRK-005,NC,
+KRK-006,VEG,plantation
+KRK-007,VEG,trees cleared to crop rows
+KRK-008,CLR,cleared bare land
+KRK-009,CLR,cleared with sheds
+KRK-010,CLR,large plot cleared
+KRK-012,CLR,cleared around pond
+KRK-014,NEW,new compound with buildings
+KRK-015,NC,
+KRK-016,NEW,new white building
+KRK-017,VEG,trees thinned
+KRK-018,NEW,new white building on bare plot
+KRK-019,NEW,new roof in patch (low confidence)
+KRK-020,NC,
+KRK-021,VEG,trees thinned
+KRK-022,CLR,construction site with foundations
+KRK-023,NEW,new long roof in patch
+KRK-024,NC,
+KRK-025,CLR,trees cleared to bare plot
+KRK-026,NEW,new building on cleared plot
+KRK-027,NEW,new white roofs
+KRK-028,NC,
+KRK-029,CLR,cleared plot
+KRK-031,NEW,new building on cleared plot
+KRK-032,NEW,new pool/structure in patch
+KRK-033,NC,
+KRK-034,NEW,new building next to patch edge
+KRK-035,NEW,house extended
+KRK-036,NC,
+KRK-037,NC,
+KRK-038,CLR,plot cleared
+KRK-039,NEW,new white buildings
+KRK-040,CLR,plot cleared, crop rows
+KRK-041,CLR,construction compound next to patch
+KRK-042,CLR,trees cleared beside highway
+KRK-043,VEG,trees cut
+KRK-044,NEW,new roof in patch
+KRK-045,NC,
+KRK-046,NC,
+KRK-047,NC,
+KRK-048,NEW,new house in patch
+KRK-049,CLR,trees cleared to bare plot
+KRK-050,VEG,trees browned/cut
+KRK-051,NEW,new white building
+KRK-052,VEG,crop rows
+KRK-053,NC,
+KRK-055,VEG,trees cleared to crop
+KRK-056,NC,
+KRK-057,NEW,new roof in patch
+KRK-058,CLR,plot cleared
+KRK-059,NC,
+KRK-060,NC,
+KRK-061,NC,
+KRK-062,VEG,trees thinned
+KRK-064,NC,
+KRK-065,VEG,trees cut by rail line
+KRK-066,NC,
+KRK-068,NC,
+KRK-069,NEW,new white building at patch edge
+KRK-070,NC,
+KRK-071,NC,
+KRK-072,UNSURE,no Wayback after 2025
+KRK-073,NC,
+KRK-074,NEW,small roof in patch (low confidence)
+KRK-075,CLR,plot cleared
+KRK-076,CLR,small plot cleared
+KRK-078,NC,
+KRK-079,NC,
+KRK-080,NC,
+KRK-082,NC,
+KRK-083,NC,
+KRK-084,NC,
+KRK-085,NEW,house extended / new roof
+KRK-086,NC,
+KRK-087,NEW,new white roof
+KRK-088,VEG,trees browned
+KRK-089,NEW,new building in patch
+KRK-091,NC,
+KRK-092,NC,
+KRK-093,NC,
+KRK-095,NC,
+KRK-096,NC,
+KRK-097,CLR,cleared bare plot
+KRK-099,NC,
+KRK-100,NC,
+KRK-101,NC,
+KRK-102,NC,
+KRK-103,NC,
+KRK-104,VEG,crop rows
+KRK-105,NC,
+KRK-106,UNSURE,no Wayback after 2025
+KRK-107,VEG,trees browned
+KRK-108,CLR,large plot cleared
+KRK-109,NC,
+KRK-110,NC,
+KRK-111,NC,
+KRK-112,NC,
+KRK-113,NC,
+KRK-114,NC,
+KRK-115,NC,
+MKN-001,NEW,new white building on cleared land
+MKN-002,CLR,large construction site
+MKN-003,CLR,plotted layout cleared
+MKN-004,VEG,plot to crop
+MKN-005,CLR,cleared with new walls
+MKN-006,VEG,trees to crop rows
+MKN-007,VEG,trees cleared
+MKN-008,CLR,cleared plot
+MKN-009,CLR,large plot cleared
+MKN-010,NEW,new shed on cleared plot
+MKN-011,NEW,new building extension
+MKN-012,CLR,plot cleared
+MKN-013,NEW,new roof in patch (low confidence)
+MKN-016,NEW,new long sheds on cleared plot
+MKN-017,NEW,new white building in patch
+MKN-018,NEW,new structure / walled area
+MKN-019,NC,quarry - quarry expansion
+MKN-020,NEW,building under construction
+MKN-021,NEW,new white building
+MKN-023,NEW,new white roof
+MKN-024,NEW,new white roof in patch
+MKN-025,NEW,new building + plot cleared
+MKN-026,CLR,plot cleared around house
+MKN-027,NEW,new white roofs
+MKN-029,NC,
+MKN-030,CLR,cleared around house
+MKN-031,CLR,large plot cleared
+MKN-032,NEW,new white building
+MKN-033,NEW,new walled house
+MKN-034,NEW,new building in patch
+MKN-035,CLR,plot cleared
+MKN-036,NEW,new white building
+MKN-037,NEW,new white roof
+MKN-038,CLR,construction beside school
+MKN-039,VEG,crop rows
+MKN-040,VEG,crop
+MKN-041,VEG,trees cleared to crop
+MKN-042,NEW,new white buildings
+MKN-043,VEG,planted
+MKN-044,NEW,building under construction
+MKN-046,NEW,new white buildings
+MKN-047,CLR,plot cleared
+MKN-048,NEW,small white roof at edge (low confidence)
+MKN-049,NC,
+MKN-050,NC,new building next to patch (adjacent)
+MKN-051,CLR,plot cleared
+MKN-052,VEG,trees thinned
+MKN-053,CLR,cleared with foundation layout
+MKN-054,NC,
+MKN-055,CLR,plotted layout with new houses nearby
+MKN-056,NEW,new white roof (low confidence)
+MKN-057,VEG,trees cleared
+MKN-058,NC,
+MKN-059,NC,
+MKN-060,NEW,new white building
+MKN-061,NC,
+MKN-062,CLR,plot cleared
+MKN-063,NEW,new building at south end
+MKN-065,VEG,trees thinned
+MKN-066,NEW,new walled structure
+MKN-067,NEW,building complex expanded
+MKN-069,CLR,plot cleared with new house
+MKN-070,VEG,trees cut to crop
+MKN-071,UNSURE,no Wayback after 2025
+MKN-072,VEG,trees cleared
+MKN-073,NC,
+MKN-074,CLR,large plot cleared and fenced
+MKN-075,VEG,trees thinned
+MKN-076,NC,
+MKN-077,NC,
+MKN-078,NC,
+MKN-079,NEW,new roof in patch
+MKN-080,CLR,cleared with small structure
+MKN-081,NC,
+MKN-083,NEW,new building on prepared plot
+MKN-084,VEG,trees cleared
+MKN-085,NC,
+MKN-086,NEW,small new roof (low confidence)
+MKN-087,CLR,cleared with structure
+MKN-088,NEW,new building in patch
+MKN-089,NEW,new building in patch
+MKN-090,NC,
+MKN-091,NC,
+MKN-093,NC,
+MKN-094,NEW,new small structure on plot (low confidence)
+MKN-095,NC,
+MKN-097,NC,
+MKN-098,NC,
+MKN-099,VEG,crop plot
+MKN-101,NC,
+MKN-102,NC,
+MKN-103,NEW,new white roof
+MKN-104,NC,
+MKN-105,NC,
+MKN-108,CLR,plot cleared
+MKN-109,NC,
+MKN-110,NC,
+MKN-111,CLR,cleared ground expanded
+MKN-112,NC,
+MKN-113,NEW,new building in patch
+MKN-114,CLR,cleared strip
+MKN-115,NC,
+MKN-116,NC,
+MKN-117,NC,
+MKN-118,NEW,new white building in patch
+MKN-119,NC,
+MKN-120,NC,
+MKN-121,NC,
+MKN-123,NC,
+MKN-124,NC,
+MKN-125,NC,
+MKN-127,CLR,cleared plot
+MKN-128,NEW,new houses in layout
+MKN-129,NC,
+MKN-130,NC,
+MKN-131,NC,
+MKN-132,VEG,trees cleared
+MKN-133,NC,
+MKN-134,NEW,new house under construction
+MKN-135,VEG,plot ploughed
+KZB-001,CLR,large construction excavation
+KZB-003,CLR,new driveway / landscaping
+KZB-004,CLR,plots cleared and walled
+KZB-005,CLR,plot cleared bare
+KZB-006,NEW,new white buildings
+KZB-007,CLR,cleared plot with access
+KZB-008,NC,existing house
+KZB-009,CLR,cleared plot with foundation
+KZB-010,VEG,trees to crop rows
+KZB-011,CLR,trees cleared with track
+KZB-012,CLR,land filled and walled
+KZB-013,VEG,trees thinned (plot layout adjacent)
+KZB-017,NC,
+KZB-018,VEG,crop beds
+KZB-019,CLR,trees cleared
+KZB-020,CLR,land filling (S2 bare 2026)
+KZB-021,NC,
+KZB-023,CLR,plot cleared
+KZB-025,NC,
+KZB-026,NEW,new roof in plot
+KZB-027,NC,
+KZB-028,NC,
+KZB-029,CLR,large plot cleared
+KZB-030,NEW,new white house
+KZB-031,NC,
+KZB-032,CLR,small clearing
+KZB-033,CLR,plot cleared and walled
+KZB-036,CLR,land filling expanded
+KZB-037,NC,new building adjacent - patch is trees
+KNK-001,NC,
+KNK-004,NC,
+KNK-005,VEG,trees thinned
+KNK-006,CLR,plotted layout with road
+KNK-007,NC,
+KNK-008,NEW,new house with pool
+KNK-009,NEW,new white roof
+KNK-010,NC,
+KNK-012,CLR,plot cleared bare
+KNK-013,NC,
+KNK-014,NC,
+KNK-015,NC,
+KNK-016,VEG,trees thinned
+KNK-017,NEW,building under construction
+KNK-018,NC,
+KNK-019,NC,
+KNK-020,VEG,field ploughed
+KNK-025,NC,bridge / river
+KNK-026,NC,
+KNK-027,NC,
+EDV-002,NC,

@@ -1,0 +1,22 @@
+[
+{"n":"Village boundaries and terrain","s":"mod","d":"119 polygons (61 named villages + 58 towns). Median slope from Copernicus DEM: plain < 5°, rolling 5–10° (own group, M5), hilly ≥ 10°."},
+{"n":"Rainfall check per district","s":"done","d":"CHIRPS monthly rain and Sentinel-2 Cloud Score+ clear share for all 14 districts, every month 2021–2024."},
+{"n":"Common good months","s":"done","d":"Only February passes in all 14 districts (January fails in Idukki, Kozhikode, Malappuram; March fails in the south). Season = February."},
+{"n":"Seasonal and monthly composites","s":"done","d":"February medians for seasons 2021–2026; monthly radar every month, optical in months with clear data."},
+{"n":"Six change signals","s":"mod","d":"DW built, VV, VV−VH, NDVI, BSI, NDBI at 10 m. Radar layover and shadow masked for the descending orbit."},
+{"n":"Baseline noise per pixel","s":"done","d":"σ = sample SD of the 2022−21, 2023−22, 2024−23 changes; σ floor = 25th percentile within each terrain group."},
+{"n":"Baseline persistence","s":"done","d":"Already built = DW ≥ 0.5 in ≥ 75% of 2023–24 months, plus Open Buildings v3. Unstable = ≥ 2 temporary jumps (VV, DW, NDVI) Dec 2020–Mar 2024."},
+{"n":"Masks","s":"mod","d":"JRC water ≥ 50% + DW water; coconut/plantation stands ≥ 1 ha (VH ≥ −15 dB, M4); slope > 30°; quarries from long-term bare ground (OSM server unavailable); existing buildings."},
+{"n":"Noise test (z-score)","s":"done","d":"z = (2026 − 2025) ÷ σ, NDVI flipped; pass at z > 3, or z > 4 on unstable pixels."},
+{"n":"Vote","s":"done","d":"Pixels with ≥ 2 of 6 signals passing are kept."},
+{"n":"Sites","s":"done","d":"8-connected groups of ≥ 4 pixels (≥ 400 m²)."},
+{"n":"Persistence in the change period","s":"mod","d":"Monthly Apr 2024–Nov 2026 per site: radar step ≥ 2σ for ≥ 3 months and ≥ 80% after; NDVI must not recover (only where it fell, M3); DW floor only where DW agrees (M2)."},
+{"n":"Shape","s":"done","d":"Long thin sites (L/W > 4 and width < 15 m) rejected as roads; blocks > 1 ha sent to review."},
+{"n":"Site score","s":"done","d":"Mean votes × agreeing share × months persisted (capped at 6)."},
+{"n":"Tiers","s":"done","d":"A: persistent radar jump + ≥ 4 signals; B: 3 signals + persistence; C: 2 signals. A signal agrees at site level when ≥ 50% of the site's pixels pass it."},
+{"n":"Human confirmation","s":"pend","d":"Before/after Wayback chips with capture dates are ready for every A/B site; a person still has to label them. M1 flags sites whose newest Wayback image predates the change."},
+{"n":"Backtest 2022 → 2023","s":"pend","d":"Not run yet."},
+{"n":"Accuracy sample","s":"pend","d":"Not run yet (200 sites per tier, 100 random 500 m cells for recall)."},
+{"n":"Dating","s":"done","d":"Change month = month of the radar step jump (else NDVI or DW step)."},
+{"n":"Village ranking and delivery","s":"done","d":"Percentiles within terrain group, averaged; CSV, map, before/after images; Drive export."}
+]

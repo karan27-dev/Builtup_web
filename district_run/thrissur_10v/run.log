@@ -1,0 +1,7 @@
+A rule
+B rule
+A feats
+A score
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+ModuleNotFoundError: No module named 'pandas'

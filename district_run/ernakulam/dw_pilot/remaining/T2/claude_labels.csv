@@ -1,0 +1,33 @@
+id,claude_label,note
+KAN007-027,NEW,new building next to tower
+KAN007-041,CLR,plot cleared/paved by water
+KAN007-036,CLR,new wall/plot works
+KAN007-026,CLR,plot cleared
+KAN009-004,CLR,plot cleared by river
+KAN007-013,CLR,plot cleared bare
+KAN007-006,CLR,pond filled / earthwork
+KAN007-030,NC,
+KAN014-001,CLR,trees cleared plot
+KAN007-040,CLR,land fill bare
+KAN009-006,CLR,small cleared plot
+KAN012-001,NEW,new rail/infra structure
+KAN007-024,VEG,trees thinned
+KAN007-012,NC,
+KAN012-004,CLR,small plot cleared
+KAN007-018,NEW,new building in patch
+KAN007-004,CLR,large plot cleared + new building
+KAN014-002,VEG,trees browned/thinned
+KAN007-025,CLR,plot cleared bare
+KAN007-010,NEW,new shed building
+KAN014-003,NC,
+KAN007-021,NC,
+KAN007-011,CLR,plot cleared/filled
+KAN007-016,NEW,new building construction by river
+KAN007-020,NEW,new wall / road works on site
+KAN009-002,CLR,plot cleared
+KAN011-001,NEW,new building in patch
+KAN012-007,NEW,new building adjacent
+KAN012-005,CLR,plot works by river
+KAN007-046,CLR,land cleared next to towers
+KAN007-014,CLR,plot cleared
+KAN007-045,NEW,new retaining wall/road

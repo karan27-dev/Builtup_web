@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Human check · DW pilot · Ernakulam</title>
+<style>
+:root{--ink:#0b0b0b;--ink2:#52514e;--muted:#8a8984;--line:#e3e2de;--bg:#f6f5f2;--blue:#256abf;--navy:#0d366b;--red:#d62728;--orange:#f28e2b;--green:#2e8540}
+*{box-sizing:border-box}body{margin:0;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);font-size:14px}
+header{background:var(--navy);color:#fff;padding:10px 18px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+header h1{font-size:17px;margin:0;font-weight:700}header .sub{opacity:.8;font-size:12.5px}
+.bar{flex:1;min-width:160px;height:8px;background:rgba(255,255,255,.2);border-radius:4px;overflow:hidden}.bar i{display:block;height:100%;background:#7fb3f0}
+.wrap{display:grid;grid-template-columns:270px 1fr 330px;height:calc(100vh - 52px)}
+aside{border-right:1px solid var(--line);background:#fff;display:flex;flex-direction:column;min-height:0}
+.filters{padding:10px;border-bottom:1px solid var(--line);display:grid;gap:6px}
+select,input,textarea{font:inherit;padding:6px 8px;border:1px solid #ccc;border-radius:5px;width:100%}
+.list{overflow:auto;flex:1}.item{padding:7px 10px;border-bottom:1px solid #f0efeb;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:6px}
+.item:hover{background:#f4f8fd}.item.on{background:#e4eefb}.item .id{font-weight:700;font-size:13px}.item .v{color:var(--muted);font-size:11.5px}
+.tag{font-size:10.5px;padding:2px 6px;border-radius:9px;background:#eee;color:#444;white-space:nowrap}
+.t-NEW{background:var(--red);color:#fff}.t-CLR{background:var(--orange);color:#fff}.t-NC{background:#bbb;color:#fff}.t-VEG{background:#6f9a7a;color:#fff}.t-UNSURE{background:#8e7cc3;color:#fff}
+main{overflow:auto;padding:14px 18px}main img{width:100%;max-width:1010px;border:1px solid var(--line);background:#fff;display:block}
+.links{margin:8px 0 0;display:flex;gap:10px;flex-wrap:wrap}.links a{color:var(--blue);text-decoration:none;font-size:13px}.links a:hover{text-decoration:underline}
+.panel{border-left:1px solid var(--line);background:#fff;padding:14px;overflow:auto}
+.panel h2{font-size:12px;letter-spacing:1.2px;text-transform:uppercase;color:var(--navy);margin:14px 0 6px}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:3px 10px;font-size:13px}.kv b{color:var(--ink2);font-weight:500}
+.pred{border:1px solid var(--line);border-radius:7px;padding:9px;background:#fafaf8}
+.pred .big{font-weight:700;font-size:15px}.tier-High{color:var(--red)}.tier-Medium{color:var(--orange)}.tier-Low{color:var(--muted)}
+.btns{display:grid;gap:7px}.btns button{font:inherit;text-align:left;padding:9px 11px;border:1px solid #ccc;border-radius:6px;background:#fff;cursor:pointer;display:flex;justify-content:space-between}
+.btns button:hover{border-color:var(--blue)}.btns button.sel{border-color:var(--navy);background:#e4eefb;font-weight:700}
+.btns kbd{font-size:11px;color:var(--muted);border:1px solid #ddd;border-radius:3px;padding:0 5px}
+.nav{display:flex;gap:8px;margin-top:10px}.nav button{flex:1;font:inherit;padding:8px;border:none;border-radius:6px;background:var(--navy);color:#fff;cursor:pointer}
+.nav button.sec{background:#e9e8e4;color:var(--ink)}
+.metrics{font-size:13px}.metrics table{border-collapse:collapse;width:100%;margin-top:4px}.metrics td,.metrics th{border:1px solid var(--line);padding:4px 6px;text-align:center}
+.metrics th{background:#f3f2ef;font-weight:600}.saved{color:var(--green);font-size:12px;height:16px}
+.help{color:var(--muted);font-size:12px;line-height:1.45}
+</style></head><body>
+<header><h1>Human check · Dynamic World pilot · 6 plain villages, Ernakulam</h1><span class="sub" id="prog"></span><div class="bar"><i id="pbar" style="width:0"></i></div>
+<input id="who" placeholder="Your name" style="width:170px;color:#000"></header>
+<div class="wrap">
+<aside><div class="filters">
+<select id="fv"><option value="">All villages</option></select>
+<select id="fs"><option value="">All patches</option><option value="todo">Not checked yet</option><option value="done">Checked</option><option value="claude">Claude also checked</option><option value="cnew">Claude: NEW or CLEARED</option><option value="disagree">You and Claude disagree</option></select>
+<select id="ft"><option value="">All rule tiers</option><option>High</option><option>Medium</option><option>Low</option></select>
+</div><div class="list" id="list"></div></aside>
+<main><img id="card" alt="card"><div class="links" id="links"></div>
+<p class="help">Yellow outline = detected patch. Top: Esri Wayback closest to Feb 2025 and to Feb 2026 (red date = outside Jan-Mar window). Bottom: Sentinel-2 monthly images Jan-Mar 2025 | Jan-Mar 2026 (n = clear scenes).
+If the 2026 Wayback is older than the change, judge on the Sentinel-2 strip: new bare soil or a bright roof in 2026 that was green in 2025.</p></main>
+<div class="panel">
+<h2>Patch</h2><div class="kv" id="info"></div>
+<h2>Prediction</h2><div class="pred" id="pred"></div>
+<h2>Your label</h2>
+<div class="btns" id="btns"></div>
+<textarea id="notes" rows="2" placeholder="Notes (optional)" style="margin-top:8px"></textarea>
+<div class="saved" id="saved"></div>
+<div class="nav"><button class="sec" id="prev">← Prev</button><button id="next">Next →</button></div>
+<h2>Live results</h2><div class="metrics" id="metrics"></div>
+<p class="help">Shortcuts: 1-5 label, ← → move, U undo label. Every click is saved to human_check_sheet.csv.</p>
+</div></div>
+<script>
+const LABELS=[['NEW','New building / roof'],['CLR','Cleared site / construction'],['NC','No change'],['VEG','Trees cut / crop only'],['UNSURE','Unsure']];
+let P=[],L={},view=[],cur=0;
+const $=id=>document.getElementById(id);
+const cl=x=>['NEW','CLR','NC','VEG','UNSURE'].includes(x)?x:(x==='NEAR'?'CLR':'NC');
+$('who').value=localStorage.getItem('who')||'';$('who').oninput=()=>localStorage.setItem('who',$('who').value);
+fetch('/api/data').then(r=>r.json()).then(d=>{P=d.patches;L=d.labels;
+ [...new Set(P.map(p=>p.village))].forEach(v=>$('fv').insertAdjacentHTML('beforeend',`<option>${v}</option>`));
+ const first=P.findIndex(p=>!L[p.id]);filter();go(Math.max(0,view.findIndex(p=>p.id===(P[first]||P[0]).id)));});
+['fv','fs','ft'].forEach(i=>$(i).onchange=()=>{filter();go(0)});
+function filter(){const v=$('fv').value,s=$('fs').value,t=$('ft').value;
+ view=P.filter(p=>(!v||p.village===v)&&(!t||p.tier===t)&&(!s||(s==='todo'&&!L[p.id])||(s==='done'&&L[p.id])||(s==='claude'&&p.claude)||(s==='cnew'&&['NEW','CLR','NEAR'].includes(p.claude))||(s==='disagree'&&L[p.id]&&p.claude&&cl(p.claude)!==L[p.id].label)));
+ $('list').innerHTML=view.map((p,i)=>`<div class="item" data-i="${i}"><div><div class="id">${p.id}</div><div class="v">${p.village} · ${p.area.toLocaleString()} m² · ${p.tier}</div></div><div style="text-align:right">${p.claude?`<span class="tag t-${cl(p.claude)}" title="Claude">C: ${p.claude}</span>`:''} ${L[p.id]?`<span class="tag t-${L[p.id].label}">${L[p.id].label}</span>`:'<span class="tag">to do</span>'}</div></div>`).join('')||'<p class="help" style="padding:10px">No patches.</p>';
+ document.querySelectorAll('.item').forEach(e=>e.onclick=()=>go(+e.dataset.i));stats();}
+function go(i){if(!view.length)return;cur=Math.max(0,Math.min(view.length-1,i));const p=view[cur];
+ $('card').src=`/cards/${p.id}.jpg`;
+ document.querySelectorAll('.item').forEach(e=>e.classList.toggle('on',+e.dataset.i===cur));
+ const on=document.querySelector('.item.on');on&&on.scrollIntoView({block:'nearest'});
+ $('info').innerHTML=`<b>ID</b><span>${p.id}</span><b>Village</b><span>${p.village}</span><b>lon, lat</b><span>${p.lon.toFixed(6)}, ${p.lat.toFixed(6)}</span><b>Area</b><span>${p.area.toLocaleString()} m²</span>
+ <b>Wayback</b><span>${p.wb25||'n/a'} → ${p.wb26||'none after 2025'}</span><b>DW built</b><span>${p.base.toFixed(2)} → ${p.now.toFixed(2)} (Feb ${p.feb>=0?'+':''}${p.feb.toFixed(2)})</span><b>DW trees</b><span>${p.trees25.toFixed(2)} → ${p.trees26.toFixed(2)}</span>`;
+ $('pred').innerHTML=`<div class="big">Rule: ${p.rule}</div><div>Rule confidence: <b class="tier-${p.tier}">${p.tier}</b> <span class="help">(High = rise ≥ 0.25 and Feb ≥ 0.25; Low = rise &lt; 0.18; not yet validated)</span></div>
+ <div style="margin-top:6px">Claude's visual check: ${p.claude?`<span class="tag t-${['NEW','CLR','NC','VEG'].includes(p.claude)?p.claude:(p.claude==='NEAR'?'CLR':'NC')}">${p.claude}</span> ${p.claude_text}`:'<span class="help">not checked by Claude</span>'}</div>`;
+ $('links').innerHTML=`<a target="_blank" href="https://livingatlas.arcgis.com/wayback/#mapCenter=${p.lon.toFixed(6)}%2C${p.lat.toFixed(6)}%2C18">Open in Esri Wayback ↗</a>
+ <a target="_blank" href="https://www.google.com/maps/@${p.lat.toFixed(6)},${p.lon.toFixed(6)},19z/data=!3m1!1e3">Google satellite ↗</a>
+ <a href="#" onclick="navigator.clipboard.writeText('${p.lon.toFixed(6)}, ${p.lat.toFixed(6)}');this.textContent='copied ✓';return false">Copy lon, lat</a>`;
+ const l=L[p.id];$('notes').value=l?l.notes:'';
+ $('btns').innerHTML=LABELS.map(([k,t],j)=>`<button data-k="${k}" class="${l&&l.label===k?'sel':''}">${t}<kbd>${j+1}</kbd></button>`).join('');
+ document.querySelectorAll('#btns button').forEach(b=>b.onclick=()=>save(b.dataset.k));$('saved').textContent=l?`saved ${l.at}${l.by?' by '+l.by:''}`:'';}
+function save(k){const p=view[cur];if(!p)return;
+ fetch('/api/label',{method:'POST',body:JSON.stringify({id:p.id,label:k,notes:$('notes').value,by:$('who').value})}).then(r=>r.json()).then(()=>{
+  if(k)L[p.id]={label:k,notes:$('notes').value,by:$('who').value,at:new Date().toLocaleTimeString()};else delete L[p.id];
+  const keep=cur;filter();if(k&&$('fs').value!=='todo')go(keep+1);else go(keep);$('saved').textContent='saved ✓';});}
+$('notes').onchange=()=>{const p=view[cur];if(p&&L[p.id])save(L[p.id].label)};
+$('prev').onclick=()=>go(cur-1);$('next').onclick=()=>go(cur+1);
+document.onkeydown=e=>{if(['INPUT','TEXTAREA'].includes(document.activeElement.tagName))return;
+ if(e.key>='1'&&e.key<='5')save(LABELS[+e.key-1][0]);else if(e.key==='ArrowRight')go(cur+1);else if(e.key==='ArrowLeft')go(cur-1);else if(e.key.toLowerCase()==='u')save('');};
+function stats(){const done=P.filter(p=>L[p.id]);const n=done.length;$('prog').textContent=`${n} of ${P.length} checked`;$('pbar').style.width=(100*n/P.length)+'%';
+ const c=k=>done.filter(p=>L[p.id].label===k).length;const judged=n-c('UNSURE');
+ const pc=x=>judged?Math.round(100*x/judged)+'%':'–';
+ const byTier=['High','Medium','Low'].map(t=>{const d=done.filter(p=>p.tier===t&&L[p.id].label!=='UNSURE');const k=d.filter(p=>['NEW','CLR'].includes(L[p.id].label)).length;return `<tr><td>${t}</td><td>${d.length}</td><td>${d.length?Math.round(100*k/d.length)+'%':'–'}</td></tr>`}).join('');
+ const both=done.filter(p=>p.claude&&L[p.id].label!=='UNSURE');const map=x=>['NEW'].includes(x)?'NEW':['CLR','NEAR'].includes(x)?'CLR':'NO';
+ const agree=both.filter(p=>map(p.claude)===map(L[p.id].label)).length;
+ $('metrics').innerHTML=`<table><tr><th>Label</th><th>n</th><th>share</th></tr>
+ <tr><td>New building</td><td>${c('NEW')}</td><td>${pc(c('NEW'))}</td></tr><tr><td>Cleared / construction</td><td>${c('CLR')}</td><td>${pc(c('CLR'))}</td></tr>
+ <tr><td>No change</td><td>${c('NC')}</td><td>${pc(c('NC'))}</td></tr><tr><td>Trees / crop</td><td>${c('VEG')}</td><td>${pc(c('VEG'))}</td></tr><tr><td>Unsure</td><td>${c('UNSURE')}</td><td></td></tr></table>
+ <p><b>Precision</b> (all patches are predicted "new"):<br>new building <b>${pc(c('NEW'))}</b> · construction-related (new + cleared) <b>${pc(c('NEW')+c('CLR'))}</b></p>
+ <table><tr><th>Tier</th><th>judged</th><th>new+cleared</th></tr>${byTier}</table>
+ <p>Agreement with Claude: <b>${both.length?agree+' of '+both.length:'–'}</b> patches both checked</p>`;}
+</script></body></html>

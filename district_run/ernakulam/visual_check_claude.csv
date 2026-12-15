@@ -1,0 +1,18 @@
+site_id,tier,village,label,note
+000000000000000003d1,A,(town),unclear,A1: residential strip by the backwater; no visible change at 0.3 m
+00000000000000001c3b,A,Vengoor West,unclear,"A1: slight clearing, no roof visible on the Dec 2025 image"
+00000000000000001063,A,Pattimattom,new building,A1: large new white roof in the Nov 2026 Sentinel-2 scene (Wayback image predates it)
+00000000000000000853,A,(town),new building,A1: new white-roof building on the Dec 2025 Wayback image
+00000000000000000311,A,(town),under construction,A1: active shipyard/industrial construction site
+0000000000000000193a,A,Rayamangalam,new building,A1: new building and cleared yard beside the factory (Dec 2025)
+00000000000000001f68,A,Kombanad,unclear,A2: Wayback after (Jun 2025) predates the change
+00000000000000001de7,A,Vengoor,unclear,A2: Wayback after predates the change; bright pixel in Sentinel-2 Nov 2026
+00000000000000000db4,A,(town),not a building,"A2: field replanting, no structure"
+000000000000000007c2,A,(town),unclear,A2: Wayback after predates the change
+00000000000000002db7,A,Manjalloor,unclear,A2: Wayback after predates the change
+00000000000000001022,B,Aikaranad North,new building,"B1: >1 ha forest cleared, large new roof in Nov 2026 Sentinel-2 (large block → review)"
+00000000000000002ba4,B,(town),unclear,B1: Wayback after predates the change
+00000000000000001bc3,B,Mazhuvannoor,under construction,B1: excavation and new structure beside the warehouse (Oct 2025)
+00000000000000000277,B,(town),under construction,B1: site cleared and levelled for construction (Jan 2026)
+00000000000000001652,B,Aikaranad North,not a building,"B1: plantation cleared and replanted, no structure"
+00000000000000001d8e,B,Asamannoor,unclear,B1: Wayback after predates the change; possible small blue roof in Sentinel-2

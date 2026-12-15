@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pipeline vs Claude vs Human · batch 2 · Ernakulam</title>
+<style>
+:root{--ink:#0b0b0b;--ink2:#52514e;--muted:#8a8984;--line:#e3e2de;--bg:#f6f5f2;--blue:#256abf;--navy:#0d366b;--red:#d62728;--orange:#f28e2b;--green:#2e8540}
+*{box-sizing:border-box}body{margin:0;font-family:"Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);font-size:14px}
+header{background:var(--navy);color:#fff;padding:10px 18px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+header h1{font-size:17px;margin:0}header .sub{opacity:.85;font-size:12.5px}
+.bar{flex:1;min-width:140px;height:8px;background:rgba(255,255,255,.2);border-radius:4px;overflow:hidden}.bar i{display:block;height:100%;background:#7fb3f0}
+.wrap{display:grid;grid-template-columns:300px 1fr 350px;height:calc(100vh - 52px)}
+aside{border-right:1px solid var(--line);background:#fff;display:flex;flex-direction:column;min-height:0}
+.filters{padding:10px;border-bottom:1px solid var(--line);display:grid;gap:6px}
+select,input,textarea{font:inherit;padding:6px 8px;border:1px solid #ccc;border-radius:5px;width:100%}
+.list{overflow:auto;flex:1}.item{padding:7px 10px;border-bottom:1px solid #f0efeb;cursor:pointer;display:flex;justify-content:space-between;gap:6px}
+.item:hover{background:#f4f8fd}.item.on{background:#e4eefb}.item .id{font-weight:700;font-size:13px}.item .v{color:var(--muted);font-size:11.5px}
+.tags{display:flex;flex-direction:column;align-items:flex-end;gap:3px}
+.tag{font-size:10.5px;padding:2px 6px;border-radius:9px;background:#eee;color:#444;white-space:nowrap}
+.p-TOP{background:#d62728;color:#fff}.p-HIGH{background:var(--navy);color:#fff}.p-KEEP{background:var(--blue);color:#fff}.p-DROP{background:#ddd;color:#666}
+.t-NEW{background:var(--red);color:#fff}.t-CLR{background:var(--orange);color:#fff}.t-NC{background:#bbb;color:#fff}.t-VEG{background:#6f9a7a;color:#fff}.t-UNSURE{background:#8e7cc3;color:#fff}
+main{overflow:auto;padding:14px 18px}main img{width:100%;max-width:1010px;border:1px solid var(--line);background:#fff;display:block}
+.links{margin:8px 0;display:flex;gap:12px;flex-wrap:wrap}.links a{color:var(--blue);text-decoration:none;font-size:13px}
+.panel{border-left:1px solid var(--line);background:#fff;padding:12px 14px;overflow:auto}
+.panel h2{font-size:11.5px;letter-spacing:1.2px;text-transform:uppercase;color:var(--navy);margin:12px 0 6px}
+.three{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}.box{border:1px solid var(--line);border-radius:7px;padding:7px;background:#fafaf8;min-height:70px}
+.box .h{font-size:10.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.8px}.box .v{font-weight:700;font-size:14px;margin-top:4px}.box .s{font-size:11px;color:var(--ink2);margin-top:3px}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;font-size:12.5px}.kv b{color:var(--ink2);font-weight:500}
+.btns{display:grid;gap:6px}.btns button{font:inherit;text-align:left;padding:8px 10px;border:1px solid #ccc;border-radius:6px;background:#fff;cursor:pointer;display:flex;justify-content:space-between}
+.btns button:hover{border-color:var(--blue)}.btns button.sel{border-color:var(--navy);background:#e4eefb;font-weight:700}.btns kbd{font-size:11px;color:var(--muted)}
+.nav{display:flex;gap:8px;margin-top:8px}.nav button{flex:1;font:inherit;padding:8px;border:none;border-radius:6px;background:var(--navy);color:#fff;cursor:pointer}.nav button.sec{background:#e9e8e4;color:var(--ink)}
+table{border-collapse:collapse;width:100%;font-size:12.5px}td,th{border:1px solid var(--line);padding:4px 6px;text-align:center}th{background:#f3f2ef;font-weight:600}
+.help{color:var(--muted);font-size:11.5px;line-height:1.45}.saved{color:var(--green);font-size:12px;height:15px}
+</style></head><body>
+<header><h1>Pipeline vs Claude vs Human · G1-G4 (24 villages), Ernakulam</h1><span class="sub" id="prog"></span><div class="bar"><i id="pbar" style="width:0"></i></div>
+<input id="who" placeholder="Your name" style="width:160px;color:#000"></header>
+<div class="wrap">
+<aside><div class="filters">
+<select id="fv"><option value="">All villages</option></select>
+<select id="fp"><option value="">All pipeline decisions</option><option value="KEEPALL">Pipeline: TOP, HIGH or KEEP</option><option value="TOPHIGH">Pipeline: TOP or HIGH</option><option>TOP</option><option>HIGH</option><option>KEEP</option><option>DROP</option><option value="FINAL">Final list (pipeline KEEP + Claude construction)</option></select>
+<select id="fs"><option value="">All patches</option><option value="todo">Not checked by human</option><option value="done">Checked by human</option><option value="dis">Human disagrees with Claude</option></select>
+</div><div class="list" id="list"></div></aside>
+<main><img id="card" alt=""><div class="links" id="links"></div>
+<p class="help">Top: Esri Wayback closest to Feb 2025 and Feb 2026 (red date = outside Jan-Mar). Bottom: Sentinel-2 Jan-Mar 2025 | Jan-Mar 2026. Yellow = detected patch.</p></main>
+<div class="panel">
+<h2>Three opinions</h2>
+<div class="three"><div class="box" id="bp"></div><div class="box" id="bc"></div><div class="box" id="bh"></div></div>
+<h2>Patch</h2><div class="kv" id="info"></div>
+<h2>Your label (human)</h2><div class="btns" id="btns"></div>
+<textarea id="notes" rows="2" placeholder="Notes (optional)" style="margin-top:6px"></textarea><div class="saved" id="saved"></div>
+<div class="nav"><button class="sec" id="prev">← Prev</button><button id="next">Next →</button></div>
+<h2>Live evaluation (human = truth)</h2><div id="metrics"></div>
+<p class="help">Keys: 1-5 label · ← → move · U undo. Positive = NEW or CLEARED. Pipeline = DW rule + L1 score: TOP ≥ 0.80, HIGH ≥ 0.65, KEEP ≥ 0.41, else DROP. Note: this sample was drawn as 24 HIGH/TOP, 15 KEEP, 12 DROP per group, so raw counts here are not scaled (see the PDF for scaled metrics). Final = pipeline KEEP/HIGH and Claude says construction.</p>
+</div></div>
+<script>
+const LABELS=[['NEW','New building / roof'],['CLR','Cleared site / construction'],['NC','No change'],['VEG','Trees cut / crop only'],['UNSURE','Unsure']];
+const POS=x=>x==='NEW'||x==='CLR';let P=[],L={},view=[],cur=0;const $=id=>document.getElementById(id);
+$('who').value=localStorage.getItem('who')||'';$('who').oninput=()=>localStorage.setItem('who',$('who').value);
+fetch('/api/data').then(r=>r.json()).then(d=>{P=d.patches;L=d.labels;[...new Set(P.map(p=>p.village))].forEach(v=>$('fv').insertAdjacentHTML('beforeend',`<option>${v}</option>`));filter();go(0)});
+['fv','fp','fs'].forEach(i=>$(i).onchange=()=>{filter();go(0)});
+const keep=p=>p.pipeline!=='DROP', fin=p=>keep(p)&&POS(p.claude);
+function filter(){const v=$('fv').value,f=$('fp').value,s=$('fs').value;
+ view=P.filter(p=>(!v||p.village===v)&&(!f||(f==='KEEPALL'?keep(p):f==='TOPHIGH'?(p.pipeline==='TOP'||p.pipeline==='HIGH'):f==='FINAL'?fin(p):p.pipeline===f))&&(!s||(s==='todo'&&!L[p.id])||(s==='done'&&L[p.id])||(s==='dis'&&L[p.id]&&p.claude&&POS(p.claude)!==POS(L[p.id].label))));
+ $('list').innerHTML=view.map((p,i)=>`<div class="item" data-i="${i}"><div><div class="id">${p.id}</div><div class="v">${p.village} · ${p.area.toLocaleString()} m² · score ${p.score==null?'–':p.score.toFixed(2)}</div></div>
+ <div class="tags"><span class="tag p-${p.pipeline}">P: ${p.pipeline}</span>${p.claude?`<span class="tag t-${p.claude}">C: ${p.claude}</span>`:''}${L[p.id]?`<span class="tag t-${L[p.id].label}">H: ${L[p.id].label}</span>`:'<span class="tag">H: to do</span>'}</div></div>`).join('')||'<p class="help" style="padding:10px">No patches.</p>';
+ document.querySelectorAll('.item').forEach(e=>e.onclick=()=>go(+e.dataset.i));stats();}
+function go(i){if(!view.length)return;cur=Math.max(0,Math.min(view.length-1,i));const p=view[cur];$('card').src=`/cards/${p.id}.jpg`;
+ document.querySelectorAll('.item').forEach(e=>e.classList.toggle('on',+e.dataset.i===cur));const on=document.querySelector('.item.on');on&&on.scrollIntoView({block:'nearest'});
+ const l=L[p.id];
+ $('bp').innerHTML=`<div class="h">Pipeline</div><div class="v"><span class="tag p-${p.pipeline}">${p.pipeline}</span></div><div class="s">ML score ${p.score==null?'–':p.score.toFixed(2)}<br>${keep(p)?'kept as lead':'dropped as likely FP'}</div>`;
+ $('bc').innerHTML=`<div class="h">Claude visual</div><div class="v">${p.claude?`<span class="tag t-${p.claude}">${p.claude}</span>`:'<span class="help">not checked</span>'}</div><div class="s">${p.claude_text||''}</div>`;
+ $('bh').innerHTML=`<div class="h">Human</div><div class="v">${l?`<span class="tag t-${l.label}">${l.label}</span>`:'<span class="help">to do</span>'}</div><div class="s">${l&&l.notes?l.notes:''}</div>`;
+ $('info').innerHTML=`<b>ID</b><span>${p.id} · ${p.village}</span><b>lon, lat</b><span>${p.lon.toFixed(6)}, ${p.lat.toFixed(6)}</span><b>Area</b><span>${p.area.toLocaleString()} m²</span><b>Wayback</b><span>${p.wb25||'n/a'} → ${p.wb26||'none after 2025'}</span><b>DW built</b><span>${p.base.toFixed(2)} → ${p.now.toFixed(2)} (Feb ${p.feb>=0?'+':''}${p.feb.toFixed(2)})</span>`;
+ $('links').innerHTML=`<a target="_blank" href="https://livingatlas.arcgis.com/wayback/#mapCenter=${p.lon.toFixed(6)}%2C${p.lat.toFixed(6)}%2C18">Open in Esri Wayback ↗</a><a target="_blank" href="https://www.google.com/maps/@${p.lat.toFixed(6)},${p.lon.toFixed(6)},19z/data=!3m1!1e3">Google satellite ↗</a><a href="#" onclick="navigator.clipboard.writeText('${p.lon.toFixed(6)}, ${p.lat.toFixed(6)}');this.textContent='copied ✓';return false">Copy lon, lat</a>`;
+ $('notes').value=l?l.notes:'';$('btns').innerHTML=LABELS.map(([k,t],j)=>`<button data-k="${k}" class="${l&&l.label===k?'sel':''}">${t}<kbd>${j+1}</kbd></button>`).join('');
+ document.querySelectorAll('#btns button').forEach(b=>b.onclick=()=>save(b.dataset.k));$('saved').textContent=l?`saved ${l.at||''}${l.by?' by '+l.by:''}`:'';}
+function save(k){const p=view[cur];if(!p)return;fetch('/api/label',{method:'POST',body:JSON.stringify({id:p.id,label:k,notes:$('notes').value,by:$('who').value})}).then(r=>r.json()).then(()=>{
+ if(k)L[p.id]={label:k,notes:$('notes').value,by:$('who').value,at:new Date().toLocaleTimeString()};else delete L[p.id];const keepi=cur;filter();go(k&&$('fs').value!=='todo'?keepi+1:keepi);$('saved').textContent='saved ✓';});}
+$('notes').onchange=()=>{const p=view[cur];if(p&&L[p.id])save(L[p.id].label)};$('prev').onclick=()=>go(cur-1);$('next').onclick=()=>go(cur+1);
+document.onkeydown=e=>{if(['INPUT','TEXTAREA'].includes(document.activeElement.tagName))return;if(e.key>='1'&&e.key<='5')save(LABELS[+e.key-1][0]);else if(e.key==='ArrowRight')go(cur+1);else if(e.key==='ArrowLeft')go(cur-1);else if(e.key.toLowerCase()==='u')save('');};
+function cm(name,pred,J){let tp=0,fp=0,fn=0,tn=0;J.forEach(p=>{const t=POS(L[p.id].label),q=pred(p);if(q&&t)tp++;else if(q)fp++;else if(t)fn++;else tn++;});
+ const pr=tp+fp?tp/(tp+fp):0,rc=tp+fn?tp/(tp+fn):0,f1=pr+rc?2*pr*rc/(pr+rc):0,acc=J.length?(tp+tn)/J.length:0;
+ return `<tr><td style="text-align:left">${name}</td><td>${tp}</td><td>${fp}</td><td>${fn}</td><td>${tn}</td><td><b>${(pr*100).toFixed(0)}%</b></td><td>${rc.toFixed(2)}</td><td>${f1.toFixed(2)}</td><td>${acc.toFixed(2)}</td></tr>`;}
+function stats(){const n=P.filter(p=>L[p.id]).length;$('prog').textContent=`${n} of ${P.length} checked by human`;$('pbar').style.width=(100*n/P.length)+'%';
+ const J=P.filter(p=>L[p.id]&&L[p.id].label!=='UNSURE');const base=J.filter(p=>POS(L[p.id].label)).length;
+ $('metrics').innerHTML=J.length?`<table><tr><th style="text-align:left">Method</th><th>TP</th><th>FP</th><th>FN</th><th>TN</th><th>Prec.</th><th>Rec.</th><th>F1</th><th>Acc.</th></tr>
+ ${cm('DW rule only (all)',p=>true,J)}${cm('Pipeline KEEP+HIGH',keep,J)}${cm('Pipeline TOP + HIGH (≥0.65)',p=>p.pipeline==='TOP'||p.pipeline==='HIGH',J)}${cm('<b>Pipeline TOP (≥0.80)</b>',p=>p.pipeline==='TOP',J)}${cm('Claude visual',p=>POS(p.claude),J)}${cm('<b>Final: pipeline + Claude</b>',fin,J)}</table>
+ <p class="help">${J.length} patches judged by human, ${base} construction. Recall = share of the human-confirmed construction among DW candidates that the method keeps.</p>`:'<p class="help">Label some patches to see precision, recall, F1 and the confusion counts for each method.</p>';}
+</script></body></html>
