@@ -1,0 +1,21 @@
+# Render Blueprint: Kerala built-up dashboard backend (API only; the frontend is on Vercel)
+services:
+  - type: web
+    name: builtup-api
+    runtime: python
+    plan: free
+    region: singapore
+    rootDir: .
+    buildCommand: pip install -r dashboard/backend/requirements.txt
+    startCommand: python dashboard/backend/server.py
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.7
+      - key: WEB_READONLY
+        value: "1"
+      - key: GEE_PROJECT
+        sync: false          # set in the Render dashboard
+      - key: GEE_SERVICE_KEY
+        sync: false          # paste the service-account JSON here as a secret; never commit it

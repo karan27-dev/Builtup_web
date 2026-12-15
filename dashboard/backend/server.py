@@ -28,7 +28,12 @@ PIPE = os.path.join(ROOT, 'combined_pipeline', 'pipeline')
 GJ_PATH = os.path.join(ROOT, 'combined_pipeline', 'data', 'kerala_villages.geojson')
 RUNS = os.path.join(HERE, 'runs')
 DIST = os.path.join(HERE, '..', 'frontend', 'dist')
-PY = os.environ.get('PIPE_PYTHON', '/opt/homebrew/opt/python@3.14/bin/python3.14')
+PY = os.environ.get('PIPE_PYTHON') or (sys.executable if not os.path.exists('/opt/homebrew/opt/python@3.14/bin/python3.14') else '/opt/homebrew/opt/python@3.14/bin/python3.14')
+WEB = os.environ.get('WEB_READONLY') == '1'      # hosted (Render): no pipeline runs from the web
+if os.environ.get('GEE_SERVICE_KEY'):            # hosted: service-key JSON comes from a secret env var, never from git
+    _kp = os.path.join(os.environ.get('TMPDIR', '/tmp'), 'gee-service-key.json')
+    open(_kp, 'w').write(os.environ['GEE_SERVICE_KEY'])
+    os.environ['GEE_KEY'] = _kp; os.environ['GEE_AUTH'] = 'key'
 PORT = int(os.environ.get('PORT', 8800))
 os.makedirs(RUNS, exist_ok=True)
 
@@ -464,6 +469,8 @@ class H(BaseHTTPRequestHandler):
         p = urlparse(self.path).path.rstrip('/')
         n = int(self.headers.get('Content-Length') or 0)
         body = json.loads(self.rfile.read(n) or b'{}')
+        if WEB:
+            return self.send({'error': 'read-only web version: runs and labels are disabled'}, 403)
         if p == '/api/eval/label':
             EVAL.label(body['key'], body.get('label'), body.get('by', 'human'))
             return self.send({'ok': True})
